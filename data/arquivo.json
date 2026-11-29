@@ -1,8 +1,32 @@
 {
-  "generated": "2026-11-28T04:46:13.592Z",
+  "generated": "2026-11-29T03:46:13.443Z",
   "nota": "Arquivo integral. O sync diário acrescenta itens novos e nunca remove os antigos. A deduplicação é feita por URL, com o título como recurso.",
-  "count": 1276,
+  "count": 1279,
   "items": [
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-11-28",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+    },
+    {
+      "title": "Na sede da Betclic, a IA “está presente em tudo” e programa “três vezes mais rápido”",
+      "summary": "Passam poucos minutos das 10h. A brisa faz-se sentir junto ao rio Garona, em Bordéus, e os termómetros na cidade francesa marcam 11 graus.De um lado, destaca-se a Cité du Vin, um dos edifícios mais emblemáticos da cidade e uma homenagem à tradição vinícola da…",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-11-28",
+      "url": "https://eco.sapo.pt/reportagem/na-sede-da-betclic-a-ia-esta-presente-em-tudo-e-programa-tres-vezes-mais-rapido/"
+    },
+    {
+      "title": "Dinheiro gasto na Lusa não é despesa, é investimento. Marques Mendes foi o governante responsável pela criação da agência",
+      "summary": "Responsável político pela criação da Lusa, Luís Marques Mendes defende, 40 anos depois, que a agência tem um “papel nobre” na afirmação internacional de Portugal, sustentando que o dinheiro gasto na agência, não é despesa mas investimento. “A agência tem um…",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-11-28",
+      "url": "https://eco.sapo.pt/2026/11/28/dinheiro-gasto-na-lusa-nao-e-despesa-e-investimento-marques-mendes-foi-o-governante-responsavel-pela-criacao-da-agencia/"
+    },
     {
       "title": "Forças Armadas da Polónia utilizarão inteligência artificial da empresa Palantir",
       "summary": "As Forças Armadas polacas vão utilizar um ‘software’ de inteligência artificial (IA) da empresa norte-americana Palantir para auxiliar na tomada de decisões, segundo um contrato assinado hoje em Varsóvia, anunciou o Ministério da Defesa polaco. A ferramenta…",
