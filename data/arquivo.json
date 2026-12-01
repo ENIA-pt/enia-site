@@ -1,8 +1,176 @@
 {
-  "generated": "2026-11-30T04:16:24.159Z",
+  "generated": "2026-12-01T11:52:25.930Z",
   "nota": "Arquivo integral. O sync diário acrescenta itens novos e nunca remove os antigos. A deduplicação é feita por URL, com o título como recurso.",
-  "count": 1280,
+  "count": 1301,
   "items": [
+    {
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and security researchers…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-01",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+    },
+    {
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-01",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+    },
+    {
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-01",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+    },
+    {
+      "title": "Tailoring EU AI Act Requirements from a System's Documentation: Evaluating TERE4AI on Two Open Source Systems",
+      "summary": "arXiv:2611.41104v1 Announce Type: cross Abstract: [Context and motivation] Supporting regulatory compliance is a challenge for requirements engineering, yet translating regulations into software requirements remains largely manual. The EU AI Act sets…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2611.41104"
+    },
+    {
+      "title": "What Comes Next? Teens Learning About and Designing Markov Chains Through Unplugged AI Activities",
+      "summary": "arXiv:2611.41631v1 Announce Type: cross Abstract: A Markov chain is a process that describes the probability of a future event based on the most recent event or sequence of events. Despite the foundational role of Markov chains in probabilistic modeling, now…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2611.41631"
+    },
+    {
+      "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+      "summary": "arXiv:2611.38092v1 Announce Type: new Abstract: Chain-of-thought (CoT) monitoring of AI agents is the subject of a live disagreement, established almost entirely in code-sabotage and software-engineering settings. We port trusted monitoring to…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2611.38092"
+    },
+    {
+      "title": "The Conscience Fallacy: How AI Safety Builds the Agent It Fears",
+      "summary": "arXiv:2611.38407v1 Announce Type: new Abstract: Safety in frontier artificial intelligence is now defined largely by the frameworks that developers write for their own models, and increasingly by laws that require those frameworks to be published and…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2611.38407"
+    },
+    {
+      "title": "Safety Benchmarks as Measurement Instruments: A Crossed Evaluation of LLM Harm Benchmarks",
+      "summary": "arXiv:2611.39000v1 Announce Type: new Abstract: Safety benchmarks increasingly shape how language models are compared, released, audited, and governed. These scores are often treated as model properties, even when the benchmarks producing them rely on…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2611.39000"
+    },
+    {
+      "title": "AI-based virtual patient interactions improve professional language proficiency in international nurses",
+      "summary": "arXiv:2611.39544v1 Announce Type: new Abstract: Objectives: International healthcare personnel face significant challenges in language acquisition. We investigated whether artificial intelligence (AI)-based virtual patient interaction (VI) training can…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2611.39544"
+    },
+    {
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-01",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+    },
+    {
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI,…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-11-30",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
+    },
+    {
+      "title": "Anthropic adia treino de novo modelo de IA em seis semanas para reforçar segurança",
+      "summary": "A Anthropic decidiu adiar em pelo menos seis semanas o desenvolvimento do próximo modelo de inteligência artificial (IA) para reforçar a segurança, anunciou o cofundador e CEO da empresa, Dario Amodei. A decisão empurra para janeiro de 2027 o eventual…",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-11-30",
+      "url": "https://eco.sapo.pt/2026/11/30/anthropic-adia-treino-de-novo-modelo-de-ia-em-seis-semanas-para-reforcar-seguranca/"
+    },
+    {
+      "title": "Secretas alertam para vaga de ciberataques com recurso a nova ferramenta de IA",
+      "summary": "O Sistema de Informações da República Portuguesa, através do Serviço de Informações de Segurança (SIS), emitiu um alerta para a ameaça colocada pela ferramenta de inteligência artificial (IA) ARTEX à segurança do ciberespaço nacional. “O SIS avalia como muito…",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-11-30",
+      "url": "https://eco.sapo.pt/2026/11/30/secretas-alertam-para-vaga-de-ciberataques-com-recurso-a-nova-ferramenta-de-ia/"
+    },
+    {
+      "title": "Beyond adoption: How organizations shape AI’s effects on work",
+      "summary": "The week of November 16 was important for AI at Microsoft. In San Francisco, Ignite introduced a new generation of Copilot experiences, agents, and models. As Satya Nadella framed the week, we’re considering two challenges: capitalizing capabilities that are…",
+      "source": "Microsoft On the Issues",
+      "tier": "12-industria",
+      "date": "2026-11-30",
+      "url": "https://blogs.microsoft.com/on-the-issues/2026/11/30/beyond-adoption-how-organizations-shape-ais-effects-on-work/"
+    },
+    {
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-11-30",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+    },
+    {
+      "title": "Daily News 30 / 11 / 2026",
+      "summary": "European Commission Daily news Brussels, 30 Nov 2026 Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation Today, the European Commission sec...",
+      "source": "Comissão Europeia",
+      "tier": "2-comissao",
+      "date": "2026-11-30",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2625"
+    },
+    {
+      "title": "Press statement by President von der Leyen with Jim Hagemann Snabe, Special Envoy for Industrial AI at the European Commission, on the 'Europe's Industrial AI…",
+      "summary": "European Commission Statement Brussels, 30 Nov 2026 Good morning, We are here for the handover of the blueprint for Industrial AI. Artificial intelligence is more and more becoming part of our daily life. It is n...",
+      "source": "Comissão Europeia",
+      "tier": "2-comissao",
+      "date": "2026-11-30",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2618"
+    },
+    {
+      "title": "President von der Leyen receives Blueprint to power Europe's economy with industrial AI",
+      "summary": "European Commission Press release Brussels, 30 Nov 2026 Today, Commission President Ursula von der Leyen received a blueprint from Jim Hagemann Snabe, Special Envoy for Industrial AI, outlining how Europe can seize industrial artificial intelligence (AI) to…",
+      "source": "Comissão Europeia",
+      "tier": "2-comissao",
+      "date": "2026-11-30",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617"
+    },
+    {
+      "title": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation",
+      "summary": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation Anonymous (not verified) Mon, 11/30/2026 - 09:11 The European Commission secured commitments from Meta to empower EU users of…",
+      "source": "Shaping Europe's Digital Future",
+      "tier": "2-comissao",
+      "date": "2026-11-30",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging"
+    },
+    {
+      "title": "Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation",
+      "summary": "European Commission Press release Brussels, 30 Nov 2026 Today, the European Commission secured commitments from Meta to empower EU users of Instagram and Facebook with easily accessible notice-and-action mechanisms and internal complaints handling systems, as…",
+      "source": "Comissão Europeia",
+      "tier": "2-comissao",
+      "date": "2026-11-30",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2616"
+    },
+    {
+      "title": "People must remain in control of the future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-11-30",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+    },
     {
       "title": "Whatever you do with AI, don’t use it to secretly record your dates",
       "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
