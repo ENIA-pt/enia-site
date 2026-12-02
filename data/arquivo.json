@@ -1,8 +1,128 @@
 {
-  "generated": "2026-12-01T11:52:25.930Z",
+  "generated": "2026-12-02T18:14:27.994Z",
   "nota": "Arquivo integral. O sync diário acrescenta itens novos e nunca remove os antigos. A deduplicação é feita por URL, com o título como recurso.",
-  "count": 1301,
+  "count": 1319,
   "items": [
+    {
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-02",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
+    },
+    {
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-02",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+    },
+    {
+      "title": "AI for schools: What families and schools can expect from Microsoft",
+      "summary": "School leaders, teachers, and parents have told us the same thing: educators need to remain in control of how students learn, and they want clear information to make decisions about AI in the classroom. This fall, Microsoft became the first AI provider to…",
+      "source": "Microsoft On the Issues",
+      "tier": "12-industria",
+      "date": "2026-12-02",
+      "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/"
+    },
+    {
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images,…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-02",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+    },
+    {
+      "title": "O que fica com o mediador de seguros",
+      "summary": "No painel sobre inteligência artificial e o segurado da 7.ª Conferência Anual ECOseguros, contado aqui a 9 de novembro, houve acordo num ponto. O responsável de experiência do cliente de um grupo de mediação defendeu que o cliente deve poder escolher entre…",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-02",
+      "url": "https://eco.sapo.pt/opiniao/o-que-fica-com-o-mediador-de-seguros/"
+    },
+    {
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-02",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+    },
+    {
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-02",
+      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
+    },
+    {
+      "title": "EU ban on AI ‘nudification' apps starts to apply",
+      "summary": "EU ban on AI ‘nudification' apps starts to apply Anonymous (not verified) Wed, 12/02/2026 - 09:58 Starting today, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including…",
+      "source": "Shaping Europe's Digital Future",
+      "tier": "2-comissao",
+      "date": "2026-12-02",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+    },
+    {
+      "title": "A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Learning Approaches with Domain-Specific…",
+      "summary": "arXiv:2612.00095v1 Announce Type: new Abstract: This study presents a comprehensive multi-criteria decision support framework for agricultural fuel demand prediction using machine learning algorithms. The research utilizes real operational data from Tarnet…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.00095"
+    },
+    {
+      "title": "Beyond Theorem-Proving: How Hard Are Mathematical Conjectures for AI?",
+      "summary": "arXiv:2612.00126v1 Announce Type: new Abstract: In 2026, the field of mathematics was completely transformed by AI. We believe that the systematic study of AI progress in mathematics will greatly enhance our understanding of both mathematics and AI itself. We…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.00126"
+    },
+    {
+      "title": "GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution",
+      "summary": "arXiv:2612.00323v1 Announce Type: new Abstract: Public map services change over time, and their catalog descriptions often omit the field names and values needed to answer a spatial question. We present GLIMPSE, a system in which large language model agents…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.00323"
+    },
+    {
+      "title": "Art in Walled Gardens",
+      "summary": "arXiv:2612.00013v1 Announce Type: new Abstract: Years ago, Lawrence Lessig warned of a \"permission culture\" and a \"pay per use\" society requiring licenses in order to create. With generative AI catalyzing the rise of the digital creative marketplace, these…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.00013"
+    },
+    {
+      "title": "Regulating Deep Fakes: Legal and Ethical Considerations",
+      "summary": "arXiv:2612.00113v1 Announce Type: new Abstract: Deep fakes, realistic fake images and videos created with machine learning, entered the mainstream in 2019, when the face-swapping app ZaoApp became China's most downloaded app within three days of its release.…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.00113"
+    },
+    {
+      "title": "The Rights Monster: Legal, Ethical, and Scientific Problems with AI Personhood",
+      "summary": "arXiv:2612.00121v1 Announce Type: new Abstract: Human civilization rests on personhood. In an extensive investigation drawing upon neuroscience, philosophy, and law, we show how granting personhood to frontier AI systems would be both unjustified and…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.00121"
+    },
+    {
+      "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+      "summary": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material Anonymous (not verified) Wed, 12/02/2026 - 02:00 Opening: 02 December 2026 Closing: 08 January 2027 The…",
+      "source": "Shaping Europe's Digital Future",
+      "tier": "2-comissao",
+      "date": "2026-12-02",
+      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+    },
     {
       "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
       "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and security researchers…",
@@ -82,6 +202,30 @@
       "tier": "11-imprensa",
       "date": "2026-12-01",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+    },
+    {
+      "title": "AI Now Team Updates",
+      "summary": "The AI Now team has grown over the past few months. To build up programmatic and operational support, we are excited to welcome three new staff members: Aashna Agarwal, Program Associate, Cynthia Burns, Senior Operations Director, and Catherine Foley,…",
+      "source": "AI Now Institute",
+      "tier": "9-investigacao",
+      "date": "2026-12-01",
+      "url": "https://ainowinstitute.org/news/announcement/ai-now-team-updates-3"
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-01",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
+    {
+      "title": "Building the next cognitive network",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-01",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
     },
     {
       "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",

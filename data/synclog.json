@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-01T11:51:40.830Z",
+  "startedAt": "2026-12-02T18:13:09.319Z",
   "sources": [
     {
       "id": "eurlex-sparql-pt",
@@ -44,7 +44,7 @@
       "ok": true,
       "items": 10,
       "kept": 8,
-      "maisRecente": "2026-11-30"
+      "maisRecente": "2026-12-02"
     },
     {
       "id": "ec-have-your-say",
@@ -177,7 +177,7 @@
       "tier": "5-nacional",
       "kind": "rss",
       "ok": true,
-      "items": 23,
+      "items": 27,
       "kept": 0,
       "maisRecente": null
     },
@@ -375,18 +375,18 @@
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 872,
+      "items": 581,
       "kept": 3,
-      "maisRecente": "2026-12-01"
+      "maisRecente": "2026-12-02"
     },
     {
       "id": "arxiv-cs-cy",
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 47,
+      "items": 45,
       "kept": 3,
-      "maisRecente": "2026-12-01"
+      "maisRecente": "2026-12-02"
     },
     {
       "id": "stanford-hai",
@@ -422,7 +422,7 @@
       "ok": true,
       "items": 10,
       "kept": 1,
-      "maisRecente": "2026-11-24"
+      "maisRecente": "2026-12-01"
     },
     {
       "id": "cset",
@@ -530,7 +530,7 @@
       "ok": true,
       "items": 10,
       "kept": 2,
-      "maisRecente": "2026-12-01"
+      "maisRecente": "2026-12-02"
     },
     {
       "id": "techcrunch-ai",
@@ -539,7 +539,7 @@
       "ok": true,
       "items": 20,
       "kept": 2,
-      "maisRecente": "2026-12-01"
+      "maisRecente": "2026-12-02"
     },
     {
       "id": "theverge-ai",
@@ -548,7 +548,7 @@
       "ok": true,
       "items": 10,
       "kept": 2,
-      "maisRecente": "2026-12-01"
+      "maisRecente": "2026-12-02"
     },
     {
       "id": "eco-pt",
@@ -556,8 +556,8 @@
       "kind": "rss",
       "ok": true,
       "items": 22,
-      "kept": 2,
-      "maisRecente": "2026-11-30"
+      "kept": 1,
+      "maisRecente": "2026-12-02"
     },
     {
       "id": "publico-tec",
@@ -591,9 +591,9 @@
       "tier": "12-industria",
       "kind": "rss",
       "ok": true,
-      "items": 1433,
+      "items": 1435,
       "kept": 2,
-      "maisRecente": "2026-11-30"
+      "maisRecente": "2026-12-01"
     },
     {
       "id": "deepmind",
@@ -620,7 +620,7 @@
       "ok": true,
       "items": 10,
       "kept": 1,
-      "maisRecente": "2026-11-30"
+      "maisRecente": "2026-12-02"
     },
     {
       "id": "anpd-br",
@@ -663,7 +663,7 @@
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 1162,
+      "items": 1317,
       "kept": 0,
       "maisRecente": null
     },
@@ -709,14 +709,14 @@
     "inacom-ao",
     "cplp"
   ],
-  "finishedAt": "2026-12-01T11:52:25.931Z",
-  "recolhidos": 49,
-  "written": 49,
-  "maisRecente": "2026-12-01",
+  "finishedAt": "2026-12-02T18:14:27.994Z",
+  "recolhidos": 48,
+  "written": 48,
+  "maisRecente": "2026-12-02",
   "traducao": "DESLIGADA (sem ANTHROPIC_API_KEY)",
   "archive": {
-    "added": 21,
+    "added": 18,
     "curados": 0,
-    "total": 1301
+    "total": 1319
   }
 }

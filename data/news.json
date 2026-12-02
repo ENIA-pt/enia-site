@@ -1,126 +1,150 @@
 {
-  "generated": "2026-12-01T11:52:25.930Z",
+  "generated": "2026-12-02T18:14:27.994Z",
   "window": "últimos 45 dias",
   "items": [
     {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and security researchers…",
-      "source": "MIT Technology Review",
-      "tier": "11-imprensa",
-      "date": "2026-12-01",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
-    },
-    {
-      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
       "source": "TechCrunch AI",
       "tier": "11-imprensa",
-      "date": "2026-12-01",
-      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+      "date": "2026-12-02",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
     },
     {
-      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
       "source": "TechCrunch AI",
       "tier": "11-imprensa",
-      "date": "2026-12-01",
-      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+      "date": "2026-12-02",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
     },
     {
-      "title": "Tailoring EU AI Act Requirements from a System's Documentation: Evaluating TERE4AI on Two Open Source Systems",
-      "summary": "arXiv:2611.41104v1 Announce Type: cross Abstract: [Context and motivation] Supporting regulatory compliance is a challenge for requirements engineering, yet translating regulations into software requirements remains largely manual. The EU AI Act sets…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-01",
-      "url": "https://arxiv.org/abs/2611.41104"
-    },
-    {
-      "title": "What Comes Next? Teens Learning About and Designing Markov Chains Through Unplugged AI Activities",
-      "summary": "arXiv:2611.41631v1 Announce Type: cross Abstract: A Markov chain is a process that describes the probability of a future event based on the most recent event or sequence of events. Despite the foundational role of Markov chains in probabilistic modeling, now…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-01",
-      "url": "https://arxiv.org/abs/2611.41631"
-    },
-    {
-      "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
-      "summary": "arXiv:2611.38092v1 Announce Type: new Abstract: Chain-of-thought (CoT) monitoring of AI agents is the subject of a live disagreement, established almost entirely in code-sabotage and software-engineering settings. We port trusted monitoring to…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-01",
-      "url": "https://arxiv.org/abs/2611.38092"
-    },
-    {
-      "title": "The Conscience Fallacy: How AI Safety Builds the Agent It Fears",
-      "summary": "arXiv:2611.38407v1 Announce Type: new Abstract: Safety in frontier artificial intelligence is now defined largely by the frameworks that developers write for their own models, and increasingly by laws that require those frameworks to be published and…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-01",
-      "url": "https://arxiv.org/abs/2611.38407"
-    },
-    {
-      "title": "Safety Benchmarks as Measurement Instruments: A Crossed Evaluation of LLM Harm Benchmarks",
-      "summary": "arXiv:2611.39000v1 Announce Type: new Abstract: Safety benchmarks increasingly shape how language models are compared, released, audited, and governed. These scores are often treated as model properties, even when the benchmarks producing them rely on…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-01",
-      "url": "https://arxiv.org/abs/2611.39000"
-    },
-    {
-      "title": "AI-based virtual patient interactions improve professional language proficiency in international nurses",
-      "summary": "arXiv:2611.39544v1 Announce Type: new Abstract: Objectives: International healthcare personnel face significant challenges in language acquisition. We investigated whether artificial intelligence (AI)-based virtual patient interaction (VI) training can…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-01",
-      "url": "https://arxiv.org/abs/2611.39544"
-    },
-    {
-      "title": "Anthropic says its AI hasn’t broken current encryption standards",
-      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from…",
-      "source": "The Verge AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-01",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
-    },
-    {
-      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI,…",
-      "source": "The Verge AI",
-      "tier": "11-imprensa",
-      "date": "2026-11-30",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
-    },
-    {
-      "title": "Anthropic adia treino de novo modelo de IA em seis semanas para reforçar segurança",
-      "summary": "A Anthropic decidiu adiar em pelo menos seis semanas o desenvolvimento do próximo modelo de inteligência artificial (IA) para reforçar a segurança, anunciou o cofundador e CEO da empresa, Dario Amodei. A decisão empurra para janeiro de 2027 o eventual…",
-      "source": "ECO",
-      "tier": "11-imprensa",
-      "date": "2026-11-30",
-      "url": "https://eco.sapo.pt/2026/11/30/anthropic-adia-treino-de-novo-modelo-de-ia-em-seis-semanas-para-reforcar-seguranca/"
-    },
-    {
-      "title": "Secretas alertam para vaga de ciberataques com recurso a nova ferramenta de IA",
-      "summary": "O Sistema de Informações da República Portuguesa, através do Serviço de Informações de Segurança (SIS), emitiu um alerta para a ameaça colocada pela ferramenta de inteligência artificial (IA) ARTEX à segurança do ciberespaço nacional. “O SIS avalia como muito…",
-      "source": "ECO",
-      "tier": "11-imprensa",
-      "date": "2026-11-30",
-      "url": "https://eco.sapo.pt/2026/11/30/secretas-alertam-para-vaga-de-ciberataques-com-recurso-a-nova-ferramenta-de-ia/"
-    },
-    {
-      "title": "Beyond adoption: How organizations shape AI’s effects on work",
-      "summary": "The week of November 16 was important for AI at Microsoft. In San Francisco, Ignite introduced a new generation of Copilot experiences, agents, and models. As Satya Nadella framed the week, we’re considering two challenges: capitalizing capabilities that are…",
+      "title": "AI for schools: What families and schools can expect from Microsoft",
+      "summary": "School leaders, teachers, and parents have told us the same thing: educators need to remain in control of how students learn, and they want clear information to make decisions about AI in the classroom. This fall, Microsoft became the first AI provider to…",
       "source": "Microsoft On the Issues",
       "tier": "12-industria",
-      "date": "2026-11-30",
-      "url": "https://blogs.microsoft.com/on-the-issues/2026/11/30/beyond-adoption-how-organizations-shape-ais-effects-on-work/"
+      "date": "2026-12-02",
+      "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/"
     },
     {
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of…",
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images,…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-02",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+    },
+    {
+      "title": "O que fica com o mediador de seguros",
+      "summary": "No painel sobre inteligência artificial e o segurado da 7.ª Conferência Anual ECOseguros, contado aqui a 9 de novembro, houve acordo num ponto. O responsável de experiência do cliente de um grupo de mediação defendeu que o cliente deve poder escolher entre…",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-02",
+      "url": "https://eco.sapo.pt/opiniao/o-que-fica-com-o-mediador-de-seguros/"
+    },
+    {
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-02",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+    },
+    {
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter…",
       "source": "MIT Technology Review",
       "tier": "11-imprensa",
-      "date": "2026-11-30",
-      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+      "date": "2026-12-02",
+      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
+    },
+    {
+      "title": "EU ban on AI ‘nudification' apps starts to apply",
+      "summary": "EU ban on AI ‘nudification' apps starts to apply Anonymous (not verified) Wed, 12/02/2026 - 09:58 Starting today, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including…",
+      "source": "Shaping Europe's Digital Future",
+      "tier": "2-comissao",
+      "date": "2026-12-02",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+    },
+    {
+      "title": "A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Learning Approaches with Domain-Specific…",
+      "summary": "arXiv:2612.00095v1 Announce Type: new Abstract: This study presents a comprehensive multi-criteria decision support framework for agricultural fuel demand prediction using machine learning algorithms. The research utilizes real operational data from Tarnet…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.00095"
+    },
+    {
+      "title": "Beyond Theorem-Proving: How Hard Are Mathematical Conjectures for AI?",
+      "summary": "arXiv:2612.00126v1 Announce Type: new Abstract: In 2026, the field of mathematics was completely transformed by AI. We believe that the systematic study of AI progress in mathematics will greatly enhance our understanding of both mathematics and AI itself. We…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.00126"
+    },
+    {
+      "title": "GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution",
+      "summary": "arXiv:2612.00323v1 Announce Type: new Abstract: Public map services change over time, and their catalog descriptions often omit the field names and values needed to answer a spatial question. We present GLIMPSE, a system in which large language model agents…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.00323"
+    },
+    {
+      "title": "Art in Walled Gardens",
+      "summary": "arXiv:2612.00013v1 Announce Type: new Abstract: Years ago, Lawrence Lessig warned of a \"permission culture\" and a \"pay per use\" society requiring licenses in order to create. With generative AI catalyzing the rise of the digital creative marketplace, these…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.00013"
+    },
+    {
+      "title": "Regulating Deep Fakes: Legal and Ethical Considerations",
+      "summary": "arXiv:2612.00113v1 Announce Type: new Abstract: Deep fakes, realistic fake images and videos created with machine learning, entered the mainstream in 2019, when the face-swapping app ZaoApp became China's most downloaded app within three days of its release.…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.00113"
+    },
+    {
+      "title": "The Rights Monster: Legal, Ethical, and Scientific Problems with AI Personhood",
+      "summary": "arXiv:2612.00121v1 Announce Type: new Abstract: Human civilization rests on personhood. In an extensive investigation drawing upon neuroscience, philosophy, and law, we show how granting personhood to frontier AI systems would be both unjustified and…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.00121"
+    },
+    {
+      "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+      "summary": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material Anonymous (not verified) Wed, 12/02/2026 - 02:00 Opening: 02 December 2026 Closing: 08 January 2027 The…",
+      "source": "Shaping Europe's Digital Future",
+      "tier": "2-comissao",
+      "date": "2026-12-02",
+      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+    },
+    {
+      "title": "AI Now Team Updates",
+      "summary": "The AI Now team has grown over the past few months. To build up programmatic and operational support, we are excited to welcome three new staff members: Aashna Agarwal, Program Associate, Cynthia Burns, Senior Operations Director, and Catherine Foley,…",
+      "source": "AI Now Institute",
+      "tier": "9-investigacao",
+      "date": "2026-12-01",
+      "url": "https://ainowinstitute.org/news/announcement/ai-now-team-updates-3"
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-01",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
+    {
+      "title": "Building the next cognitive network",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-01",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
     },
     {
       "title": "Daily News 30 / 11 / 2026",
@@ -203,14 +227,6 @@
       "url": "https://montrealethics.ai/the-ai-ethics-brief-204-surveillance-pricing-reaches-parliament/"
     },
     {
-      "title": "Too Big to Fire? Jensen Huang Is Back at Nvidia; Questions Loom Over AI Boom & U.S.-China Relations",
-      "summary": "The US government is staking our economy and national security on tech companies and billionaires. AI Now's Aya Ibrahim joins Democracy Now! to discuss the broader impact of Jensen Huang's reinstatement as NVIDIA CEO. The post Too Big to Fire? Jensen Huang Is…",
-      "source": "AI Now Institute",
-      "tier": "9-investigacao",
-      "date": "2026-11-24",
-      "url": "https://ainowinstitute.org/news/press/too-big-to-fire-jensen-huang-is-back-at-nvidia-questions-loom-over-ai-boom-u-s-china-relations"
-    },
-    {
       "title": "Nuestros datos, nuestras reglas: Gobernanza de datos para bienes comunes digitales en la era de la IA",
       "summary": "El lanzamiento de LatamGPT, un sistema de procesamiento de lenguaje natural hecho por y para América Latina nos lleva a analizar dónde estamos y qué pasos debemos priorizar en esta región en cuanto a innovación técnica. The post Nuestros datos, nuestras…",
       "source": "Access Now",
@@ -225,14 +241,6 @@
       "tier": "9-investigacao",
       "date": "2026-11-23",
       "url": "https://cset.georgetown.edu/article/judge-the-cyber-apocalypse-by-the-data-not-the-headlines/"
-    },
-    {
-      "title": "Connected intelligence for in-house legal",
-      "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "source": "OpenAI",
-      "tier": "12-industria",
-      "date": "2026-11-23",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
     },
     {
       "title": "IA et éducation: une résolution mondiale pour la protection des données",
@@ -353,22 +361,6 @@
       "tier": "8-jurisdicoes",
       "date": "2026-11-05",
       "url": "https://www.federalregister.gov/documents/2026/11/05/2026-22593/medical-devices-hematology-and-pathology-devices-classification-of-the-digital-cervical-cytology"
-    },
-    {
-      "title": "Independent study on the impact of age assurance on fundamental rights and costs for businesses",
-      "summary": "Independent study on the impact of age assurance on fundamental rights and costs for businesses Anonymous (not verified) Wed, 11/04/2026 - 15:04 An independent study analyses the impacts of age assurance on fundamental rights and the costs for businesses…",
-      "source": "Shaping Europe's Digital Future",
-      "tier": "2-comissao",
-      "date": "2026-11-04",
-      "url": "https://digital-strategy.ec.europa.eu/en/library/independent-study-impact-age-assurance-fundamental-rights-and-costs-businesses"
-    },
-    {
-      "title": "Call for evidence on advertising repositories",
-      "summary": "Call for evidence on advertising repositories Anonymous (not verified) Wed, 11/04/2026 - 11:10 Opening: 04 November 2026 Closing: 09 December 2026 The Commission is seeking feedback on upcoming technical guidelines concerning advertising repositories under…",
-      "source": "Shaping Europe's Digital Future",
-      "tier": "2-comissao",
-      "date": "2026-11-04",
-      "url": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-advertising-repositories"
     },
     {
       "title": "AP informeert incassobureaus over verantwoorde inzet AI",
