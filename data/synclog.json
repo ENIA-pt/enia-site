@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-03T22:06:57.816Z",
+  "startedAt": "2026-12-04T11:32:12.823Z",
   "sources": [
     {
       "id": "eurlex-sparql-pt",
@@ -44,7 +44,7 @@
       "ok": true,
       "items": 10,
       "kept": 8,
-      "maisRecente": "2026-12-02"
+      "maisRecente": "2026-12-04"
     },
     {
       "id": "ec-have-your-say",
@@ -348,7 +348,7 @@
       "tier": "8-jurisdicoes",
       "kind": "rss",
       "ok": true,
-      "items": 25,
+      "items": 24,
       "kept": 2,
       "maisRecente": "2026-11-19"
     },
@@ -375,18 +375,18 @@
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 408,
+      "items": 419,
       "kept": 3,
-      "maisRecente": "2026-12-03"
+      "maisRecente": "2026-12-04"
     },
     {
       "id": "arxiv-cs-cy",
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 29,
+      "items": 33,
       "kept": 3,
-      "maisRecente": "2026-12-03"
+      "maisRecente": "2026-12-04"
     },
     {
       "id": "stanford-hai",
@@ -530,7 +530,7 @@
       "ok": true,
       "items": 10,
       "kept": 2,
-      "maisRecente": "2026-12-03"
+      "maisRecente": "2026-12-04"
     },
     {
       "id": "techcrunch-ai",
@@ -557,7 +557,7 @@
       "ok": true,
       "items": 22,
       "kept": 1,
-      "maisRecente": "2026-12-03"
+      "maisRecente": "2026-12-04"
     },
     {
       "id": "publico-tec",
@@ -663,7 +663,7 @@
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 1280,
+      "items": 1130,
       "kept": 0,
       "maisRecente": null
     },
@@ -713,14 +713,14 @@
     "inacom-ao",
     "cplp"
   ],
-  "finishedAt": "2026-12-03T22:09:25.725Z",
+  "finishedAt": "2026-12-04T11:34:27.386Z",
   "recolhidos": 48,
   "written": 48,
-  "maisRecente": "2026-12-03",
+  "maisRecente": "2026-12-04",
   "traducao": "DESLIGADA (sem ANTHROPIC_API_KEY)",
   "archive": {
-    "added": 20,
+    "added": 11,
     "curados": 0,
-    "total": 1339
+    "total": 1350
   }
 }
