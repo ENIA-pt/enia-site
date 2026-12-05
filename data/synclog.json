@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-04T11:32:12.823Z",
+  "startedAt": "2026-12-05T04:22:08.562Z",
   "sources": [
     {
       "id": "eurlex-sparql-pt",
@@ -7,8 +7,8 @@
       "kind": "sparql",
       "ok": true,
       "items": 60,
-      "kept": 1,
-      "maisRecente": "2026-11-26"
+      "kept": 0,
+      "maisRecente": null
     },
     {
       "id": "eurlex-oj-l",
@@ -23,10 +23,10 @@
       "id": "op-cellar-atom",
       "tier": "1-lei",
       "kind": "atom",
-      "ok": true,
+      "ok": false,
       "items": 0,
       "kept": 0,
-      "maisRecente": null
+      "error": "HTTP 403"
     },
     {
       "id": "ec-press-corner",
@@ -77,10 +77,10 @@
       "id": "europarl-think-tank",
       "tier": "3-parlamento",
       "kind": "rss",
-      "ok": true,
+      "ok": false,
       "items": 0,
       "kept": 0,
-      "maisRecente": null
+      "error": "HTTP 404"
     },
     {
       "id": "consilium-press",
@@ -134,7 +134,7 @@
       "ok": true,
       "items": 10,
       "kept": 2,
-      "maisRecente": "2026-11-27"
+      "maisRecente": "2026-12-04"
     },
     {
       "id": "aepd",
@@ -179,7 +179,7 @@
       "ok": false,
       "items": 0,
       "kept": 0,
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "id": "anacom-legislacao",
@@ -188,7 +188,7 @@
       "ok": false,
       "items": 0,
       "kept": 0,
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "id": "anacom-imprensa",
@@ -197,7 +197,7 @@
       "ok": false,
       "items": 0,
       "kept": 0,
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "id": "anacom-consultas",
@@ -206,7 +206,7 @@
       "ok": false,
       "items": 0,
       "kept": 0,
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "id": "dre-pt",
@@ -431,7 +431,7 @@
       "ok": true,
       "items": 10,
       "kept": 1,
-      "maisRecente": "2026-11-23"
+      "maisRecente": "2026-12-03"
     },
     {
       "id": "oii",
@@ -539,7 +539,7 @@
       "ok": true,
       "items": 20,
       "kept": 2,
-      "maisRecente": "2026-12-03"
+      "maisRecente": "2026-12-05"
     },
     {
       "id": "theverge-ai",
@@ -548,7 +548,7 @@
       "ok": true,
       "items": 10,
       "kept": 2,
-      "maisRecente": "2026-12-03"
+      "maisRecente": "2026-12-04"
     },
     {
       "id": "eco-pt",
@@ -556,17 +556,17 @@
       "kind": "rss",
       "ok": true,
       "items": 22,
-      "kept": 1,
+      "kept": 2,
       "maisRecente": "2026-12-04"
     },
     {
       "id": "publico-tec",
       "tier": "11-imprensa",
       "kind": "rss",
-      "ok": true,
+      "ok": false,
       "items": 0,
       "kept": 0,
-      "maisRecente": null
+      "error": "HTTP 404"
     },
     {
       "id": "mlex",
@@ -591,9 +591,9 @@
       "tier": "12-industria",
       "kind": "rss",
       "ok": true,
-      "items": 1444,
+      "items": 1446,
       "kept": 2,
-      "maisRecente": "2026-12-03"
+      "maisRecente": "2026-12-04"
     },
     {
       "id": "deepmind",
@@ -663,7 +663,7 @@
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 1130,
+      "items": 1285,
       "kept": 0,
       "maisRecente": null
     },
@@ -678,6 +678,8 @@
     }
   ],
   "warnings": [
+    "[op-cellar-atom] HTTP 403",
+    "[europarl-think-tank] HTTP 404",
     "[consilium-press] HTTP 403",
     "[edpb] HTTP 404",
     "[edps] HTTP 404",
@@ -685,10 +687,10 @@
     "[aepd] HTTP 500",
     "[garante] HTTP 404",
     "[ico-uk] HTTP 404",
-    "[anacom-noticias] fetch failed",
-    "[anacom-legislacao] fetch failed",
-    "[anacom-imprensa] fetch failed",
-    "[anacom-consultas] fetch failed",
+    "[anacom-noticias] HTTP 403",
+    "[anacom-legislacao] HTTP 403",
+    "[anacom-imprensa] HTTP 403",
+    "[anacom-consultas] HTTP 403",
     "[traficom-fi] HTTP 404",
     "[bundesnetzagentur-de] HTTP 404",
     "[agid-it] HTTP 404",
@@ -698,6 +700,7 @@
     "[alan-turing] HTTP 403",
     "[euractiv-tech] HTTP 403",
     "[euronews-next] HTTP 404",
+    "[publico-tec] HTTP 404",
     "[anthropic-news] HTTP 404",
     "[mistral] HTTP 404",
     "[anpd-br] HTTP 404",
@@ -713,14 +716,14 @@
     "inacom-ao",
     "cplp"
   ],
-  "finishedAt": "2026-12-04T11:34:27.386Z",
+  "finishedAt": "2026-12-05T04:22:53.163Z",
   "recolhidos": 48,
   "written": 48,
-  "maisRecente": "2026-12-04",
+  "maisRecente": "2026-12-05",
   "traducao": "DESLIGADA (sem ANTHROPIC_API_KEY)",
   "archive": {
-    "added": 11,
+    "added": 9,
     "curados": 0,
-    "total": 1350
+    "total": 1359
   }
 }

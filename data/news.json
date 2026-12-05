@@ -1,14 +1,78 @@
 {
-  "generated": "2026-12-04T11:34:27.385Z",
+  "generated": "2026-12-05T04:22:53.163Z",
   "window": "últimos 45 dias",
   "items": [
     {
-      "title": "Da pressão no orçamento à IA: os novos desafios para as marcas",
-      "summary": "Os consumidores portugueses estão a gerir os seus orçamentos com maior cautela, numa altura em que aumenta a pressão sobre as despesas essenciais e se torna mais difícil poupar. Em paralelo, a inteligência artificial (IA) está a ganhar espaço no processo de…",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-05",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    },
+    {
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\"…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-04",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
+    },
+    {
+      "title": "Silicon Valley, is this your king?",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-04",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
+    },
+    {
+      "title": "IA à solta, trancas de criptografia pós-quântica na Defesa",
+      "summary": "Depois de 13 anos, o Conceito Estratégico de Segurança Nacional vai ser revisto. A proposta do Governo ainda tem de correr o circuito de discussão, mas a sua chegada só peca por tardia. Em mais de uma década muito mudou no cenário geopolítico que influência…",
       "source": "ECO",
       "tier": "11-imprensa",
       "date": "2026-12-04",
-      "url": "https://eco.sapo.pt/2026/12/04/da-pressao-no-orcamento-a-ia-os-novos-desafios-para-as-marcas/"
+      "url": "https://eco.sapo.pt/opiniao/ia-a-solta-trancas-de-criptografia-pos-quantica-na-defesa/"
+    },
+    {
+      "title": "Após sobressalto, Centro de Cibersegurança explica como manter dados seguros na era pós-quântica",
+      "summary": "A autoridade portuguesa em matéria de cibersegurança emitiu recomendações técnicas e estratégicas às organizações nacionais, no final de uma semana de sobressalto global com a possibilidade de os modelos mais avançados de inteligência artificial (IA) -- como…",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-04",
+      "url": "https://eco.sapo.pt/2026/12/04/depois-do-sobressalto-cncs-explica-como-manter-os-dados-seguros-na-era-pos-quantica/"
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-04",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-04",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-04",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+    },
+    {
+      "title": "Journée RGPD à Poitiers: des échanges au cœur des enjeux numériques",
+      "summary": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement, ouvert par la présidente de la CNIL, Marie-Laure Denis, a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à l’intelligence…",
+      "source": "CNIL",
+      "tier": "4-dados",
+      "date": "2026-12-04",
+      "url": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers"
     },
     {
       "title": "Here’s how AI is hijacking the drug industry from the inside",
@@ -75,36 +139,20 @@
       "url": "https://arxiv.org/abs/2612.05386"
     },
     {
-      "title": "Silicon Valley, is this your king?",
-      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else…",
-      "source": "The Verge AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-03",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-04",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
     },
     {
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\"…",
-      "source": "The Verge AI",
-      "tier": "11-imprensa",
+      "title": "Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms",
+      "summary": "CSET’s Owen J. Daniels was featured in an article published by The Associated Press. The article explores how lawmakers are considering new safeguards to address AI-related risks while balancing innovation, public concerns, and differing political priorities.…",
+      "source": "CSET Georgetown",
+      "tier": "9-investigacao",
       "date": "2026-12-03",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
-    },
-    {
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "source": "TechCrunch AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-03",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
-    },
-    {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "source": "TechCrunch AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-03",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+      "url": "https://cset.georgetown.edu/article/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/"
     },
     {
       "title": "FRA joins the first in-person meeting of the AI Act Advisory Forum",
@@ -113,14 +161,6 @@
       "tier": "4-dados",
       "date": "2026-12-03",
       "url": "https://fra.europa.eu/en/news/2026/fra-joins-first-person-meeting-ai-act-advisory-forum"
-    },
-    {
-      "title": "Rethinking governance for AI at scale",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational…",
-      "source": "MIT Technology Review",
-      "tier": "11-imprensa",
-      "date": "2026-12-03",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
     },
     {
       "title": "Video message by President von der Leyen at the Adopt AI Summit 2026",
@@ -139,14 +179,6 @@
       "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/sven-stevenson/blog-van-gluurbril-naar-hulpbril"
     },
     {
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "source": "OpenAI",
-      "tier": "12-industria",
-      "date": "2026-12-03",
-      "url": "https://openai.com/business/customer-stories/pillsbury"
-    },
-    {
       "title": "As scientific publishing accelerates, can AI help scientists keep up?",
       "summary": "—",
       "source": "Oxford Internet Institute",
@@ -156,7 +188,7 @@
     },
     {
       "title": "Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements",
-      "summary": "European Commission Press release Brussels, 03 Dec 2026 The European Commission has preliminarily found Meta in breach of the Digital Service Act (DSA) to protect its users from scam advertisements on Facebook and Instagram.",
+      "summary": "European Commission Press release Brussels, 03 Dec 2026 The European Commission has preliminarily found Meta in breach of the Digital Service Act (DSA) for failing to protect its users from scam advertisements on Facebook and Instagram.",
       "source": "Comissão Europeia",
       "tier": "2-comissao",
       "date": "2026-12-02",
@@ -203,14 +235,6 @@
       "url": "https://ainowinstitute.org/news/announcement/ai-now-team-updates-3"
     },
     {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "source": "OpenAI",
-      "tier": "12-industria",
-      "date": "2026-12-01",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026"
-    },
-    {
       "title": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation",
       "summary": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation Anonymous (not verified) Mon, 11/30/2026 - 09:11 The European Commission secured commitments from Meta to empower EU users of…",
       "source": "Shaping Europe's Digital Future",
@@ -225,14 +249,6 @@
       "tier": "4-dados",
       "date": "2026-11-27",
       "url": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil"
-    },
-    {
-      "title": "Proposal for a Regulation amending Regulations (EU) 2016/1679, (EU) 2018/1724, (EU) 2018/1725, (EU) 2023/2854, (EU) 2024/1689 and Directives 2002/58/EC, (EU)…",
-      "summary": "—",
-      "source": "EUR-Lex",
-      "tier": "1-lei",
-      "date": "2026-11-26",
-      "url": "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=cellar:14e8d517-e9bd-11f1-b745-01aa75ed71a1"
     },
     {
       "title": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security",
@@ -257,22 +273,6 @@
       "tier": "10-sociedade",
       "date": "2026-11-23",
       "url": "https://www.accessnow.org/datos-para-bienes-comunes-digitales-en-la-era-de-la-ia/?pk_campaign=feed&pk_kwd=datos-para-bienes-comunes-digitales-en-la-era-de-la-ia"
-    },
-    {
-      "title": "Judge the Cyber Apocalypse by the Data, Not the Headlines",
-      "summary": "The technical metrics on AI for cybersecurity now indicate that recent advances are enabling attackers more than defenders and that AI is regularly being used in attacks. This is in line with daily news stories on the “vulnpocalypse” and “Black October.”…",
-      "source": "CSET Georgetown",
-      "tier": "9-investigacao",
-      "date": "2026-11-23",
-      "url": "https://cset.georgetown.edu/article/judge-the-cyber-apocalypse-by-the-data-not-the-headlines/"
-    },
-    {
-      "title": "IA et éducation: une résolution mondiale pour la protection des données",
-      "summary": "En novembre 2026, l’Assemblée mondiale pour la protection de la vie privée (Global Privacy Assembly) a adopté une résolution sur l’intelligence artificielle dans le secteur de l’éducation. La CNIL revient sur les onze principes clés et les engagements pris.",
-      "source": "CNIL",
-      "tier": "4-dados",
-      "date": "2026-11-20",
-      "url": "https://www.cnil.fr/fr/gpa-ia-education"
     },
     {
       "title": "European Digital Infrastructure Consortium launches today to strengthen digital sovereignty in education",

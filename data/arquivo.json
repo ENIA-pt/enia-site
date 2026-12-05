@@ -1,8 +1,16 @@
 {
-  "generated": "2026-12-04T11:34:27.385Z",
+  "generated": "2026-12-05T04:22:53.163Z",
   "nota": "Arquivo integral. O sync diário acrescenta itens novos e nunca remove os antigos. A deduplicação é feita por URL, com o título como recurso.",
-  "count": 1350,
+  "count": 1359,
   "items": [
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-05",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    },
     {
       "title": "Da pressão no orçamento à IA: os novos desafios para as marcas",
       "summary": "Os consumidores portugueses estão a gerir os seus orçamentos com maior cautela, numa altura em que aumenta a pressão sobre as despesas essenciais e se torna mais difícil poupar. Em paralelo, a inteligência artificial (IA) está a ganhar espaço no processo de…",
@@ -66,6 +74,62 @@
       "tier": "9-investigacao",
       "date": "2026-12-04",
       "url": "https://arxiv.org/abs/2612.05386"
+    },
+    {
+      "title": "IA à solta, trancas de criptografia pós-quântica na Defesa",
+      "summary": "Depois de 13 anos, o Conceito Estratégico de Segurança Nacional vai ser revisto. A proposta do Governo ainda tem de correr o circuito de discussão, mas a sua chegada só peca por tardia. Em mais de uma década muito mudou no cenário geopolítico que influência…",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-04",
+      "url": "https://eco.sapo.pt/opiniao/ia-a-solta-trancas-de-criptografia-pos-quantica-na-defesa/"
+    },
+    {
+      "title": "Após sobressalto, Centro de Cibersegurança explica como manter dados seguros na era pós-quântica",
+      "summary": "A autoridade portuguesa em matéria de cibersegurança emitiu recomendações técnicas e estratégicas às organizações nacionais, no final de uma semana de sobressalto global com a possibilidade de os modelos mais avançados de inteligência artificial (IA) -- como…",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-04",
+      "url": "https://eco.sapo.pt/2026/12/04/depois-do-sobressalto-cncs-explica-como-manter-os-dados-seguros-na-era-pos-quantica/"
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-04",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-04",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-04",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+    },
+    {
+      "title": "Journée RGPD à Poitiers: des échanges au cœur des enjeux numériques",
+      "summary": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement, ouvert par la présidente de la CNIL, Marie-Laure Denis, a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à l’intelligence…",
+      "source": "CNIL",
+      "tier": "4-dados",
+      "date": "2026-12-04",
+      "url": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-04",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
     },
     {
       "title": "Google has a new game-making tool for ‘co-creation’ with AI",
@@ -234,6 +298,14 @@
       "tier": "11-imprensa",
       "date": "2026-12-03",
       "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+    },
+    {
+      "title": "Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms",
+      "summary": "CSET’s Owen J. Daniels was featured in an article published by The Associated Press. The article explores how lawmakers are considering new safeguards to address AI-related risks while balancing innovation, public concerns, and differing political priorities.…",
+      "source": "CSET Georgetown",
+      "tier": "9-investigacao",
+      "date": "2026-12-03",
+      "url": "https://cset.georgetown.edu/article/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/"
     },
     {
       "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
