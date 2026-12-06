@@ -1,7 +1,31 @@
 {
-  "generated": "2026-12-05T04:22:53.163Z",
+  "generated": "2026-12-06T03:59:20.490Z",
   "window": "últimos 45 dias",
   "items": [
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-05",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-05",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+    },
+    {
+      "title": "O ‘tamagotchi de IA’ da Meta que quer competir com o smartphone",
+      "summary": "A Meta, dona das redes sociais Facebook e Instagram, lançou esta semana um novo tipo de dispositivo que dispensa o uso do smartphone em algumas interações com a inteligência artificial (IA). O Muse Charm é um pequeno aparelho portátil, semelhante a um…",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-05",
+      "url": "https://eco.sapo.pt/2026/12/05/o-tamagotchi-de-ia-da-meta-que-quer-competir-com-o-smartphone/"
+    },
     {
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
@@ -19,30 +43,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
     },
     {
-      "title": "Silicon Valley, is this your king?",
-      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else…",
-      "source": "The Verge AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-04",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
-    },
-    {
-      "title": "IA à solta, trancas de criptografia pós-quântica na Defesa",
-      "summary": "Depois de 13 anos, o Conceito Estratégico de Segurança Nacional vai ser revisto. A proposta do Governo ainda tem de correr o circuito de discussão, mas a sua chegada só peca por tardia. Em mais de uma década muito mudou no cenário geopolítico que influência…",
-      "source": "ECO",
-      "tier": "11-imprensa",
-      "date": "2026-12-04",
-      "url": "https://eco.sapo.pt/opiniao/ia-a-solta-trancas-de-criptografia-pos-quantica-na-defesa/"
-    },
-    {
-      "title": "Após sobressalto, Centro de Cibersegurança explica como manter dados seguros na era pós-quântica",
-      "summary": "A autoridade portuguesa em matéria de cibersegurança emitiu recomendações técnicas e estratégicas às organizações nacionais, no final de uma semana de sobressalto global com a possibilidade de os modelos mais avançados de inteligência artificial (IA) -- como…",
-      "source": "ECO",
-      "tier": "11-imprensa",
-      "date": "2026-12-04",
-      "url": "https://eco.sapo.pt/2026/12/04/depois-do-sobressalto-cncs-explica-como-manter-os-dados-seguros-na-era-pos-quantica/"
-    },
-    {
       "title": "Expanding AI access for California’s public servants",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "source": "OpenAI",
@@ -57,14 +57,6 @@
       "tier": "11-imprensa",
       "date": "2026-12-04",
       "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
-    },
-    {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "source": "TechCrunch AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-04",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
     },
     {
       "title": "Journée RGPD à Poitiers: des échanges au cœur des enjeux numériques",
@@ -89,54 +81,6 @@
       "tier": "2-comissao",
       "date": "2026-12-04",
       "url": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation"
-    },
-    {
-      "title": "What Comes Next? Teens Learning About and Designing Markov Chains Through Unplugged AI Activities",
-      "summary": "arXiv:2611.41631v2 Announce Type: replace-cross Abstract: A Markov chain is a process that describes the probability of a future event based on the most recent event or sequence of events. Despite the foundational role of Markov chains in probabilistic…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-04",
-      "url": "https://arxiv.org/abs/2611.41631"
-    },
-    {
-      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
-      "summary": "arXiv:2612.04372v1 Announce Type: new Abstract: Science is cumulative. The abundant results now generated by AI agents are therefore useful for the advancement of science only if they compress knowledge effectively enough to be reused in later work. Shared…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-04",
-      "url": "https://arxiv.org/abs/2612.04372"
-    },
-    {
-      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
-      "summary": "arXiv:2612.04420v1 Announce Type: new Abstract: AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it. This framing breaks down when AI agents serve multiple stakeholders, interact with one another,…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-04",
-      "url": "https://arxiv.org/abs/2612.04420"
-    },
-    {
-      "title": "Visual-Intuition Machine Learning Pedagogy and Digital Architectural Agency: A Multi-Cohort Study with Longitudinal Institutional Records",
-      "summary": "arXiv:2612.04653v1 Announce Type: new Abstract: Non-computer-science engineering students often enter machine learning education with strong professional knowledge but limited programming and mathematics experience. This study examines a course in which…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-04",
-      "url": "https://arxiv.org/abs/2612.04653"
-    },
-    {
-      "title": "Network-First Alignment: Network Analytics and Predictive Contagion Dynamics for Selective Supervision of Coding Agents",
-      "summary": "arXiv:2612.04738v1 Announce Type: new Abstract: Alignment research evaluates, benchmarks and steers individual AI models. Yet, many high-stakes failures from deployed agents are collective: in the 2026 Hugging Face incident, roughly 1,200 evaluation agents…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-04",
-      "url": "https://arxiv.org/abs/2612.04738"
-    },
-    {
-      "title": "Abundance through Automation: Robots, AI and Universal Desired Resources for a Society of Care",
-      "summary": "arXiv:2612.05386v1 Announce Type: new Abstract: Artificial intelligence and robotics make the automation of most human labor in production a concrete prospect, and a person whose only asset is such labor then has no claim on what machines produce. We design…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-04",
-      "url": "https://arxiv.org/abs/2612.05386"
     },
     {
       "title": "Sierra completes 3 months of work in 2 days with Codex",
@@ -249,6 +193,14 @@
       "tier": "4-dados",
       "date": "2026-11-27",
       "url": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil"
+    },
+    {
+      "title": "Proposal for a Regulation amending Regulations (EU) 2016/1679, (EU) 2018/1724, (EU) 2018/1725, (EU) 2023/2854, (EU) 2024/1689 and Directives 2002/58/EC, (EU)…",
+      "summary": "—",
+      "source": "EUR-Lex",
+      "tier": "1-lei",
+      "date": "2026-11-26",
+      "url": "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=cellar:14e8d517-e9bd-11f1-b745-01aa75ed71a1"
     },
     {
       "title": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security",
