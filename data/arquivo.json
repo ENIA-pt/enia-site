@@ -1,8 +1,48 @@
 {
-  "generated": "2026-12-06T03:59:20.490Z",
+  "generated": "2026-12-07T04:17:43.169Z",
   "nota": "Arquivo integral. O sync diário acrescenta itens novos e nunca remove os antigos. A deduplicação é feita por URL, com o título como recurso.",
-  "count": 1362,
+  "count": 1367,
   "items": [
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-06",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    },
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-06",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+    },
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-06",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    },
+    {
+      "title": "YouTube is demonetizing AI music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-06",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+    },
+    {
+      "title": "Atrofia",
+      "summary": "Há uma ideia particularmente sedutora na atual corrida à IA, a eliminação da fricção. Menos tempo a analisar documentação. Menos trabalho manual. Menos passos até uma decisão. Menos pessoas envolvidas. Mais velocidade. Para uma indústria como a seguradora,…",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-06",
+      "url": "https://eco.sapo.pt/opiniao/atrofia/"
+    },
     {
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
