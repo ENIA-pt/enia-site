@@ -1,7 +1,127 @@
 {
-  "generated": "2026-12-08T08:13:07.426Z",
+  "generated": "2026-12-09T07:41:52.901Z",
   "window": "últimos 45 dias",
   "items": [
+    {
+      "title": "A IA não está a transformar a criatividade. Está a transformar a forma como a produzimos",
+      "summary": "Todos os anos, a época de Natal coloca as marcas perante um dos seus maiores desafios, seja apenas pela necessidade de criar campanhas memoráveis, seja pela complexidade de as executar à escala exigida pelos consumidores atuais. Uma única campanha já não vive…",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-09",
+      "url": "https://eco.sapo.pt/opiniao/a-ia-nao-esta-a-transformar-a-criatividade-esta-a-transformar-a-forma-como-a-produzimos/"
+    },
+    {
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.11759"
+    },
+    {
+      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+      "summary": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.11765"
+    },
+    {
+      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.11771"
+    },
+    {
+      "title": "Distillation, Organizational Weakness, and the Lag of Chinese AI Developers: ByteDance as a Case Study",
+      "summary": "arXiv:2612.11833v1 Announce Type: new Abstract: Between February and September 2026, US AI companies and government agencies accused eight Chinese AI developers of distillation -- which is the training, often without permission, of one model on outputs…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.11833"
+    },
+    {
+      "title": "AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation",
+      "summary": "arXiv:2612.11930v1 Announce Type: new Abstract: From lawyers to real estate brokers, delegation from principals to agents is ubiquitous in human society. Fiduciary principles have long governed entrusted discretion in human relationships, protecting those…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.11930"
+    },
+    {
+      "title": "AI swarms and democracy: Expert forecasts of threats, countermeasures, and opportunities",
+      "summary": "arXiv:2612.12012v1 Announce Type: new Abstract: Coordinated networks of AI agents that maintain persistent identities, adapt to human responses, and operate across platforms ('AI swarms') are now feasible, yet their effect on democracy is uncertain. Here, we…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.12012"
+    },
+    {
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-08",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+    },
+    {
+      "title": "The AI Ethics Brief #205: Where We Actually Stand on AI",
+      "summary": "Introducing the State of AI Ethics Report, Volume 8 (2026) Source",
+      "source": "Montreal AI Ethics Institute",
+      "tier": "9-investigacao",
+      "date": "2026-12-08",
+      "url": "https://montrealethics.ai/the-ai-ethics-brief-205-where-we-actually-stand-on-ai/"
+    },
+    {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-08",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    },
+    {
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-08",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+    },
+    {
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-08",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-08",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+    },
+    {
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-08",
+      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/"
+    },
+    {
+      "title": "AI safety can’t wait",
+      "summary": "The post AI safety can’t wait appeared first on Microsoft On the Issues.",
+      "source": "Microsoft On the Issues",
+      "tier": "12-industria",
+      "date": "2026-12-08",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    },
     {
       "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
       "summary": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7 décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de mémorisation de données…",
@@ -11,36 +131,20 @@
       "url": "https://www.cnil.fr/fr/paname"
     },
     {
-      "title": "What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models",
-      "summary": "arXiv:2612.06496v1 Announce Type: new Abstract: Under the EU AI Act, providers of general-purpose AI models with systemic risk must run state-of-the-art evaluations and document their results and limitations. That evidence is only useful if a reviewer can…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
+      "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+      "summary": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act baertal Tue, 12/08/2026 - 09:16 The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA):…",
+      "source": "Shaping Europe's Digital Future",
+      "tier": "2-comissao",
       "date": "2026-12-08",
-      "url": "https://arxiv.org/abs/2612.06496"
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act"
     },
     {
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations.…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "source": "OpenAI",
+      "tier": "12-industria",
       "date": "2026-12-08",
-      "url": "https://arxiv.org/abs/2612.06323"
-    },
-    {
-      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-      "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-08",
-      "url": "https://arxiv.org/abs/2612.06327"
-    },
-    {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-      "source": "TechCrunch AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-07",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
     },
     {
       "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
@@ -51,68 +155,20 @@
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704"
     },
     {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "source": "TechCrunch AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-07",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
-    },
-    {
-      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\"…",
-      "source": "The Verge AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-07",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
-    },
-    {
-      "title": "Dos juros à IA, o que defende o próximo presidente do BCE",
-      "summary": "Durante cerca de duas horas, Pablo Hernández de Cos foi testado (e com nota positiva) no Parlamento Europeu nos mais diversos temas, desde a política monetária aos desequilíbrios orçamentais na Zona Euro até ao impacto da Inteligência Artificial e do Euro…",
-      "source": "ECO",
-      "tier": "11-imprensa",
-      "date": "2026-12-07",
-      "url": "https://eco.sapo.pt/especiais/dos-juros-a-ia-o-que-defende-o-proximo-presidente-do-bce/"
-    },
-    {
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is…",
-      "source": "MIT Technology Review",
-      "tier": "11-imprensa",
-      "date": "2026-12-07",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
-    },
-    {
-      "title": "NATO leva “muito a sério” ameaças ligadas à IA",
-      "summary": "A NATO leva “muito a sério” as ameaças colocadas pela Inteligência Artificial (IA) à segurança dos sistemas encriptados, afirmou esta segunda-feira o secretário-geral da Aliança, Mark Rutte. “Para nós, a IA está em todo o lado, ela é decisiva e nós temos de…",
-      "source": "ECO",
-      "tier": "11-imprensa",
-      "date": "2026-12-07",
-      "url": "https://eco.sapo.pt/2026/12/07/nato-leva-muito-a-serio-ameacas-ligadas-a-ia/"
-    },
-    {
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real…",
-      "source": "The Verge AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-07",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
-    },
-    {
-      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief…",
-      "source": "MIT Technology Review",
-      "tier": "11-imprensa",
-      "date": "2026-12-07",
-      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
-    },
-    {
       "title": "AP: AI versnelt bijna onbeheersbaar, tweedeling samenleving dreigt",
       "summary": "De ontwikkeling en het gebruik van artificiële intelligentie (AI) gaan veel sneller dan verwacht. Dat biedt grote maatschappelijke en economische kansen. Maar niet iedereen is in staat die kansen in gelijke mate te benutten. De samenleving is hier onvoldoende…",
       "source": "Autoriteit Persoonsgegevens",
       "tier": "4-dados",
       "date": "2026-12-07",
       "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-ai-versnelt-bijna-onbeheersbaar-tweedeling-samenleving-dreigt"
+    },
+    {
+      "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
+      "summary": "CSET research was featured in an article published by The Guardian examining growing concerns about artificial intelligence safety and calls for stronger regulation. The article highlights CSET’s analysis of AI safety measures and efforts to address the risks…",
+      "source": "CSET Georgetown",
+      "tier": "9-investigacao",
+      "date": "2026-12-04",
+      "url": "https://cset.georgetown.edu/article/from-global-regulation-to-kill-switch-five-ways-the-world-could-rein-in-ai/"
     },
     {
       "title": "Expanding AI access for California’s public servants",
@@ -139,22 +195,6 @@
       "url": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation"
     },
     {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "source": "OpenAI",
-      "tier": "12-industria",
-      "date": "2026-12-04",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-    },
-    {
-      "title": "Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms",
-      "summary": "CSET’s Owen J. Daniels was featured in an article published by The Associated Press. The article explores how lawmakers are considering new safeguards to address AI-related risks while balancing innovation, public concerns, and differing political priorities.…",
-      "source": "CSET Georgetown",
-      "tier": "9-investigacao",
-      "date": "2026-12-03",
-      "url": "https://cset.georgetown.edu/article/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/"
-    },
-    {
       "title": "Video message by President von der Leyen at the Adopt AI Summit 2026",
       "summary": "European Commission Speech Brussels, 03 Dec 2026 President Macron, dear Emmanuel, Ladies and gentlemen, Welcome to the 2026 Adopt AI Summit. You have come together from different countries, industries, and dis...",
       "source": "Comissão Europeia",
@@ -177,30 +217,6 @@
       "tier": "9-investigacao",
       "date": "2026-12-03",
       "url": "https://www.oii.ox.ac.uk/as-scientific-publishing-accelerates-can-ai-help-scientists-keep-up/"
-    },
-    {
-      "title": "Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements",
-      "summary": "European Commission Press release Brussels, 03 Dec 2026 The European Commission has preliminarily found Meta in breach of the Digital Service Act (DSA) for failing to protect its users from scam advertisements on Facebook and Instagram.",
-      "source": "Comissão Europeia",
-      "tier": "2-comissao",
-      "date": "2026-12-02",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670"
-    },
-    {
-      "title": "Statement by President von der Leyen at the European Tech Creators Summit",
-      "summary": "European Commission Statement Paris, 02 Dec 2026 Thank you, dear President, dear Emmanuel, dear Prime Minister, dear Rob, for hosting this summit. We are entering a new phase in the development of AI. One in w...",
-      "source": "Comissão Europeia",
-      "tier": "2-comissao",
-      "date": "2026-12-02",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2671"
-    },
-    {
-      "title": "AI for schools: What families and schools can expect from Microsoft",
-      "summary": "School leaders, teachers, and parents have told us the same thing: educators need to remain in control of how students learn, and they want clear information to make decisions about AI in the classroom. This fall, Microsoft became the first AI provider to…",
-      "source": "Microsoft On the Issues",
-      "tier": "12-industria",
-      "date": "2026-12-02",
-      "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/"
     },
     {
       "title": "EU ban on AI ‘nudification' apps starts to apply",
@@ -241,14 +257,6 @@
       "tier": "2-comissao",
       "date": "2026-11-25",
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial"
-    },
-    {
-      "title": "The AI Ethics Brief #204: Surveillance Pricing Reaches Parliament",
-      "summary": "Introducing the State of AI Ethics Report, Volume 8 (2026) Source",
-      "source": "Montreal AI Ethics Institute",
-      "tier": "9-investigacao",
-      "date": "2026-11-24",
-      "url": "https://montrealethics.ai/the-ai-ethics-brief-204-surveillance-pricing-reaches-parliament/"
     },
     {
       "title": "Nuestros datos, nuestras reglas: Gobernanza de datos para bienes comunes digitales en la era de la IA",
@@ -321,14 +329,6 @@
       "tier": "10-sociedade",
       "date": "2026-11-17",
       "url": "https://algorithmwatch.org/en/google-ai-overviews-state-elections/"
-    },
-    {
-      "title": "Commission hosts Apply AI Summit to boost Europe’s AI innovation and uptake",
-      "summary": "Commission hosts Apply AI Summit to boost Europe’s AI innovation and uptake Anonymous (not verified) Mon, 11/16/2026 - 13:43 Nearly 1,000 high-level policymakers, start-ups, industry leaders and researchers will take part in the Apply AI Summit in Brussels…",
-      "source": "Shaping Europe's Digital Future",
-      "tier": "2-comissao",
-      "date": "2026-11-16",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-hosts-apply-ai-summit-boost-europes-ai-innovation-and-uptake"
     },
     {
       "title": "Prohibited AI Practices under the AI Act",

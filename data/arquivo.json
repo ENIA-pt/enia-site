@@ -1,8 +1,64 @@
 {
-  "generated": "2026-12-08T08:13:07.426Z",
+  "generated": "2026-12-09T07:41:52.901Z",
   "nota": "Arquivo integral. O sync diário acrescenta itens novos e nunca remove os antigos. A deduplicação é feita por URL, com o título como recurso.",
-  "count": 1380,
+  "count": 1398,
   "items": [
+    {
+      "title": "A IA não está a transformar a criatividade. Está a transformar a forma como a produzimos",
+      "summary": "Todos os anos, a época de Natal coloca as marcas perante um dos seus maiores desafios, seja apenas pela necessidade de criar campanhas memoráveis, seja pela complexidade de as executar à escala exigida pelos consumidores atuais. Uma única campanha já não vive…",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-09",
+      "url": "https://eco.sapo.pt/opiniao/a-ia-nao-esta-a-transformar-a-criatividade-esta-a-transformar-a-forma-como-a-produzimos/"
+    },
+    {
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.11759"
+    },
+    {
+      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+      "summary": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.11765"
+    },
+    {
+      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.11771"
+    },
+    {
+      "title": "Distillation, Organizational Weakness, and the Lag of Chinese AI Developers: ByteDance as a Case Study",
+      "summary": "arXiv:2612.11833v1 Announce Type: new Abstract: Between February and September 2026, US AI companies and government agencies accused eight Chinese AI developers of distillation -- which is the training, often without permission, of one model on outputs…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.11833"
+    },
+    {
+      "title": "AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation",
+      "summary": "arXiv:2612.11930v1 Announce Type: new Abstract: From lawyers to real estate brokers, delegation from principals to agents is ubiquitous in human society. Fiduciary principles have long governed entrusted discretion in human relationships, protecting those…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.11930"
+    },
+    {
+      "title": "AI swarms and democracy: Expert forecasts of threats, countermeasures, and opportunities",
+      "summary": "arXiv:2612.12012v1 Announce Type: new Abstract: Coordinated networks of AI agents that maintain persistent identities, adapt to human responses, and operate across platforms ('AI swarms') are now feasible, yet their effect on democracy is uncertain. Here, we…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.12012"
+    },
     {
       "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
       "summary": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7 décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de mémorisation de données…",
@@ -34,6 +90,86 @@
       "tier": "9-investigacao",
       "date": "2026-12-08",
       "url": "https://arxiv.org/abs/2612.06327"
+    },
+    {
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-08",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+    },
+    {
+      "title": "The AI Ethics Brief #205: Where We Actually Stand on AI",
+      "summary": "Introducing the State of AI Ethics Report, Volume 8 (2026) Source",
+      "source": "Montreal AI Ethics Institute",
+      "tier": "9-investigacao",
+      "date": "2026-12-08",
+      "url": "https://montrealethics.ai/the-ai-ethics-brief-205-where-we-actually-stand-on-ai/"
+    },
+    {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-08",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    },
+    {
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-08",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+    },
+    {
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-08",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-08",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+    },
+    {
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-08",
+      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/"
+    },
+    {
+      "title": "AI safety can’t wait",
+      "summary": "The post AI safety can’t wait appeared first on Microsoft On the Issues.",
+      "source": "Microsoft On the Issues",
+      "tier": "12-industria",
+      "date": "2026-12-08",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    },
+    {
+      "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+      "summary": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act baertal Tue, 12/08/2026 - 09:16 The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA):…",
+      "source": "Shaping Europe's Digital Future",
+      "tier": "2-comissao",
+      "date": "2026-12-08",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act"
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-08",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
     },
     {
       "title": "Instinct and DoorDash team up for agent-led deliveries",
@@ -298,6 +434,14 @@
       "tier": "12-industria",
       "date": "2026-12-04",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    },
+    {
+      "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
+      "summary": "CSET research was featured in an article published by The Guardian examining growing concerns about artificial intelligence safety and calls for stronger regulation. The article highlights CSET’s analysis of AI safety measures and efforts to address the risks…",
+      "source": "CSET Georgetown",
+      "tier": "9-investigacao",
+      "date": "2026-12-04",
+      "url": "https://cset.georgetown.edu/article/from-global-regulation-to-kill-switch-five-ways-the-world-could-rein-in-ai/"
     },
     {
       "title": "Google has a new game-making tool for ‘co-creation’ with AI",
