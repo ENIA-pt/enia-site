@@ -1,8 +1,96 @@
 {
-  "generated": "2026-12-09T07:41:52.901Z",
+  "generated": "2026-12-10T11:17:46.045Z",
   "nota": "Arquivo integral. O sync diário acrescenta itens novos e nunca remove os antigos. A deduplicação é feita por URL, com o título como recurso.",
-  "count": 1398,
+  "count": 1418,
   "items": [
+    {
+      "title": "How best to protect democratic resilience in the digital age",
+      "summary": "Language English Press release 0 Secondary theme Data Artificial intelligence and big data EU Charter of Fundamental Rights Title III: Equality Article 21 - Non-discrimination Highlights Report / Paper / Summary 18 November 2021 Directive (EU) 2017/541 on…",
+      "source": "FRA",
+      "tier": "4-dados",
+      "date": "2026-12-10",
+      "url": "https://fra.europa.eu/en/news/2026/how-best-protect-democratic-resilience-digital-age"
+    },
+    {
+      "title": "Workshop explores fundamental rights impact assessments for AI",
+      "summary": "Language English Press release 0 Secondary theme Data Artificial intelligence and big data EU Charter of Fundamental Rights Title III: Equality Article 21 - Non-discrimination Highlights Report / Paper / Summary 18 November 2021 Directive (EU) 2017/541 on…",
+      "source": "FRA",
+      "tier": "4-dados",
+      "date": "2026-12-10",
+      "url": "https://fra.europa.eu/en/news/2026/workshop-explores-fundamental-rights-impact-assessments-ai"
+    },
+    {
+      "title": "EDRi-gram 10 December 2026",
+      "summary": "What has the EDRi network been up to over the past few weeks? Find out the latest digital rights news in our regular newsletter. In this edition: EDRi 2026 in review, stopping AI data grab, spyware victims call for justice in Brussels, & more! The post…",
+      "source": "EDRi",
+      "tier": "10-sociedade",
+      "date": "2026-12-10",
+      "url": "https://edri.org/our-work/edri-gram-10-december-2026/"
+    },
+    {
+      "title": "Privacy-enhancing technologies were meant to protect people. Why are they becoming an excuse to weaken the rules?",
+      "summary": "Some companies want legal advantages for using privacy-enhancing technologies (PETs). That argument is now making its way into the deregulation debates, most notably through the Digital Omnibus on Data. Research shows how these tools can strengthen Big Tech’s…",
+      "source": "EDRi",
+      "tier": "10-sociedade",
+      "date": "2026-12-10",
+      "url": "https://edri.org/our-work/privacy-enhancing-technologies-were-meant-to-protect-people-why-are-they-becoming-an-excuse-to-weaken-the-rules/"
+    },
+    {
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "summary": "arXiv:2612.13901v1 Announce Type: new Abstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.13901"
+    },
+    {
+      "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+      "summary": "arXiv:2612.13974v1 Announce Type: new Abstract: When standardizing on a single agent harness, system prompts, context rules, and tool sets become homogeneous, causing agents to share identical blind spots. This phenomenon of shared blindness severely…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.13974"
+    },
+    {
+      "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+      "summary": "arXiv:2612.14029v1 Announce Type: new Abstract: As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.14029"
+    },
+    {
+      "title": "The Kate Chopin experiment: comparing generative AI and human creative writing fictional narrative processes",
+      "summary": "arXiv:2612.13802v1 Announce Type: new Abstract: This project aims to understand the underlying process by which humans and Large Language Models (LLMs) undertake complex creative writing tasks. Using a series of semi-structured interviews with ten human…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.13802"
+    },
+    {
+      "title": "Agreement and Run-to-Run Stability of LLM-Generated Programming Skill Profiles: An Exploratory Study",
+      "summary": "arXiv:2612.13930v1 Announce Type: new Abstract: Learning analytics systems need reliable learner profiles to guide instructional support, but the agreement and consistency of large language model (LLM) skill estimates remain unclear. We compared three LLMs…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.13930"
+    },
+    {
+      "title": "Automated Rubric-Based Grading of Handwritten Programming Examinations with Multimodal LLMs",
+      "summary": "arXiv:2612.13946v1 Announce Type: new Abstract: Handwritten examinations remain common in programming courses, but automated assessment and learning analytics largely assume typed responses. We examined how well large language models (LLMs) grade handwritten…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.13946"
+    },
+    {
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-10",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
+    },
     {
       "title": "A IA não está a transformar a criatividade. Está a transformar a forma como a produzimos",
       "summary": "Todos os anos, a época de Natal coloca as marcas perante um dos seus maiores desafios, seja apenas pela necessidade de criar campanhas memoráveis, seja pela complexidade de as executar à escala exigida pelos consumidores atuais. Uma única campanha já não vive…",
@@ -58,6 +146,78 @@
       "tier": "9-investigacao",
       "date": "2026-12-09",
       "url": "https://arxiv.org/abs/2612.12012"
+    },
+    {
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-09",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+    },
+    {
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-09",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-09",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-09",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+    },
+    {
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-09",
+      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/"
+    },
+    {
+      "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+      "summary": "NIST has released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0.",
+      "source": "NIST",
+      "tier": "6-normas",
+      "date": "2026-12-09",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+    },
+    {
+      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-09",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-09",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
+    {
+      "title": "Toezichthouders bieden begeleiding bij innovatieve AI-ontwikkeling",
+      "summary": "AI-ontwikkelaars kunnen vanaf vandaag bij toezichthouders terecht voor deskundige begeleiding bij de ontwikkeling van innovatieve AI-systemen. Staatssecretaris Willemijn Aerdts van Digitale Economie en Soevereiniteit heeft vandaag de Dutch AI Regulatory…",
+      "source": "Autoriteit Persoonsgegevens",
+      "tier": "4-dados",
+      "date": "2026-12-09",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/toezichthouders-bieden-begeleiding-bij-innovatieve-ai-ontwikkeling"
     },
     {
       "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
