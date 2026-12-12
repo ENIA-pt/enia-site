@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-11T12:03:59.460Z",
+  "generated": "2026-12-12T12:21:08.461Z",
   "nota": "Arquivo integral. O sync diário acrescenta itens novos e nunca remove os antigos. A deduplicação é feita por URL, com o título como recurso.",
-  "count": 1437,
+  "count": 1444,
   "items": [
     {
       "title": "Só 6% dos adultos utilizam inteligência artificial diariamente para trabalhar",
@@ -82,6 +82,54 @@
       "tier": "9-investigacao",
       "date": "2026-12-11",
       "url": "https://arxiv.org/abs/2612.15524"
+    },
+    {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-11",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+    },
+    {
+      "title": "Ministra da Justiça alerta para perigos da IA junto dos jovens advogados",
+      "summary": "A ministra da Justiça, Rita Alarcão Júdice, alertou esta sexta-feira que o futuro da advocacia pode estar em perigo com a transformação tecnológica, em especial com a Inteligência Artificial, que pode colocar em causa a clássica formação dos jovens advogados.…",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-11",
+      "url": "https://eco.sapo.pt/2026/12/11/ministra-da-justica-alerta-para-perigos-da-ia-junto-dos-jovens-advogados/"
+    },
+    {
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-11",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-11",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+    },
+    {
+      "title": "Who Do Americans Trust to Verify We’re Human Online?",
+      "summary": "As AI makes bots, impersonation, and fraud easier to implement and harder to detect, calls for online verification mechanisms are growing. In a forthcoming CSET report, results from a national survey of U.S. adults reveal that Americans want to know who’s…",
+      "source": "CSET Georgetown",
+      "tier": "9-investigacao",
+      "date": "2026-12-11",
+      "url": "https://cset.georgetown.edu/article/who-do-americans-trust-to-verify-were-human-online/"
+    },
+    {
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-11",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/"
     },
     {
       "title": "How best to protect democratic resilience in the digital age",
@@ -234,6 +282,14 @@
       "tier": "12-industria",
       "date": "2026-12-10",
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    },
+    {
+      "title": "AI Now’s Senior Fellow Aya Ibrahim Testifies Before House Committee on Homeland Security",
+      "summary": "On Thursday, December 10th, 2026, AI Now’s Senior Economic and National Security Fellow Aya Ibrahim testified before the U.S. House Committee on Homeland Security at a hearing convened by the Subcommittee on Cybersecurity and Infrastructure Protection…",
+      "source": "AI Now Institute",
+      "tier": "9-investigacao",
+      "date": "2026-12-10",
+      "url": "https://ainowinstitute.org/news/announcement/ai-nows-senior-fellow-aya-ibrahim-testifies-before-house-committee-on-homeland-security"
     },
     {
       "title": "A IA não está a transformar a criatividade. Está a transformar a forma como a produzimos",
