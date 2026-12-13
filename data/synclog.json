@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-12T12:19:10.652Z",
+  "startedAt": "2026-12-13T09:59:26.514Z",
   "sources": [
     {
       "id": "eurlex-sparql-pt",
@@ -167,10 +167,10 @@
       "id": "ico-uk",
       "tier": "4-dados",
       "kind": "rss",
-      "ok": true,
+      "ok": false,
       "items": 0,
       "kept": 0,
-      "maisRecente": null
+      "error": "HTTP 404"
     },
     {
       "id": "anacom-noticias",
@@ -375,9 +375,9 @@
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 403,
-      "kept": 3,
-      "maisRecente": "2026-12-12"
+      "items": 0,
+      "kept": 0,
+      "maisRecente": null
     },
     {
       "id": "arxiv-cs-cy",
@@ -422,7 +422,7 @@
       "ok": true,
       "items": 10,
       "kept": 1,
-      "maisRecente": "2026-12-10"
+      "maisRecente": "2026-12-11"
     },
     {
       "id": "cset",
@@ -539,7 +539,7 @@
       "ok": true,
       "items": 20,
       "kept": 2,
-      "maisRecente": "2026-12-11"
+      "maisRecente": "2026-12-12"
     },
     {
       "id": "theverge-ai",
@@ -548,7 +548,7 @@
       "ok": true,
       "items": 10,
       "kept": 2,
-      "maisRecente": "2026-12-11"
+      "maisRecente": "2026-12-12"
     },
     {
       "id": "eco-pt",
@@ -556,8 +556,8 @@
       "kind": "rss",
       "ok": true,
       "items": 22,
-      "kept": 1,
-      "maisRecente": "2026-12-11"
+      "kept": 2,
+      "maisRecente": "2026-12-13"
     },
     {
       "id": "publico-tec",
@@ -663,7 +663,7 @@
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 2304,
+      "items": 2382,
       "kept": 2,
       "maisRecente": "2026-12-10"
     },
@@ -684,6 +684,7 @@
     "[cnpd] HTTP 404",
     "[aepd] HTTP 500",
     "[garante] HTTP 404",
+    "[ico-uk] HTTP 404",
     "[anacom-noticias] fetch failed",
     "[anacom-legislacao] fetch failed",
     "[anacom-imprensa] fetch failed",
@@ -713,14 +714,14 @@
     "inacom-ao",
     "cplp"
   ],
-  "finishedAt": "2026-12-12T12:21:08.462Z",
-  "recolhidos": 45,
-  "written": 45,
-  "maisRecente": "2026-12-12",
+  "finishedAt": "2026-12-13T10:01:35.860Z",
+  "recolhidos": 43,
+  "written": 43,
+  "maisRecente": "2026-12-13",
   "traducao": "DESLIGADA (sem ANTHROPIC_API_KEY)",
   "archive": {
-    "added": 7,
+    "added": 4,
     "curados": 0,
-    "total": 1444
+    "total": 1448
   }
 }

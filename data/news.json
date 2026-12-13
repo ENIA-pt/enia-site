@@ -1,30 +1,30 @@
 {
-  "generated": "2026-12-12T12:21:08.461Z",
+  "generated": "2026-12-13T10:01:35.860Z",
   "window": "últimos 45 dias",
   "items": [
     {
-      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-      "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-12",
-      "url": "https://arxiv.org/abs/2612.15599"
+      "title": "O reino da ‘nuvem’ e IA em Las Vegas quer entrar no mundo real",
+      "summary": "Um homem de casaco dourado vislumbra-se entre os milhares de pessoas que estão a visitar o centro de exposições da 15ª edição da conferência anual da Amazon Web Services (AWS) em Las Vegas, nos Estados Unidos. Em todo o mundo, existem entre 100 a 300 golden…",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-13",
+      "url": "https://eco.sapo.pt/reportagem/o-reino-da-nuvem-e-ia-em-las-vegas-quer-entrar-no-mundo-real/"
     },
     {
-      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
-      "summary": "arXiv:2612.15820v1 Announce Type: new Abstract: In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelligence (AI) and its impact on…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
       "date": "2026-12-12",
-      "url": "https://arxiv.org/abs/2612.15820"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
     },
     {
-      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
-      "summary": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
       "date": "2026-12-12",
-      "url": "https://arxiv.org/abs/2612.15841"
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
     },
     {
       "title": "Google’s SynthID Detector is checking for C2PA metadata now",
@@ -43,12 +43,12 @@
       "url": "https://eco.sapo.pt/2026/12/11/ministra-da-justica-alerta-para-perigos-da-ia-junto-dos-jovens-advogados/"
     },
     {
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige…",
-      "source": "The Verge AI",
-      "tier": "11-imprensa",
+      "title": "AI Now’s Ajeet Singh, Advisor on Health and AI, Testifies Before New York City’s Committee on Health",
+      "summary": "On Friday, December 11th, 2026, AI Now’s Ajeet Singh, Advisor on Health and AI, testified before a New York City Council hearing on “The Use of Artificial Intelligence in Public Health and Healthcare.” In his testimony, Dr. Singh discusses the systemic…",
+      "source": "AI Now Institute",
+      "tier": "9-investigacao",
       "date": "2026-12-11",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+      "url": "https://ainowinstitute.org/news/announcement/ai-nows-ajeet-singh-advisor-on-health-and-ai-testifies-before-new-york-citys-committee-on-health"
     },
     {
       "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
@@ -83,14 +83,6 @@
       "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
     },
     {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "source": "TechCrunch AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-11",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
-    },
-    {
       "title": "ISOC_EB_AIN2 - \"Dataset: updated data\"",
       "summary": "Artificial intelligence by NACE Rev. 2 activity",
       "source": "Eurostat",
@@ -105,14 +97,6 @@
       "tier": "9-investigacao",
       "date": "2026-12-10",
       "url": "https://ec.europa.eu/eurostat/databrowser/product/page/ISOC_R_EB_AIN2"
-    },
-    {
-      "title": "AI Now’s Senior Fellow Aya Ibrahim Testifies Before House Committee on Homeland Security",
-      "summary": "On Thursday, December 10th, 2026, AI Now’s Senior Economic and National Security Fellow Aya Ibrahim testified before the U.S. House Committee on Homeland Security at a hearing convened by the Subcommittee on Cybersecurity and Infrastructure Protection…",
-      "source": "AI Now Institute",
-      "tier": "9-investigacao",
-      "date": "2026-12-10",
-      "url": "https://ainowinstitute.org/news/announcement/ai-nows-senior-fellow-aya-ibrahim-testifies-before-house-committee-on-homeland-security"
     },
     {
       "title": "Grote belangstelling voor eerste pilot grondrechtenbeoordeling AI (FRIA)",
