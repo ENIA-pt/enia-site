@@ -1,14 +1,94 @@
 {
-  "generated": "2026-12-13T10:01:35.860Z",
+  "generated": "2026-12-14T10:46:07.786Z",
   "window": "últimos 45 dias",
   "items": [
     {
-      "title": "O reino da ‘nuvem’ e IA em Las Vegas quer entrar no mundo real",
-      "summary": "Um homem de casaco dourado vislumbra-se entre os milhares de pessoas que estão a visitar o centro de exposições da 15ª edição da conferência anual da Amazon Web Services (AWS) em Las Vegas, nos Estados Unidos. Em todo o mundo, existem entre 100 a 300 golden…",
+      "title": "Lince Capital investe dois milhões em empresa de IA do Porto",
+      "summary": "A sociedade de capital de risco portuguesa Lince Capital anunciou esta segunda-feira que liderou uma ronda de financiamento de 2,6 milhões de euros na empresa Volis, especializada em agentes de inteligência artificial (IA) aplicada a tarefas dentro das…",
       "source": "ECO",
       "tier": "11-imprensa",
+      "date": "2026-12-14",
+      "url": "https://eco.sapo.pt/2026/12/14/lince-capital-investe-dois-milhoes-em-empresa-de-ia-do-porto/"
+    },
+    {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-14",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+    },
+    {
+      "title": "Conexus quer faturar 1,5 milhões com “exército de agentes de IA” a ajudar empresas",
+      "summary": "A Conexus, consultora tecnológica que ajuda as empresas a melhorar e acelerar, através da inteligência artificial (IA), processos operacionais e contabilísticos, quer alcançar uma faturação superior a 1,5 milhões de euros no próximo ano. O foco está agora em…",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-14",
+      "url": "https://eco.sapo.pt/2026/12/14/conexus-quer-faturar-15-milhoes-com-exercito-de-agentes-de-ia-a-ajudar-empresas/"
+    },
+    {
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "summary": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.17405"
+    },
+    {
+      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "summary": "arXiv:2612.17425v1 Announce Type: new Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.17425"
+    },
+    {
+      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "summary": "arXiv:2612.17446v1 Announce Type: new Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.17446"
+    },
+    {
+      "title": "Generated Data, Real Consequences: Why LLMs Are Inappropriate for Development Aid Targeting",
+      "summary": "arXiv:2612.17356v1 Announce Type: new Abstract: Large language models (LLMs) can match demographic group means in opinion survey contexts, prompting interest in their use for generating synthetic household data in development economics. We evaluate the…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.17356"
+    },
+    {
+      "title": "Rethinking Content Moderation via Severity-Aware Ranking",
+      "summary": "arXiv:2612.17365v1 Announce Type: new Abstract: Online video content moderation is critical for protecting minors. Violations are increasingly implicit and context-dependent: a swimwear is innocuous in a vlog but high-risk with suggestive posing. Yet,…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.17365"
+    },
+    {
+      "title": "A Qualitative Study of Ethical Practices in Production Machine Learning Systems",
+      "summary": "arXiv:2612.17391v1 Announce Type: new Abstract: Machine learning systems are frequently deployed for high-risk use cases, from evaluating loan applications to predicting recidivism. The ethical issues surrounding the research and development of machine…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.17391"
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
       "date": "2026-12-13",
-      "url": "https://eco.sapo.pt/reportagem/o-reino-da-nuvem-e-ia-em-las-vegas-quer-entrar-no-mundo-real/"
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-13",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
     },
     {
       "title": "Researchers derailed AI cyberattacks with video games",
@@ -19,14 +99,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
     },
     {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "source": "TechCrunch AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-12",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
-    },
-    {
       "title": "Google’s SynthID Detector is checking for C2PA metadata now",
       "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was…",
       "source": "The Verge AI",
@@ -35,28 +107,12 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
     },
     {
-      "title": "Ministra da Justiça alerta para perigos da IA junto dos jovens advogados",
-      "summary": "A ministra da Justiça, Rita Alarcão Júdice, alertou esta sexta-feira que o futuro da advocacia pode estar em perigo com a transformação tecnológica, em especial com a Inteligência Artificial, que pode colocar em causa a clássica formação dos jovens advogados.…",
-      "source": "ECO",
-      "tier": "11-imprensa",
-      "date": "2026-12-11",
-      "url": "https://eco.sapo.pt/2026/12/11/ministra-da-justica-alerta-para-perigos-da-ia-junto-dos-jovens-advogados/"
-    },
-    {
       "title": "AI Now’s Ajeet Singh, Advisor on Health and AI, Testifies Before New York City’s Committee on Health",
       "summary": "On Friday, December 11th, 2026, AI Now’s Ajeet Singh, Advisor on Health and AI, testified before a New York City Council hearing on “The Use of Artificial Intelligence in Public Health and Healthcare.” In his testimony, Dr. Singh discusses the systemic…",
       "source": "AI Now Institute",
       "tier": "9-investigacao",
       "date": "2026-12-11",
       "url": "https://ainowinstitute.org/news/announcement/ai-nows-ajeet-singh-advisor-on-health-and-ai-testifies-before-new-york-citys-committee-on-health"
-    },
-    {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-      "source": "TechCrunch AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-11",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
     },
     {
       "title": "Who Do Americans Trust to Verify We’re Human Online?",
@@ -73,14 +129,6 @@
       "tier": "11-imprensa",
       "date": "2026-12-11",
       "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/"
-    },
-    {
-      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and…",
-      "source": "MIT Technology Review",
-      "tier": "11-imprensa",
-      "date": "2026-12-11",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
     },
     {
       "title": "ISOC_EB_AIN2 - \"Dataset: updated data\"",

@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-13T09:59:26.514Z",
+  "startedAt": "2026-12-14T10:45:18.337Z",
   "sources": [
     {
       "id": "eurlex-sparql-pt",
@@ -77,10 +77,10 @@
       "id": "europarl-think-tank",
       "tier": "3-parlamento",
       "kind": "rss",
-      "ok": true,
+      "ok": false,
       "items": 0,
       "kept": 0,
-      "maisRecente": null
+      "error": "HTTP 404"
     },
     {
       "id": "consilium-press",
@@ -179,7 +179,7 @@
       "ok": false,
       "items": 0,
       "kept": 0,
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "id": "anacom-legislacao",
@@ -188,7 +188,7 @@
       "ok": false,
       "items": 0,
       "kept": 0,
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "id": "anacom-imprensa",
@@ -197,7 +197,7 @@
       "ok": false,
       "items": 0,
       "kept": 0,
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "id": "anacom-consultas",
@@ -206,7 +206,7 @@
       "ok": false,
       "items": 0,
       "kept": 0,
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "id": "dre-pt",
@@ -284,10 +284,10 @@
       "id": "etsi",
       "tier": "6-normas",
       "kind": "rss",
-      "ok": true,
+      "ok": false,
       "items": 0,
       "kept": 0,
-      "maisRecente": null
+      "error": "HTTP 525"
     },
     {
       "id": "oecd-ai",
@@ -348,7 +348,7 @@
       "tier": "8-jurisdicoes",
       "kind": "rss",
       "ok": true,
-      "items": 25,
+      "items": 24,
       "kept": 1,
       "maisRecente": "2026-11-19"
     },
@@ -375,18 +375,18 @@
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 0,
-      "kept": 0,
-      "maisRecente": null
+      "items": 381,
+      "kept": 3,
+      "maisRecente": "2026-12-14"
     },
     {
       "id": "arxiv-cs-cy",
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 0,
-      "kept": 0,
-      "maisRecente": null
+      "items": 47,
+      "kept": 3,
+      "maisRecente": "2026-12-14"
     },
     {
       "id": "stanford-hai",
@@ -530,7 +530,7 @@
       "ok": true,
       "items": 10,
       "kept": 2,
-      "maisRecente": "2026-12-11"
+      "maisRecente": "2026-12-14"
     },
     {
       "id": "techcrunch-ai",
@@ -539,7 +539,7 @@
       "ok": true,
       "items": 20,
       "kept": 2,
-      "maisRecente": "2026-12-12"
+      "maisRecente": "2026-12-13"
     },
     {
       "id": "theverge-ai",
@@ -557,7 +557,7 @@
       "ok": true,
       "items": 22,
       "kept": 2,
-      "maisRecente": "2026-12-13"
+      "maisRecente": "2026-12-14"
     },
     {
       "id": "publico-tec",
@@ -663,7 +663,7 @@
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 2382,
+      "items": 2076,
       "kept": 2,
       "maisRecente": "2026-12-10"
     },
@@ -678,6 +678,7 @@
     }
   ],
   "warnings": [
+    "[europarl-think-tank] HTTP 404",
     "[consilium-press] HTTP 403",
     "[edpb] HTTP 404",
     "[edps] HTTP 404",
@@ -685,14 +686,15 @@
     "[aepd] HTTP 500",
     "[garante] HTTP 404",
     "[ico-uk] HTTP 404",
-    "[anacom-noticias] fetch failed",
-    "[anacom-legislacao] fetch failed",
-    "[anacom-imprensa] fetch failed",
-    "[anacom-consultas] fetch failed",
+    "[anacom-noticias] HTTP 403",
+    "[anacom-legislacao] HTTP 403",
+    "[anacom-imprensa] HTTP 403",
+    "[anacom-consultas] HTTP 403",
     "[traficom-fi] HTTP 404",
     "[bundesnetzagentur-de] HTTP 404",
     "[agid-it] HTTP 404",
     "[iso] HTTP 403",
+    "[etsi] HTTP 525",
     "[oecd-ai] HTTP 404",
     "[coe-ai] HTTP 403",
     "[alan-turing] HTTP 403",
@@ -714,14 +716,14 @@
     "inacom-ao",
     "cplp"
   ],
-  "finishedAt": "2026-12-13T10:01:35.860Z",
-  "recolhidos": 43,
-  "written": 43,
-  "maisRecente": "2026-12-13",
+  "finishedAt": "2026-12-14T10:46:07.787Z",
+  "recolhidos": 49,
+  "written": 49,
+  "maisRecente": "2026-12-14",
   "traducao": "DESLIGADA (sem ANTHROPIC_API_KEY)",
   "archive": {
-    "added": 4,
+    "added": 11,
     "curados": 0,
-    "total": 1448
+    "total": 1459
   }
 }
