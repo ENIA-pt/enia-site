@@ -1,8 +1,136 @@
 {
-  "generated": "2026-12-14T10:46:07.786Z",
+  "generated": "2026-12-15T16:50:18.391Z",
   "nota": "Arquivo integral. O sync diário acrescenta itens novos e nunca remove os antigos. A deduplicação é feita por URL, com o título como recurso.",
-  "count": 1459,
+  "count": 1477,
   "items": [
+    {
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually,…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-15",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots"
+    },
+    {
+      "title": "Public’s new trading platform is built around AI",
+      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-15",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform"
+    },
+    {
+      "title": "Victoria garante remuneração de 3% no PPR Confiança em 2027",
+      "summary": "A Victoria Seguros vai remunerar a 3% o capital aplicado no produto Victoria Confiança PPR durante 2027, uma subida de dois pontos percentuais face à taxa garantida de 1% praticada em 2026. A remuneração é líquida de encargos de gestão e não existem comissões…",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-15",
+      "url": "https://eco.sapo.pt/2026/12/15/victoria-garante-remuneracao-de-3-no-ppr-confianca-em-2027/"
+    },
+    {
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-15",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+    },
+    {
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-15",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+    },
+    {
+      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-15",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
+    },
+    {
+      "title": "A risky bet on “AI”: Why CADA won’t deliver digital sovereignty, and what will",
+      "summary": "In June 2026, the European Commission published its Tech Sovereignty Package, including the Cloud and AI Development Act (CADA). CADA aims to triple the EU’s data centre capacity by 2035, push an “AI first” principle onto public administrations and private…",
+      "source": "EDRi",
+      "tier": "10-sociedade",
+      "date": "2026-12-15",
+      "url": "https://edri.org/our-work/a-risky-bet-on-ai-why-cada-wont-deliver-digital-sovereignty-and-what-will/"
+    },
+    {
+      "title": "Frontiers of privacy: defending digital rights in the age of advanced AI",
+      "summary": "The first report in our new series on AI, privacy, and security examines how current AI development and deployment threatens the privacy and digital security of at-risk groups. The post Frontiers of privacy: defending digital rights in the age of advanced AI…",
+      "source": "Access Now",
+      "tier": "10-sociedade",
+      "date": "2026-12-15",
+      "url": "https://www.accessnow.org/publication/frontiers-of-privacy-part-1/"
+    },
+    {
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-15",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-15",
+      "url": "https://openai.com/index/enterprise-ai-in-2027"
+    },
+    {
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "summary": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.19048"
+    },
+    {
+      "title": "The Last Mile of Model Safety: Targeted Model Repair",
+      "summary": "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.19057"
+    },
+    {
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "summary": "arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.19067"
+    },
+    {
+      "title": "Intelligent Feedback for Individualized Introductory Programming Exercises",
+      "summary": "arXiv:2612.19867v1 Announce Type: new Abstract: This paper proposes a method to improve programming instruction in an interdisciplinary Bachelor of Science and Technology program by integrating Artificial Intelligence (AI) into the code assessment process.…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.19867"
+    },
+    {
+      "title": "From Predictive Evidence to Ethical Judgment: A Retrospective Audit of Automobile Insurance Models",
+      "summary": "arXiv:2612.20338v1 Announce Type: new Abstract: Insurance AI raises questions about consent, discrimination, explainability, and institutional responsibility. This paper develops five ethical standards through Kantian, utilitarian, and Rawlsian perspectives…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.20338"
+    },
+    {
+      "title": "Is it \"the student\" or \"the misconception\"? Scaling feedback with large language models and examining when it helps",
+      "summary": "arXiv:2612.21169v1 Announce Type: new Abstract: Digital learning platforms can tell students their answer is wrong, but writing error-specific hints for every common wrong answer is difficult to scale. With input from two experienced teachers, we used a large…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.21169"
+    },
     {
       "title": "Lince Capital investe dois milhões em empresa de IA do Porto",
       "summary": "A sociedade de capital de risco portuguesa Lince Capital anunciou esta segunda-feira que liderou uma ronda de financiamento de 2,6 milhões de euros na empresa Volis, especializada em agentes de inteligência artificial (IA) aplicada a tarefas dentro das…",
@@ -76,6 +204,14 @@
       "url": "https://arxiv.org/abs/2612.17391"
     },
     {
+      "title": "Is insurance the answer?",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-14",
+      "url": "https://openai.com/index/is-insurance-the-answer"
+    },
+    {
       "title": "O reino da ‘nuvem’ e IA em Las Vegas quer entrar no mundo real",
       "summary": "Um homem de casaco dourado vislumbra-se entre os milhares de pessoas que estão a visitar o centro de exposições da 15ª edição da conferência anual da Amazon Web Services (AWS) em Las Vegas, nos Estados Unidos. Em todo o mundo, existem entre 100 a 300 golden…",
       "source": "ECO",
@@ -98,6 +234,14 @@
       "tier": "11-imprensa",
       "date": "2026-12-13",
       "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+    },
+    {
+      "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+      "summary": "CSET’s Jacob Feldgoise was featured in an article published by The Wall Street Journal. The article examines congressional efforts to prevent advanced Nvidia AI chips from being smuggled into China through new tracking technology. The post The One-Millisecond…",
+      "source": "CSET Georgetown",
+      "tier": "9-investigacao",
+      "date": "2026-12-13",
+      "url": "https://cset.georgetown.edu/article/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china/"
     },
     {
       "title": "Researchers derailed AI cyberattacks with video games",
