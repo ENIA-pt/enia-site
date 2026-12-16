@@ -1,8 +1,64 @@
 {
-  "generated": "2026-12-15T16:50:18.391Z",
+  "generated": "2026-12-16T10:13:09.740Z",
   "nota": "Arquivo integral. O sync diário acrescenta itens novos e nunca remove os antigos. A deduplicação é feita por URL, com o título como recurso.",
-  "count": 1477,
+  "count": 1493,
   "items": [
+    {
+      "title": "IA com recursos próprios: a disciplina que torna a inovação sustentável",
+      "summary": "As organizações europeias decidiram investir em inteligência artificial e pagar a fatura do próprio bolso. Dados recentes do inquérito SAFE do Banco Central Europeu1 revelam que 49% das empresas da zona euro planeiam investir em tecnologias e ferramentas de…",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-16",
+      "url": "https://eco.sapo.pt/2026/12/16/ia-com-recursos-proprios-a-disciplina-que-torna-a-inovacao-sustentavel/"
+    },
+    {
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.22966"
+    },
+    {
+      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+      "summary": "arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.22994"
+    },
+    {
+      "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
+      "summary": "arXiv:2612.23011v1 Announce Type: new Abstract: An AI score alone is not a contract. The buyer and seller must also agree on which events count, what proof is needed, when the result is final, and what it costs to check. We set out an Industrial Verification…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.23011"
+    },
+    {
+      "title": "An Approach to Quantifying the Impact of Artificial Intelligence on the Sciences: Perspectives from Biomedicine",
+      "summary": "arXiv:2612.23016v1 Announce Type: new Abstract: Machine learning (ML) is ubiquitous in biomedical science, yet prior evidence on its implementation relies almost entirely on manual systematic reviews that do not scale beyond a few hundred papers. We present a…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.23016"
+    },
+    {
+      "title": "The Social Mind of LLMs: Psychometric and Decision Bias Profiling of Large Language Models",
+      "summary": "arXiv:2612.23021v1 Announce Type: new Abstract: As AI psychometrics expands, human psychological inventories are increasingly applied to Large Language Models (LLMs). This study examines whether explicit questionnaire scores in LLMs reflect human-like latent…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.23021"
+    },
+    {
+      "title": "Same Polls, Different Forecasts: AI Assistants and Prediction Markets before Brazil's 2026 First Round",
+      "summary": "arXiv:2612.23022v1 Announce Type: new Abstract: We examine 24 retrospectively documented daily forecast records from ChatGPT, Claude and Gemini for Brazil's presidential first round of 4 October 2026. Contemporaneous corroboration differs across assistants,…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.23022"
+    },
     {
       "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
       "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually,…",
@@ -130,6 +186,78 @@
       "tier": "9-investigacao",
       "date": "2026-12-15",
       "url": "https://arxiv.org/abs/2612.21169"
+    },
+    {
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-15",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+    },
+    {
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-15",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+    },
+    {
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-15",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+    },
+    {
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-15",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+    },
+    {
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-15",
+      "url": "https://openai.com/index/the-judgement-bubble"
+    },
+    {
+      "title": "Remarks by Executive Vice-President Mînzatu on the Quality Jobs Act",
+      "summary": "European Commission Speech Strasbourg, 15 Dec 2026 The world of work has changed. Our rules must keep pace. Twenty years ago, we did not have AI or today's always-on culture. Today, the European Commission is pr...",
+      "source": "Comissão Europeia",
+      "tier": "2-comissao",
+      "date": "2026-12-15",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2839"
+    },
+    {
+      "title": "ISOC_E_AIAN - \"New dataset\"",
+      "summary": "Enterprises using AI technologies, by type of acquisition and NACE Rev. 2.1 activity",
+      "source": "Eurostat",
+      "tier": "9-investigacao",
+      "date": "2026-12-15",
+      "url": "https://ec.europa.eu/eurostat/databrowser/product/page/ISOC_E_AIAN"
+    },
+    {
+      "title": "ISOC_E_AIAS - \"New dataset\"",
+      "summary": "Enterprises using AI technologies, by type of acquisition and size class",
+      "source": "Eurostat",
+      "tier": "9-investigacao",
+      "date": "2026-12-15",
+      "url": "https://ec.europa.eu/eurostat/databrowser/product/page/ISOC_E_AIAS"
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-15",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
     },
     {
       "title": "Lince Capital investe dois milhões em empresa de IA do Porto",

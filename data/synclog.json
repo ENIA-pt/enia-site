@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-15T16:48:51.586Z",
+  "startedAt": "2026-12-16T10:12:14.686Z",
   "sources": [
     {
       "id": "eurlex-sparql-pt",
@@ -32,10 +32,10 @@
       "id": "ec-press-corner",
       "tier": "2-comissao",
       "kind": "rss",
-      "ok": false,
-      "items": 0,
-      "kept": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "items": 50,
+      "kept": 1,
+      "maisRecente": "2026-12-15"
     },
     {
       "id": "ec-digital-strategy",
@@ -177,7 +177,7 @@
       "tier": "5-nacional",
       "kind": "rss",
       "ok": true,
-      "items": 25,
+      "items": 28,
       "kept": 1,
       "maisRecente": "2026-12-09"
     },
@@ -348,7 +348,7 @@
       "tier": "8-jurisdicoes",
       "kind": "rss",
       "ok": true,
-      "items": 25,
+      "items": 26,
       "kept": 1,
       "maisRecente": "2026-11-19"
     },
@@ -375,18 +375,18 @@
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 751,
+      "items": 453,
       "kept": 3,
-      "maisRecente": "2026-12-15"
+      "maisRecente": "2026-12-16"
     },
     {
       "id": "arxiv-cs-cy",
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 51,
+      "items": 43,
       "kept": 3,
-      "maisRecente": "2026-12-15"
+      "maisRecente": "2026-12-16"
     },
     {
       "id": "stanford-hai",
@@ -557,16 +557,16 @@
       "ok": true,
       "items": 22,
       "kept": 1,
-      "maisRecente": "2026-12-15"
+      "maisRecente": "2026-12-16"
     },
     {
       "id": "publico-tec",
       "tier": "11-imprensa",
       "kind": "rss",
-      "ok": false,
+      "ok": true,
       "items": 0,
       "kept": 0,
-      "error": "HTTP 404"
+      "maisRecente": null
     },
     {
       "id": "mlex",
@@ -591,7 +591,7 @@
       "tier": "12-industria",
       "kind": "rss",
       "ok": true,
-      "items": 1467,
+      "items": 1470,
       "kept": 2,
       "maisRecente": "2026-12-15"
     },
@@ -662,10 +662,10 @@
       "id": "eurostat-catalogo",
       "tier": "9-investigacao",
       "kind": "rss",
-      "ok": false,
-      "items": 0,
-      "kept": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "items": 1938,
+      "kept": 2,
+      "maisRecente": "2026-12-15"
     },
     {
       "id": "enia-manual",
@@ -678,7 +678,6 @@
     }
   ],
   "warnings": [
-    "[ec-press-corner] fetch failed",
     "[consilium-press] HTTP 403",
     "[edpb] HTTP 404",
     "[edps] HTTP 404",
@@ -695,11 +694,9 @@
     "[alan-turing] HTTP 403",
     "[euractiv-tech] HTTP 403",
     "[euronews-next] HTTP 404",
-    "[publico-tec] HTTP 404",
     "[anthropic-news] HTTP 404",
     "[mistral] HTTP 404",
     "[anpd-br] HTTP 404",
-    "[eurostat-catalogo] fetch failed",
     "ANTHROPIC_API_KEY ausente: os itens ficam no texto e na língua originais. Adicionar o segredo no repositório para obter títulos e resumos em pt-PT."
   ],
   "desligadas": [
@@ -712,14 +709,14 @@
     "inacom-ao",
     "cplp"
   ],
-  "finishedAt": "2026-12-15T16:50:18.392Z",
-  "recolhidos": 45,
-  "written": 45,
-  "maisRecente": "2026-12-15",
+  "finishedAt": "2026-12-16T10:13:09.741Z",
+  "recolhidos": 48,
+  "written": 48,
+  "maisRecente": "2026-12-16",
   "traducao": "DESLIGADA (sem ANTHROPIC_API_KEY)",
   "archive": {
-    "added": 18,
+    "added": 16,
     "curados": 0,
-    "total": 1477
+    "total": 1493
   }
 }
