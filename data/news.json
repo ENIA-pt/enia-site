@@ -1,14 +1,94 @@
 {
-  "generated": "2026-12-16T10:13:09.740Z",
+  "generated": "2026-12-17T03:17:07.453Z",
   "window": "últimos 45 dias",
   "items": [
     {
-      "title": "IA com recursos próprios: a disciplina que torna a inovação sustentável",
-      "summary": "As organizações europeias decidiram investir em inteligência artificial e pagar a fatura do próprio bolso. Dados recentes do inquérito SAFE do Banco Central Europeu1 revelam que 49% das empresas da zona euro planeiam investir em tecnologias e ferramentas de…",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-17",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+    },
+    {
+      "title": "Natal: portugueses gastam mais, mas mantêm o cinto apertado",
+      "summary": "Orçamento médio sobe 2,5%, para o valor mais elevado desde 2009, mas inflação condicionaa o consumo. Quase metade dos consumidores já recorreu ou prevê recorrer à IA para escolha de presentes.",
       "source": "ECO",
       "tier": "11-imprensa",
+      "date": "2026-12-17",
+      "url": "https://eco.sapo.pt/2026/12/17/natal-portugueses-gastam-mais-mas-mantem-cinto-apertado/"
+    },
+    {
+      "title": "Governo autoriza Fomento a deter capital da gigafábrica",
+      "summary": "O Banco de Fomento foi autorizado a adquirir uma participação na sociedade da gigafábrica de IA, depois de o Governo ter dito admitido que não previa uma entrada direta do Estado no capital.",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-17",
+      "url": "https://eco.sapo.pt/2026/12/17/governo-autoriza-banco-de-fomento-a-deter-participacao-na-gigafabrica-de-ia/"
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-17",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    },
+    {
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
       "date": "2026-12-16",
-      "url": "https://eco.sapo.pt/2026/12/16/ia-com-recursos-proprios-a-disciplina-que-torna-a-inovacao-sustentavel/"
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+    },
+    {
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-16",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+    },
+    {
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-16",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
+    },
+    {
+      "title": "Modernizing enterprise infrastructure for AI",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-16",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+    },
+    {
+      "title": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act",
+      "summary": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act Anonymous (not verified) Wed, 12/16/2026 - 13:00 The European Commission has accepted AliExpress’ action plan to remedy its infringements of the Digital Services Act…",
+      "source": "Shaping Europe's Digital Future",
+      "tier": "2-comissao",
+      "date": "2026-12-16",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act"
+    },
+    {
+      "title": "Guidelines on trusted flaggers under the Digital Services Act",
+      "summary": "Guidelines on trusted flaggers under the Digital Services Act Anonymous (not verified) Wed, 12/16/2026 - 11:25 The guidelines on trusted flaggers under the Digital Services Act (DSA) support the effective functioning of the mechanism and reinforce its…",
+      "source": "Shaping Europe's Digital Future",
+      "tier": "2-comissao",
+      "date": "2026-12-16",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act"
+    },
+    {
+      "title": "Commission publishes guidelines on trusted flaggers under Digital Services Act",
+      "summary": "European Commission Press release Brussels, 16 Dec 2026 Today, the Commission has adopted guidelines on trusted flaggers under the Digital Services Act (DSA), strengthening the DSA's objective to combat the dissemination of illegal content online, such as…",
+      "source": "Comissão Europeia",
+      "tier": "2-comissao",
+      "date": "2026-12-16",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2849"
     },
     {
       "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
@@ -59,36 +139,12 @@
       "url": "https://arxiv.org/abs/2612.23022"
     },
     {
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "source": "TechCrunch AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-15",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
-    },
-    {
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI…",
-      "source": "The Verge AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-15",
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
-    },
-    {
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-      "source": "TechCrunch AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-15",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
-    },
-    {
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed…",
-      "source": "The Verge AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-15",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-16",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
     },
     {
       "title": "The judgement bubble",
@@ -105,14 +161,6 @@
       "tier": "2-comissao",
       "date": "2026-12-15",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2839"
-    },
-    {
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT…",
-      "source": "MIT Technology Review",
-      "tier": "11-imprensa",
-      "date": "2026-12-15",
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
     },
     {
       "title": "ISOC_E_AIAN - \"New dataset\"",
@@ -145,22 +193,6 @@
       "tier": "10-sociedade",
       "date": "2026-12-15",
       "url": "https://www.accessnow.org/publication/frontiers-of-privacy-part-1/"
-    },
-    {
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be…",
-      "source": "MIT Technology Review",
-      "tier": "11-imprensa",
-      "date": "2026-12-15",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
-    },
-    {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "source": "OpenAI",
-      "tier": "12-industria",
-      "date": "2026-12-15",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
     },
     {
       "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
@@ -201,14 +233,6 @@
       "tier": "1-lei",
       "date": "2026-12-10",
       "url": "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=cellar:d07cee95-f5da-11f1-a9c0-01aa75ed71a1"
-    },
-    {
-      "title": "ANACOM assume a Vice-Presidência do Steering Group da GPAI em 2027",
-      "summary": "Raquel Brízida Castro, Vice-Presidente do Conselho de Administração da ANACOM, foi nomeada Vice-Presidente do Steering Group da Global Partnership on Artificial Intelligence (GPAI) da Organização para a Cooperação e Desenvolvimento Económico.",
-      "source": "ANACOM",
-      "tier": "5-nacional",
-      "date": "2026-12-09",
-      "url": "https://www.anacom.pt/render.jsp?contentId=1864250"
     },
     {
       "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
@@ -315,14 +339,6 @@
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial"
     },
     {
-      "title": "European Digital Infrastructure Consortium launches today to strengthen digital sovereignty in education",
-      "summary": "European Digital Infrastructure Consortium launches today to strengthen digital sovereignty in education Anonymous (not verified) Fri, 11/20/2026 - 11:30 Today, the European Commission and eight Member States are launching the European Digital Infrastructure…",
-      "source": "Shaping Europe's Digital Future",
-      "tier": "2-comissao",
-      "date": "2026-11-20",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/european-digital-infrastructure-consortium-launches-today-strengthen-digital-sovereignty-education"
-    },
-    {
       "title": "Policies on the Use of Generative Super Intelligence in Agency Adjudication; Request for Comments",
       "summary": "The Office of the Chairman of ACUS is requesting public input on the development of policies regarding the use of generative super intelligence, previously referenced as generative artificial intelligence,\\1\\ by agency adjudicators, other agency personnel,…",
       "source": "Federal Register",
@@ -345,14 +361,6 @@
       "tier": "10-sociedade",
       "date": "2026-11-17",
       "url": "https://algorithmwatch.org/en/ai-and-elections/"
-    },
-    {
-      "title": "Commission preliminarily finds Temu in breach of the Digital Services Act for failure to tackle the sale of illegal products",
-      "summary": "Commission preliminarily finds Temu in breach of the Digital Services Act for failure to tackle the sale of illegal products Anonymous (not verified) Tue, 11/17/2026 - 11:11 The European Commission preliminarily found Temu in breach of the Digital Services…",
-      "source": "Shaping Europe's Digital Future",
-      "tier": "2-comissao",
-      "date": "2026-11-17",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-temu-breach-digital-services-act-failure-tackle-sale-illegal"
     },
     {
       "title": "Developing Political Views with AI: What Election-Related Information Do Google’s AI Overviews Provide?",

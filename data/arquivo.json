@@ -1,8 +1,40 @@
 {
-  "generated": "2026-12-16T10:13:09.740Z",
+  "generated": "2026-12-17T03:17:07.453Z",
   "nota": "Arquivo integral. O sync diário acrescenta itens novos e nunca remove os antigos. A deduplicação é feita por URL, com o título como recurso.",
-  "count": 1493,
+  "count": 1505,
   "items": [
+    {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-17",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+    },
+    {
+      "title": "Natal: portugueses gastam mais, mas mantêm o cinto apertado",
+      "summary": "Orçamento médio sobe 2,5%, para o valor mais elevado desde 2009, mas inflação condicionaa o consumo. Quase metade dos consumidores já recorreu ou prevê recorrer à IA para escolha de presentes.",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-17",
+      "url": "https://eco.sapo.pt/2026/12/17/natal-portugueses-gastam-mais-mas-mantem-cinto-apertado/"
+    },
+    {
+      "title": "Governo autoriza Fomento a deter capital da gigafábrica",
+      "summary": "O Banco de Fomento foi autorizado a adquirir uma participação na sociedade da gigafábrica de IA, depois de o Governo ter dito admitido que não previa uma entrada direta do Estado no capital.",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-17",
+      "url": "https://eco.sapo.pt/2026/12/17/governo-autoriza-banco-de-fomento-a-deter-participacao-na-gigafabrica-de-ia/"
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-17",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    },
     {
       "title": "IA com recursos próprios: a disciplina que torna a inovação sustentável",
       "summary": "As organizações europeias decidiram investir em inteligência artificial e pagar a fatura do próprio bolso. Dados recentes do inquérito SAFE do Banco Central Europeu1 revelam que 49% das empresas da zona euro planeiam investir em tecnologias e ferramentas de…",
@@ -58,6 +90,70 @@
       "tier": "9-investigacao",
       "date": "2026-12-16",
       "url": "https://arxiv.org/abs/2612.23022"
+    },
+    {
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-16",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+    },
+    {
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-16",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+    },
+    {
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-16",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
+    },
+    {
+      "title": "Modernizing enterprise infrastructure for AI",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-16",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+    },
+    {
+      "title": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act",
+      "summary": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act Anonymous (not verified) Wed, 12/16/2026 - 13:00 The European Commission has accepted AliExpress’ action plan to remedy its infringements of the Digital Services Act…",
+      "source": "Shaping Europe's Digital Future",
+      "tier": "2-comissao",
+      "date": "2026-12-16",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act"
+    },
+    {
+      "title": "Guidelines on trusted flaggers under the Digital Services Act",
+      "summary": "Guidelines on trusted flaggers under the Digital Services Act Anonymous (not verified) Wed, 12/16/2026 - 11:25 The guidelines on trusted flaggers under the Digital Services Act (DSA) support the effective functioning of the mechanism and reinforce its…",
+      "source": "Shaping Europe's Digital Future",
+      "tier": "2-comissao",
+      "date": "2026-12-16",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act"
+    },
+    {
+      "title": "Commission publishes guidelines on trusted flaggers under Digital Services Act",
+      "summary": "European Commission Press release Brussels, 16 Dec 2026 Today, the Commission has adopted guidelines on trusted flaggers under the Digital Services Act (DSA), strengthening the DSA's objective to combat the dissemination of illegal content online, such as…",
+      "source": "Comissão Europeia",
+      "tier": "2-comissao",
+      "date": "2026-12-16",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2849"
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-16",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
     },
     {
       "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
