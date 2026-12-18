@@ -1,8 +1,24 @@
 {
-  "generated": "2026-12-17T03:17:07.453Z",
+  "generated": "2026-12-18T02:20:55.083Z",
   "nota": "Arquivo integral. O sync diário acrescenta itens novos e nunca remove os antigos. A deduplicação é feita por URL, com o título como recurso.",
-  "count": 1505,
+  "count": 1529,
   "items": [
+    {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-18",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-18",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    },
     {
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
       "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
@@ -34,6 +50,166 @@
       "tier": "11-imprensa",
       "date": "2026-12-17",
       "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    },
+    {
+      "title": "2026 Made the Irrefutable Case for AI Safety. 2027 Must Be the Year to Act on It",
+      "summary": "The post 2026 Made the Irrefutable Case for AI Safety. 2027 Must Be the Year to Act on It appeared first on Partnership on AI.",
+      "source": "Partnership on AI",
+      "tier": "10-sociedade",
+      "date": "2026-12-17",
+      "url": "https://partnershiponai.org/2026-made-the-irrefutable-case-for-ai-safety-2027-must-be-the-year-to-act-on-it/"
+    },
+    {
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-17",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+    },
+    {
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-17",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
+      "title": "Global post-election report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-17",
+      "url": "https://openai.com/index/global-post-election-report"
+    },
+    {
+      "title": "When propaganda becomes entertainment: How AI is changing foreign influence operations",
+      "summary": "New research from the Microsoft Threat Analysis Center (MTAC) identifies two emerging trends in how AI-enabled influence operations are evolving: 1) networks of individuals and small groups producing politically charged content, motivated by commercial…",
+      "source": "Microsoft On the Issues",
+      "tier": "12-industria",
+      "date": "2026-12-17",
+      "url": "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/"
+    },
+    {
+      "title": "McDonald's escolhe Burson como agência global de comunicação",
+      "summary": "\"Não há alterações nos mercados locais\", garante a LPM, agência responsável pela conta de comunicação da McDonald's no mercado português, em resposta ao +M.",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-17",
+      "url": "https://eco.sapo.pt/2026/12/17/mcdonalds-escolhe-burson-como-agencia-global-de-comunicacao/"
+    },
+    {
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-17",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
+    },
+    {
+      "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+      "summary": "NIST is asking forensic examiners to share their methods for spotting deepfaked images, videos and audio.",
+      "source": "NIST",
+      "tier": "6-normas",
+      "date": "2026-12-17",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence"
+    },
+    {
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-17",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
+    },
+    {
+      "title": "ISOC_AI_IAIU - \"Dataset: updated structure and data\"",
+      "summary": "Individuals - use of generative AI tools",
+      "source": "Eurostat",
+      "tier": "9-investigacao",
+      "date": "2026-12-17",
+      "url": "https://ec.europa.eu/eurostat/databrowser/product/page/ISOC_AI_IAIU"
+    },
+    {
+      "title": "ISOC_AI_IAIUXR - \"Dataset: updated structure and data\"",
+      "summary": "Individuals - reasons for not using generative AI tools",
+      "source": "Eurostat",
+      "tier": "9-investigacao",
+      "date": "2026-12-17",
+      "url": "https://ec.europa.eu/eurostat/databrowser/product/page/ISOC_AI_IAIUXR"
+    },
+    {
+      "title": "AP: veel meer datalekken door cyberaanvallen",
+      "summary": "Het aantal datalekken door cyberaanvallen neemt razendsnel toe. De Autoriteit Persoonsgegevens (AP) ziet in de datalekmeldingen aanwijzingen dat deze cyberaanvallen met behulp van artificiële intelligentie (AI) zijn uitgevoerd. Daardoor vinden cyberaanvallen…",
+      "source": "Autoriteit Persoonsgegevens",
+      "tier": "4-dados",
+      "date": "2026-12-17",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-veel-meer-datalekken-door-cyberaanvallen"
+    },
+    {
+      "title": "Forensic Practices in Deepfake Detection",
+      "summary": "The National Institute of Standards and Technology (NIST) at the Department of Commerce requests information from stakeholders in order to gain a better understanding of the operational challenges that super intelligence (SI) (NOTE: See executive order 14434)…",
+      "source": "Federal Register",
+      "tier": "8-jurisdicoes",
+      "date": "2026-12-17",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection"
+    },
+    {
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.25152"
+    },
+    {
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.25160"
+    },
+    {
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "summary": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.25177"
+    },
+    {
+      "title": "Architect of Silence: Persona-prompted Large Language Models Make Minority Population and Social Suffering Invisible",
+      "summary": "arXiv:2612.25166v1 Announce Type: new Abstract: This study aimed to quantitatively examine whether and to what extent persona-prompted large language models (LLMs) can represent minority identities and simulate the life experiences of a human population,…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.25166"
+    },
+    {
+      "title": "From Population Patterns to Individual Insights: Predicting and Interpreting School Withdrawal with Machine Learning",
+      "summary": "arXiv:2612.25168v1 Announce Type: new Abstract: Timely evaluation of school withdrawal and reentry for students with psychological distress remains a major clinical challenge, as current practice often lacks scalability and inter-rater consistency. To address…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.25168"
+    },
+    {
+      "title": "Surveys as Microfoundations of Social Simulations with Large Language Models",
+      "summary": "arXiv:2612.25170v1 Announce Type: new Abstract: Large language models promise to make large-scale social simulations possible. A central question is how to calibrate the artificial populations they simulate. This paper shows how population surveys can provide…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.25170"
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-17",
+      "url": "https://openai.com/business/customer-stories/perfectted"
     },
     {
       "title": "IA com recursos próprios: a disciplina que torna a inovação sustentável",
@@ -154,6 +330,14 @@
       "tier": "12-industria",
       "date": "2026-12-16",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+    },
+    {
+      "title": "AI Now’s Chief AI Scientist Heidy Khlaaf Delivers Keynote at Black Hat Europe 2026",
+      "summary": "On Wednesday, December 9th, 2026, AI Now’s Heidy Khlaaf delivered the opening keynote at Black Hat Europe 2026 entitled: “AI Security is Not AI Safety: The Co-option and Conflation of Security and Safety Methodology in AI.” In her keynote, Dr. Khlaaf…",
+      "source": "AI Now Institute",
+      "tier": "9-investigacao",
+      "date": "2026-12-16",
+      "url": "https://ainowinstitute.org/news/announcement/ai-nows-chief-ai-scientist-heidy-khlaaf-delivers-keynote-at-black-hat-europe-2026"
     },
     {
       "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
@@ -354,6 +538,14 @@
       "tier": "12-industria",
       "date": "2026-12-15",
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+    },
+    {
+      "title": "Trump ‘in the middle of China and Congress’ on AI issue, expert says",
+      "summary": "CSET’s Sam Bresnick joined ABC News to discuss the growing competition between the United States and China in artificial intelligence. During the interview, Bresnick shared his insights on U.S.-China relations and the challenges facing American policymakers…",
+      "source": "CSET Georgetown",
+      "tier": "9-investigacao",
+      "date": "2026-12-15",
+      "url": "https://cset.georgetown.edu/article/trump-in-the-middle-of-china-and-congress-on-ai-issue-expert-says/"
     },
     {
       "title": "Lince Capital investe dois milhões em empresa de IA do Porto",
