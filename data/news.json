@@ -1,22 +1,134 @@
 {
-  "generated": "2026-12-18T02:20:55.083Z",
+  "generated": "2026-12-19T02:13:26.709Z",
   "window": "últimos 45 dias",
   "items": [
     {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to…",
-      "source": "The Verge AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-18",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
-    },
-    {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
       "source": "TechCrunch AI",
       "tier": "11-imprensa",
       "date": "2026-12-18",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+    },
+    {
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-18",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-18",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+    },
+    {
+      "title": "China’s military sought banned Nvidia chips for shadowy air base, records show",
+      "summary": "CSET’s Sam Bresnick was featured in an article published by The Washington Post. The article examines China’s military efforts to acquire restricted Nvidia AI chips despite U.S. export controls. It highlights how the Chinese military is seeking advanced…",
+      "source": "CSET Georgetown",
+      "tier": "9-investigacao",
+      "date": "2026-12-18",
+      "url": "https://cset.georgetown.edu/article/chinas-military-sought-banned-nvidia-chips-for-shadowy-air-base-records-show/"
+    },
+    {
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-18",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+    },
+    {
+      "title": "EU Innovation Hub on Internal Security Annual Event explores technological sovereignty in justice and home affairs",
+      "summary": "Language English Press release 0 Secondary theme Data Artificial intelligence and big data EU Charter of Fundamental Rights Title III: Equality Article 21 - Non-discrimination Highlights Report / Paper / Summary 18 November 2021 Directive (EU) 2017/541 on…",
+      "source": "FRA",
+      "tier": "4-dados",
+      "date": "2026-12-18",
+      "url": "https://fra.europa.eu/en/news/2026/eu-innovation-hub-internal-security-annual-event-explores-technological-sovereignty"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-18",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+      "title": "The shocking methane math of the data center boom",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-18",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+    },
+    {
+      "title": "AP wil Europese aanpak van verboden AI-uitkleedapps",
+      "summary": "Er geldt al een Europees verbod, maar AI-uitkleedapps zijn nog steeds op grote schaal beschikbaar. Dat blijkt uit de eerste melding die de Autoriteit Persoonsgegevens (AP) heeft ontvangen sinds het verbod op 2 december 2026 is ingegaan. De melding gaat over…",
+      "source": "Autoriteit Persoonsgegevens",
+      "tier": "4-dados",
+      "date": "2026-12-18",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-wil-europese-aanpak-van-verboden-ai-uitkleedapps"
+    },
+    {
+      "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+      "summary": "arXiv:2612.29395v1 Announce Type: new Abstract: Agentic AI acts autonomously in the world on behalf of users, and thus raises principal-agent problems, which the legal system addresses through duties of loyalty and care. Corresponding proposals to govern…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.29395"
+    },
+    {
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "summary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.27320"
+    },
+    {
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "summary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.27331"
+    },
+    {
+      "title": "From Functional Superfluity to Social Dispensability: On the Bounded Authority of Technical Success",
+      "summary": "arXiv:2612.27270v1 Announce Type: new Abstract: An AI system can meet an institution's performance criterion without settling whether it may eliminate the human position. We distinguish functional superfluity, a contribution's non-necessity for a selected…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.27270"
+    },
+    {
+      "title": "From student-AI interaction to final artefact: Attributing methodological responsibility in a GenAI-supported postgraduate assignment",
+      "summary": "arXiv:2612.27280v1 Announce Type: new Abstract: Generative AI can contribute directly to the methodological choices through which students turn a research task into a final disciplinary artefact. Assessing such work therefore requires evidence about how…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.27280"
+    },
+    {
+      "title": "Ask Again: How Often Do Large Language Models Give a Different Creative Idea?",
+      "summary": "arXiv:2612.27661v1 Announce Type: new Abstract: People increasingly ask large language models (LLMs) for creative ideas, often more than once. We ask how often a second request brings a different idea. We prompted three LLM systems (Claude through the Claude…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.27661"
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-18",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
     },
     {
       "title": "2026 Made the Irrefutable Case for AI Safety. 2027 Must Be the Year to Act on It",
@@ -27,44 +139,12 @@
       "url": "https://partnershiponai.org/2026-made-the-irrefutable-case-for-ai-safety-2027-must-be-the-year-to-act-on-it/"
     },
     {
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And…",
-      "source": "The Verge AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-17",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
-    },
-    {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "source": "TechCrunch AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-17",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-    },
-    {
-      "title": "Global post-election report",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "source": "OpenAI",
-      "tier": "12-industria",
-      "date": "2026-12-17",
-      "url": "https://openai.com/index/global-post-election-report"
-    },
-    {
       "title": "When propaganda becomes entertainment: How AI is changing foreign influence operations",
       "summary": "New research from the Microsoft Threat Analysis Center (MTAC) identifies two emerging trends in how AI-enabled influence operations are evolving: 1) networks of individuals and small groups producing politically charged content, motivated by commercial…",
       "source": "Microsoft On the Issues",
       "tier": "12-industria",
       "date": "2026-12-17",
       "url": "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/"
-    },
-    {
-      "title": "McDonald's escolhe Burson como agência global de comunicação",
-      "summary": "\"Não há alterações nos mercados locais\", garante a LPM, agência responsável pela conta de comunicação da McDonald's no mercado português, em resposta ao +M.",
-      "source": "ECO",
-      "tier": "11-imprensa",
-      "date": "2026-12-17",
-      "url": "https://eco.sapo.pt/2026/12/17/mcdonalds-escolhe-burson-como-agencia-global-de-comunicacao/"
     },
     {
       "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
@@ -81,14 +161,6 @@
       "tier": "6-normas",
       "date": "2026-12-17",
       "url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence"
-    },
-    {
-      "title": "Why is the world so worried about China’s control of rare earths?",
-      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order…",
-      "source": "MIT Technology Review",
-      "tier": "11-imprensa",
-      "date": "2026-12-17",
-      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
     },
     {
       "title": "ISOC_AI_IAIU - \"Dataset: updated structure and data\"",
@@ -123,62 +195,6 @@
       "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection"
     },
     {
-      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-      "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-17",
-      "url": "https://arxiv.org/abs/2612.25152"
-    },
-    {
-      "title": "Calibrating Agentic LLMs for Clinical Prediction",
-      "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-17",
-      "url": "https://arxiv.org/abs/2612.25160"
-    },
-    {
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-      "summary": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-17",
-      "url": "https://arxiv.org/abs/2612.25177"
-    },
-    {
-      "title": "Architect of Silence: Persona-prompted Large Language Models Make Minority Population and Social Suffering Invisible",
-      "summary": "arXiv:2612.25166v1 Announce Type: new Abstract: This study aimed to quantitatively examine whether and to what extent persona-prompted large language models (LLMs) can represent minority identities and simulate the life experiences of a human population,…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-17",
-      "url": "https://arxiv.org/abs/2612.25166"
-    },
-    {
-      "title": "From Population Patterns to Individual Insights: Predicting and Interpreting School Withdrawal with Machine Learning",
-      "summary": "arXiv:2612.25168v1 Announce Type: new Abstract: Timely evaluation of school withdrawal and reentry for students with psychological distress remains a major clinical challenge, as current practice often lacks scalability and inter-rater consistency. To address…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-17",
-      "url": "https://arxiv.org/abs/2612.25168"
-    },
-    {
-      "title": "Surveys as Microfoundations of Social Simulations with Large Language Models",
-      "summary": "arXiv:2612.25170v1 Announce Type: new Abstract: Large language models promise to make large-scale social simulations possible. A central question is how to calibrate the artificial populations they simulate. This paper shows how population surveys can provide…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-17",
-      "url": "https://arxiv.org/abs/2612.25170"
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "source": "OpenAI",
-      "tier": "12-industria",
-      "date": "2026-12-17",
-      "url": "https://openai.com/business/customer-stories/perfectted"
-    },
-    {
       "title": "AI Now’s Chief AI Scientist Heidy Khlaaf Delivers Keynote at Black Hat Europe 2026",
       "summary": "On Wednesday, December 9th, 2026, AI Now’s Heidy Khlaaf delivered the opening keynote at Black Hat Europe 2026 entitled: “AI Security is Not AI Safety: The Co-option and Conflation of Security and Safety Methodology in AI.” In her keynote, Dr. Khlaaf…",
       "source": "AI Now Institute",
@@ -211,14 +227,6 @@
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2849"
     },
     {
-      "title": "Trump ‘in the middle of China and Congress’ on AI issue, expert says",
-      "summary": "CSET’s Sam Bresnick joined ABC News to discuss the growing competition between the United States and China in artificial intelligence. During the interview, Bresnick shared his insights on U.S.-China relations and the challenges facing American policymakers…",
-      "source": "CSET Georgetown",
-      "tier": "9-investigacao",
-      "date": "2026-12-15",
-      "url": "https://cset.georgetown.edu/article/trump-in-the-middle-of-china-and-congress-on-ai-issue-expert-says/"
-    },
-    {
       "title": "Remarks by Executive Vice-President Mînzatu on the Quality Jobs Act",
       "summary": "European Commission Speech Strasbourg, 15 Dec 2026 The world of work has changed. Our rules must keep pace. Twenty years ago, we did not have AI or today's always-on culture. Today, the European Commission is pr...",
       "source": "Comissão Europeia",
@@ -241,14 +249,6 @@
       "tier": "10-sociedade",
       "date": "2026-12-15",
       "url": "https://www.accessnow.org/publication/frontiers-of-privacy-part-1/"
-    },
-    {
-      "title": "Grote belangstelling voor eerste pilot grondrechtenbeoordeling AI (FRIA)",
-      "summary": "Sinds afgelopen november doen 23 organisaties alvast ervaring op met de grondrechtenbeoordeling voor AI-systemen (FRIA). Vanwege de grote belangstelling heeft de Autoriteit Persoonsgegevens (AP) het aantal deelnemers meer dan verdubbeld. Tijdens de pilot, die…",
-      "source": "Autoriteit Persoonsgegevens",
-      "tier": "4-dados",
-      "date": "2026-12-10",
-      "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/grote-belangstelling-voor-eerste-pilot-grondrechtenbeoordeling-ai-fria"
     },
     {
       "title": "EDRi-gram 10 December 2026",
@@ -297,14 +297,6 @@
       "tier": "2-comissao",
       "date": "2026-12-08",
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act"
-    },
-    {
-      "title": "Journée RGPD à Poitiers: des échanges au cœur des enjeux numériques",
-      "summary": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement, ouvert par la présidente de la CNIL, Marie-Laure Denis, a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à l’intelligence…",
-      "source": "CNIL",
-      "tier": "4-dados",
-      "date": "2026-12-04",
-      "url": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers"
     },
     {
       "title": "Call for evidence on the Digital Services Act evaluation",
