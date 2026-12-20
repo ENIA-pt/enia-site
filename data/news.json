@@ -1,30 +1,54 @@
 {
-  "generated": "2026-12-19T02:13:26.709Z",
+  "generated": "2026-12-20T01:57:51.131Z",
   "window": "últimos 45 dias",
   "items": [
     {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "source": "TechCrunch AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-18",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
-    },
-    {
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy…",
+      "title": "The year AI got better, and the backlash got worse",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly…",
       "source": "The Verge AI",
       "tier": "11-imprensa",
-      "date": "2026-12-18",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+      "date": "2026-12-20",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
     },
     {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
       "source": "TechCrunch AI",
       "tier": "11-imprensa",
-      "date": "2026-12-18",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+      "date": "2026-12-19",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-19",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    },
+    {
+      "title": "Our favorite Installer things of 2026",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-19",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
+    },
+    {
+      "title": "\"Chernobil da IA\". Investigador da Google demite-se e avisa",
+      "summary": "Especialista, até agora ligado à unidade que procura compreender o funcionamento da Inteligência Artificial de forma autónoma, esclarece que não é um \"apocalíptico\" e que continua a acreditar na IA.",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-19",
+      "url": "https://eco.sapo.pt/2026/12/19/chernobil-da-ia-investigador-da-google-demite-se-e-lanca-aviso/"
+    },
+    {
+      "title": "IA encarece computadores e baralha retalhistas em 2027",
+      "summary": "A inteligência artificial está a pressionar os preços dos computadores, que já terão encarecido cerca de 15% em 2026. Para 2027, o setor divide-se entre novas subidas e estabilidade, num reflex",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-19",
+      "url": "https://eco.sapo.pt/2026/12/19/ia-encarece-computadores-e-baralha-retalhistas-em-2027-a-industria-esta-mais-imprevisivel-do-que-nunca/"
     },
     {
       "title": "China’s military sought banned Nvidia chips for shadowy air base, records show",
@@ -33,14 +57,6 @@
       "tier": "9-investigacao",
       "date": "2026-12-18",
       "url": "https://cset.georgetown.edu/article/chinas-military-sought-banned-nvidia-chips-for-shadowy-air-base-records-show/"
-    },
-    {
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to…",
-      "source": "The Verge AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-18",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
     },
     {
       "title": "EU Innovation Hub on Internal Security Annual Event explores technological sovereignty in justice and home affairs",
@@ -73,54 +89,6 @@
       "tier": "4-dados",
       "date": "2026-12-18",
       "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-wil-europese-aanpak-van-verboden-ai-uitkleedapps"
-    },
-    {
-      "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
-      "summary": "arXiv:2612.29395v1 Announce Type: new Abstract: Agentic AI acts autonomously in the world on behalf of users, and thus raises principal-agent problems, which the legal system addresses through duties of loyalty and care. Corresponding proposals to govern…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-18",
-      "url": "https://arxiv.org/abs/2612.29395"
-    },
-    {
-      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-      "summary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-18",
-      "url": "https://arxiv.org/abs/2612.27320"
-    },
-    {
-      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-      "summary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-18",
-      "url": "https://arxiv.org/abs/2612.27331"
-    },
-    {
-      "title": "From Functional Superfluity to Social Dispensability: On the Bounded Authority of Technical Success",
-      "summary": "arXiv:2612.27270v1 Announce Type: new Abstract: An AI system can meet an institution's performance criterion without settling whether it may eliminate the human position. We distinguish functional superfluity, a contribution's non-necessity for a selected…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-18",
-      "url": "https://arxiv.org/abs/2612.27270"
-    },
-    {
-      "title": "From student-AI interaction to final artefact: Attributing methodological responsibility in a GenAI-supported postgraduate assignment",
-      "summary": "arXiv:2612.27280v1 Announce Type: new Abstract: Generative AI can contribute directly to the methodological choices through which students turn a research task into a final disciplinary artefact. Assessing such work therefore requires evidence about how…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-18",
-      "url": "https://arxiv.org/abs/2612.27280"
-    },
-    {
-      "title": "Ask Again: How Often Do Large Language Models Give a Different Creative Idea?",
-      "summary": "arXiv:2612.27661v1 Announce Type: new Abstract: People increasingly ask large language models (LLMs) for creative ideas, often more than once. We ask how often a second request brings a different idea. We prompted three LLM systems (Claude through the Claude…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-18",
-      "url": "https://arxiv.org/abs/2612.27661"
     },
     {
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",

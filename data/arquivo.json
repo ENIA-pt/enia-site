@@ -1,8 +1,56 @@
 {
-  "generated": "2026-12-19T02:13:26.709Z",
+  "generated": "2026-12-20T01:57:51.131Z",
   "nota": "Arquivo integral. O sync diário acrescenta itens novos e nunca remove os antigos. A deduplicação é feita por URL, com o título como recurso.",
-  "count": 1545,
+  "count": 1551,
   "items": [
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-20",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-19",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-19",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    },
+    {
+      "title": "Our favorite Installer things of 2026",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-19",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
+    },
+    {
+      "title": "\"Chernobil da IA\". Investigador da Google demite-se e avisa",
+      "summary": "Especialista, até agora ligado à unidade que procura compreender o funcionamento da Inteligência Artificial de forma autónoma, esclarece que não é um \"apocalíptico\" e que continua a acreditar na IA.",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-19",
+      "url": "https://eco.sapo.pt/2026/12/19/chernobil-da-ia-investigador-da-google-demite-se-e-lanca-aviso/"
+    },
+    {
+      "title": "IA encarece computadores e baralha retalhistas em 2027",
+      "summary": "A inteligência artificial está a pressionar os preços dos computadores, que já terão encarecido cerca de 15% em 2026. Para 2027, o setor divide-se entre novas subidas e estabilidade, num reflex",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-19",
+      "url": "https://eco.sapo.pt/2026/12/19/ia-encarece-computadores-e-baralha-retalhistas-em-2027-a-industria-esta-mais-imprevisivel-do-que-nunca/"
+    },
     {
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
       "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to…",
