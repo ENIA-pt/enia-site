@@ -1,7 +1,23 @@
 {
-  "generated": "2026-12-20T01:57:51.131Z",
+  "generated": "2026-12-21T02:06:11.953Z",
   "window": "últimos 45 dias",
   "items": [
+    {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-21",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-21",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+    },
     {
       "title": "The year AI got better, and the backlash got worse",
       "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly…",
@@ -11,44 +27,28 @@
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
     },
     {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
       "source": "TechCrunch AI",
       "tier": "11-imprensa",
-      "date": "2026-12-19",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+      "date": "2026-12-20",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
     },
     {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "source": "TechCrunch AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-19",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
-    },
-    {
-      "title": "Our favorite Installer things of 2026",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati…",
-      "source": "The Verge AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-19",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
-    },
-    {
-      "title": "\"Chernobil da IA\". Investigador da Google demite-se e avisa",
-      "summary": "Especialista, até agora ligado à unidade que procura compreender o funcionamento da Inteligência Artificial de forma autónoma, esclarece que não é um \"apocalíptico\" e que continua a acreditar na IA.",
+      "title": "\"Seguro quase à Marcelo\" em visita a presépio",
+      "summary": "Não fosse o facto de não ter falado à comunicação social e poder-se-ia dizer que foi um \"Seguro à Marcelo\" que visitou um presépio em Braga, distribuindo beijos e tirando centenas de fotos com o povo.",
       "source": "ECO",
       "tier": "11-imprensa",
-      "date": "2026-12-19",
-      "url": "https://eco.sapo.pt/2026/12/19/chernobil-da-ia-investigador-da-google-demite-se-e-lanca-aviso/"
+      "date": "2026-12-20",
+      "url": "https://eco.sapo.pt/2026/12/20/seguro-quase-a-marcelo-distribui-beijos-e-tira-fotos-em-visita-a-presepio/"
     },
     {
-      "title": "IA encarece computadores e baralha retalhistas em 2027",
-      "summary": "A inteligência artificial está a pressionar os preços dos computadores, que já terão encarecido cerca de 15% em 2026. Para 2027, o setor divide-se entre novas subidas e estabilidade, num reflex",
+      "title": "Autogolo",
+      "summary": "Nuno Oliveira Matos interroga-se por que razão continuamos a tratar a inteligência artificial sobretudo como uma ferramenta para preservar o mesmo modelo de seguradora que nos trouxe até aqui.",
       "source": "ECO",
       "tier": "11-imprensa",
-      "date": "2026-12-19",
-      "url": "https://eco.sapo.pt/2026/12/19/ia-encarece-computadores-e-baralha-retalhistas-em-2027-a-industria-esta-mais-imprevisivel-do-que-nunca/"
+      "date": "2026-12-20",
+      "url": "https://eco.sapo.pt/opiniao/autogolo/"
     },
     {
       "title": "China’s military sought banned Nvidia chips for shadowy air base, records show",
@@ -153,6 +153,14 @@
       "tier": "4-dados",
       "date": "2026-12-17",
       "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-veel-meer-datalekken-door-cyberaanvallen"
+    },
+    {
+      "title": "ANACOM participa em debate sobre o acesso a informação fiável na era da inteligência artificial",
+      "summary": "A Vice-Presidente da ANACOM, Raquel Brízida Castro, participou no Internet Governance Forum 2026, numa sessão dedicada ao acesso a informação fiável na era da inteligência artificial.",
+      "source": "ANACOM",
+      "tier": "5-nacional",
+      "date": "2026-12-17",
+      "url": "https://www.anacom.pt/render.jsp?contentId=1864542"
     },
     {
       "title": "Forensic Practices in Deepfake Detection",
@@ -313,14 +321,6 @@
       "tier": "2-comissao",
       "date": "2026-11-25",
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial"
-    },
-    {
-      "title": "Policies on the Use of Generative Super Intelligence in Agency Adjudication; Request for Comments",
-      "summary": "The Office of the Chairman of ACUS is requesting public input on the development of policies regarding the use of generative super intelligence, previously referenced as generative artificial intelligence,\\1\\ by agency adjudicators, other agency personnel,…",
-      "source": "Federal Register",
-      "tier": "8-jurisdicoes",
-      "date": "2026-11-19",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23539/policies-on-the-use-of-generative-super-intelligence-in-agency-adjudication-request-for-comments"
     },
     {
       "title": "Leading figures condemn Anthropic for reckless race to recursive self-improvement",
