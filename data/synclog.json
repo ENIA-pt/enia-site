@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-21T02:05:23.778Z",
+  "startedAt": "2026-12-22T03:56:15.897Z",
   "sources": [
     {
       "id": "eurlex-sparql-pt",
@@ -34,7 +34,7 @@
       "kind": "rss",
       "ok": true,
       "items": 50,
-      "kept": 2,
+      "kept": 1,
       "maisRecente": "2026-12-16"
     },
     {
@@ -77,10 +77,10 @@
       "id": "europarl-think-tank",
       "tier": "3-parlamento",
       "kind": "rss",
-      "ok": true,
+      "ok": false,
       "items": 0,
       "kept": 0,
-      "maisRecente": null
+      "error": "HTTP 404"
     },
     {
       "id": "consilium-press",
@@ -115,8 +115,8 @@
       "kind": "rss",
       "ok": true,
       "items": 10,
-      "kept": 1,
-      "maisRecente": "2026-12-18"
+      "kept": 0,
+      "maisRecente": null
     },
     {
       "id": "cnpd",
@@ -133,8 +133,8 @@
       "kind": "rss",
       "ok": true,
       "items": 10,
-      "kept": 1,
-      "maisRecente": "2026-12-08"
+      "kept": 0,
+      "maisRecente": null
     },
     {
       "id": "aepd",
@@ -176,37 +176,37 @@
       "id": "anacom-noticias",
       "tier": "5-nacional",
       "kind": "rss",
-      "ok": true,
-      "items": 27,
-      "kept": 2,
-      "maisRecente": "2026-12-17"
+      "ok": false,
+      "items": 0,
+      "kept": 0,
+      "error": "HTTP 403"
     },
     {
       "id": "anacom-legislacao",
       "tier": "5-nacional",
       "kind": "rss",
-      "ok": true,
+      "ok": false,
       "items": 0,
       "kept": 0,
-      "maisRecente": null
+      "error": "HTTP 403"
     },
     {
       "id": "anacom-imprensa",
       "tier": "5-nacional",
       "kind": "rss",
-      "ok": true,
-      "items": 1,
+      "ok": false,
+      "items": 0,
       "kept": 0,
-      "maisRecente": null
+      "error": "HTTP 403"
     },
     {
       "id": "anacom-consultas",
       "tier": "5-nacional",
       "kind": "rss",
-      "ok": true,
-      "items": 1,
+      "ok": false,
+      "items": 0,
       "kept": 0,
-      "maisRecente": null
+      "error": "HTTP 403"
     },
     {
       "id": "dre-pt",
@@ -348,7 +348,7 @@
       "tier": "8-jurisdicoes",
       "kind": "rss",
       "ok": true,
-      "items": 22,
+      "items": 20,
       "kept": 1,
       "maisRecente": "2026-12-17"
     },
@@ -375,18 +375,18 @@
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 0,
-      "kept": 0,
-      "maisRecente": null
+      "items": 399,
+      "kept": 3,
+      "maisRecente": "2026-12-21"
     },
     {
       "id": "arxiv-cs-cy",
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 0,
-      "kept": 0,
-      "maisRecente": null
+      "items": 45,
+      "kept": 3,
+      "maisRecente": "2026-12-21"
     },
     {
       "id": "stanford-hai",
@@ -466,7 +466,7 @@
       "kind": "rss",
       "ok": true,
       "items": 10,
-      "kept": 2,
+      "kept": 1,
       "maisRecente": "2026-11-17"
     },
     {
@@ -530,7 +530,7 @@
       "ok": true,
       "items": 10,
       "kept": 2,
-      "maisRecente": "2026-12-18"
+      "maisRecente": "2026-12-21"
     },
     {
       "id": "techcrunch-ai",
@@ -556,17 +556,17 @@
       "kind": "rss",
       "ok": true,
       "items": 22,
-      "kept": 2,
-      "maisRecente": "2026-12-20"
+      "kept": 0,
+      "maisRecente": null
     },
     {
       "id": "publico-tec",
       "tier": "11-imprensa",
       "kind": "rss",
-      "ok": true,
+      "ok": false,
       "items": 0,
       "kept": 0,
-      "maisRecente": null
+      "error": "HTTP 404"
     },
     {
       "id": "mlex",
@@ -591,9 +591,9 @@
       "tier": "12-industria",
       "kind": "rss",
       "ok": true,
-      "items": 1481,
+      "items": 1487,
       "kept": 2,
-      "maisRecente": "2026-12-18"
+      "maisRecente": "2026-12-21"
     },
     {
       "id": "deepmind",
@@ -629,16 +629,16 @@
       "ok": false,
       "items": 0,
       "kept": 0,
-      "error": "HTTP 404"
+      "error": "fetch failed"
     },
     {
       "id": "senado-br-ia",
       "tier": "13-lusofonia",
       "kind": "rss",
-      "ok": true,
+      "ok": false,
       "items": 0,
       "kept": 0,
-      "maisRecente": null
+      "error": "fetch failed"
     },
     {
       "id": "inacom-ao",
@@ -663,7 +663,7 @@
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 1947,
+      "items": 2012,
       "kept": 2,
       "maisRecente": "2026-12-17"
     },
@@ -678,6 +678,7 @@
     }
   ],
   "warnings": [
+    "[europarl-think-tank] HTTP 404",
     "[consilium-press] HTTP 403",
     "[edpb] HTTP 404",
     "[edps] HTTP 404",
@@ -685,6 +686,10 @@
     "[aepd] HTTP 500",
     "[garante] HTTP 403",
     "[ico-uk] HTTP 403",
+    "[anacom-noticias] HTTP 403",
+    "[anacom-legislacao] HTTP 403",
+    "[anacom-imprensa] HTTP 403",
+    "[anacom-consultas] HTTP 403",
     "[traficom-fi] HTTP 404",
     "[bundesnetzagentur-de] HTTP 404",
     "[agid-it] HTTP 404",
@@ -694,9 +699,11 @@
     "[alan-turing] HTTP 403",
     "[euractiv-tech] HTTP 403",
     "[euronews-next] HTTP 404",
+    "[publico-tec] HTTP 404",
     "[anthropic-news] HTTP 404",
     "[mistral] HTTP 404",
-    "[anpd-br] HTTP 404",
+    "[anpd-br] fetch failed",
+    "[senado-br-ia] fetch failed",
     "ANTHROPIC_API_KEY ausente: os itens ficam no texto e na língua originais. Adicionar o segredo no repositório para obter títulos e resumos em pt-PT."
   ],
   "desligadas": [
@@ -709,14 +716,14 @@
     "inacom-ao",
     "cplp"
   ],
-  "finishedAt": "2026-12-21T02:06:11.954Z",
-  "recolhidos": 46,
-  "written": 46,
+  "finishedAt": "2026-12-22T03:57:23.467Z",
+  "recolhidos": 45,
+  "written": 45,
   "maisRecente": "2026-12-21",
   "traducao": "DESLIGADA (sem ANTHROPIC_API_KEY)",
   "archive": {
-    "added": 5,
+    "added": 13,
     "curados": 0,
-    "total": 1556
+    "total": 1569
   }
 }

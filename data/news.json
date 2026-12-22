@@ -1,54 +1,110 @@
 {
-  "generated": "2026-12-21T02:06:11.953Z",
+  "generated": "2026-12-22T03:57:23.466Z",
   "window": "últimos 45 dias",
   "items": [
     {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing…",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI…",
       "source": "The Verge AI",
       "tier": "11-imprensa",
       "date": "2026-12-21",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
     },
     {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
       "source": "TechCrunch AI",
       "tier": "11-imprensa",
       "date": "2026-12-21",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
     },
     {
-      "title": "The year AI got better, and the backlash got worse",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly…",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before:…",
       "source": "The Verge AI",
       "tier": "11-imprensa",
-      "date": "2026-12-20",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+      "date": "2026-12-21",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
     },
     {
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
       "source": "TechCrunch AI",
       "tier": "11-imprensa",
-      "date": "2026-12-20",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+      "date": "2026-12-21",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
     },
     {
-      "title": "\"Seguro quase à Marcelo\" em visita a presépio",
-      "summary": "Não fosse o facto de não ter falado à comunicação social e poder-se-ia dizer que foi um \"Seguro à Marcelo\" que visitou um presépio em Braga, distribuindo beijos e tirando centenas de fotos com o povo.",
-      "source": "ECO",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes…",
+      "source": "MIT Technology Review",
       "tier": "11-imprensa",
-      "date": "2026-12-20",
-      "url": "https://eco.sapo.pt/2026/12/20/seguro-quase-a-marcelo-distribui-beijos-e-tira-fotos-em-visita-a-presepio/"
+      "date": "2026-12-21",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
     },
     {
-      "title": "Autogolo",
-      "summary": "Nuno Oliveira Matos interroga-se por que razão continuamos a tratar a inteligência artificial sobretudo como uma ferramenta para preservar o mesmo modelo de seguradora que nos trouxe até aqui.",
-      "source": "ECO",
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-21",
+      "url": "https://openai.com/index/voyager"
+    },
+    {
+      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech…",
+      "source": "MIT Technology Review",
       "tier": "11-imprensa",
-      "date": "2026-12-20",
-      "url": "https://eco.sapo.pt/opiniao/autogolo/"
+      "date": "2026-12-21",
+      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
+    },
+    {
+      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+      "summary": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.29685"
+    },
+    {
+      "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+      "summary": "arXiv:2612.29697v1 Announce Type: new Abstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.29697"
+    },
+    {
+      "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+      "summary": "arXiv:2612.29747v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.29747"
+    },
+    {
+      "title": "Developing a Super Intelligence (SI) agent system for NCNR tools and data",
+      "summary": "arXiv:2612.29481v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly proposed as a way to help researchers work with instruments, data, and software of user facilities, but less attention has been given to what a facility must…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.29481"
+    },
+    {
+      "title": "An AI-Based Virtual Client for Educational Role-Playing in the Training of Online Counselors",
+      "summary": "arXiv:2612.29487v1 Announce Type: new Abstract: The paper presents the Virtual Client for Online Counseling (VirCo), a novel system for training online counselors through simulated client interactions. Addressing the rising need for digital communication…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.29487"
+    },
+    {
+      "title": "Predicting Type 2 Diabetes Mellitus Using Machine Learning: A Cross-Dataset Approach Based on Sociodemographic Factors",
+      "summary": "arXiv:2612.29493v1 Announce Type: new Abstract: Diabetes is one of the leading causes of death globally, affecting the quality of life of millions and contributing to rising healthcare costs due to underreporting, so new tools for diagnosis, prevention, and…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.29493"
     },
     {
       "title": "China’s military sought banned Nvidia chips for shadowy air base, records show",
@@ -59,14 +115,6 @@
       "url": "https://cset.georgetown.edu/article/chinas-military-sought-banned-nvidia-chips-for-shadowy-air-base-records-show/"
     },
     {
-      "title": "EU Innovation Hub on Internal Security Annual Event explores technological sovereignty in justice and home affairs",
-      "summary": "Language English Press release 0 Secondary theme Data Artificial intelligence and big data EU Charter of Fundamental Rights Title III: Equality Article 21 - Non-discrimination Highlights Report / Paper / Summary 18 November 2021 Directive (EU) 2017/541 on…",
-      "source": "FRA",
-      "tier": "4-dados",
-      "date": "2026-12-18",
-      "url": "https://fra.europa.eu/en/news/2026/eu-innovation-hub-internal-security-annual-event-explores-technological-sovereignty"
-    },
-    {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "source": "OpenAI",
@@ -75,28 +123,12 @@
       "url": "https://openai.com/index/human-oversight-of-ai-research"
     },
     {
-      "title": "The shocking methane math of the data center boom",
-      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide…",
-      "source": "MIT Technology Review",
-      "tier": "11-imprensa",
-      "date": "2026-12-18",
-      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
-    },
-    {
       "title": "AP wil Europese aanpak van verboden AI-uitkleedapps",
       "summary": "Er geldt al een Europees verbod, maar AI-uitkleedapps zijn nog steeds op grote schaal beschikbaar. Dat blijkt uit de eerste melding die de Autoriteit Persoonsgegevens (AP) heeft ontvangen sinds het verbod op 2 december 2026 is ingegaan. De melding gaat over…",
       "source": "Autoriteit Persoonsgegevens",
       "tier": "4-dados",
       "date": "2026-12-18",
       "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-wil-europese-aanpak-van-verboden-ai-uitkleedapps"
-    },
-    {
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "source": "OpenAI",
-      "tier": "12-industria",
-      "date": "2026-12-18",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
     },
     {
       "title": "2026 Made the Irrefutable Case for AI Safety. 2027 Must Be the Year to Act on It",
@@ -113,14 +145,6 @@
       "tier": "12-industria",
       "date": "2026-12-17",
       "url": "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/"
-    },
-    {
-      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch…",
-      "source": "MIT Technology Review",
-      "tier": "11-imprensa",
-      "date": "2026-12-17",
-      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
     },
     {
       "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
@@ -153,14 +177,6 @@
       "tier": "4-dados",
       "date": "2026-12-17",
       "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-veel-meer-datalekken-door-cyberaanvallen"
-    },
-    {
-      "title": "ANACOM participa em debate sobre o acesso a informação fiável na era da inteligência artificial",
-      "summary": "A Vice-Presidente da ANACOM, Raquel Brízida Castro, participou no Internet Governance Forum 2026, numa sessão dedicada ao acesso a informação fiável na era da inteligência artificial.",
-      "source": "ANACOM",
-      "tier": "5-nacional",
-      "date": "2026-12-17",
-      "url": "https://www.anacom.pt/render.jsp?contentId=1864542"
     },
     {
       "title": "Forensic Practices in Deepfake Detection",
@@ -201,14 +217,6 @@
       "tier": "2-comissao",
       "date": "2026-12-16",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2849"
-    },
-    {
-      "title": "Remarks by Executive Vice-President Mînzatu on the Quality Jobs Act",
-      "summary": "European Commission Speech Strasbourg, 15 Dec 2026 The world of work has changed. Our rules must keep pace. Twenty years ago, we did not have AI or today's always-on culture. Today, the European Commission is pr...",
-      "source": "Comissão Europeia",
-      "tier": "2-comissao",
-      "date": "2026-12-15",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2839"
     },
     {
       "title": "A risky bet on “AI”: Why CADA won’t deliver digital sovereignty, and what will",
@@ -257,14 +265,6 @@
       "tier": "9-investigacao",
       "date": "2026-12-08",
       "url": "https://montrealethics.ai/the-ai-ethics-brief-205-where-we-actually-stand-on-ai/"
-    },
-    {
-      "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
-      "summary": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7 décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de mémorisation de données…",
-      "source": "CNIL",
-      "tier": "4-dados",
-      "date": "2026-12-08",
-      "url": "https://www.cnil.fr/fr/paname"
     },
     {
       "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
@@ -337,14 +337,6 @@
       "tier": "10-sociedade",
       "date": "2026-11-17",
       "url": "https://algorithmwatch.org/en/ai-and-elections/"
-    },
-    {
-      "title": "Developing Political Views with AI: What Election-Related Information Do Google’s AI Overviews Provide?",
-      "summary": "In July 2026, AlgorithmWatch investigated how Google's AI Overviews handle questions about election-related content. The result: It's unclear when AI Overviews are displayed, the diversity of sources used is limited, and the Overviews are not phrased…",
-      "source": "AlgorithmWatch",
-      "tier": "10-sociedade",
-      "date": "2026-11-17",
-      "url": "https://algorithmwatch.org/en/google-ai-overviews-state-elections/"
     },
     {
       "title": "Prohibited AI Practices under the AI Act",
