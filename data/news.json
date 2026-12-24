@@ -1,30 +1,118 @@
 {
-  "generated": "2026-12-23T03:21:49.529Z",
+  "generated": "2026-12-24T03:15:42.846Z",
   "window": "últimos 45 dias",
   "items": [
     {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the…",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-23",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-23",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+    },
+    {
+      "title": "Profissionais dos números carregam no acelerador da IA",
+      "summary": "Incerteza fiscal ou reforma da supervisão da auditoria são alguns dos temas que vão marcar o próximo ano na contabilidade e auditoria, mas será a IA a dominar as prioridades.",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-23",
+      "url": "https://eco.sapo.pt/especiais/profissionais-dos-numeros-carregam-no-acelerador-da-ia-mas-com-regras/"
+    },
+    {
+      "title": "This $99 phone has a vibe-codable OS",
+      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS,…",
       "source": "The Verge AI",
       "tier": "11-imprensa",
-      "date": "2026-12-22",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+      "date": "2026-12-23",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
     },
     {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "source": "TechCrunch AI",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of…",
+      "source": "The Verge AI",
       "tier": "11-imprensa",
-      "date": "2026-12-22",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      "date": "2026-12-23",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
     },
     {
-      "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "source": "TechCrunch AI",
+      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry…",
+      "source": "MIT Technology Review",
       "tier": "11-imprensa",
-      "date": "2026-12-22",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+      "date": "2026-12-23",
+      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
+    },
+    {
+      "title": "World Artificial Intelligence Cooperation Organization (WAICO): Mapping an Emerging Institution in the Global AI Governance Regime Complex",
+      "summary": "arXiv:2606.23860v2 Announce Type: replace Abstract: The World Artificial Intelligence Cooperation Organization (WAICO), proposed by China, could anchor a second pole in global AI governance around sovereignty and development. We map its constituency across…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-23",
+      "url": "https://arxiv.org/abs/2606.23860"
+    },
+    {
+      "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+      "summary": "arXiv:2612.35591v1 Announce Type: new Abstract: The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this article argues that it is the more…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.35591"
+    },
+    {
+      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+      "summary": "arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.35695"
+    },
+    {
+      "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+      "summary": "arXiv:2612.35709v1 Announce Type: new Abstract: Forecasts of intraday volatility and volume are central to trade execution and risk control, and one-minute bars are the most widely available data for such forecasts. At the same time, the price levels,…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.35709"
+    },
+    {
+      "title": "A Confucian Relational Responsibility Framework for AI Governance",
+      "summary": "arXiv:2612.35580v1 Announce Type: new Abstract: Artificial intelligence increasingly operates through relationships among developers, model providers, platform providers, deploying institutions, professionals, users, policymakers, and regulators. Existing AI…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.35580"
+    },
+    {
+      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+      "summary": "arXiv:2612.36623v1 Announce Type: new Abstract: Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? Prompting advice has shifted toward context engineering, yet the relative weight of…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.36623"
+    },
+    {
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-23",
+      "url": "https://openai.com/index/animating-worlds"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "source": "OpenAI",
+      "tier": "12-industria",
+      "date": "2026-12-23",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
     },
     {
       "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
@@ -33,22 +121,6 @@
       "tier": "9-investigacao",
       "date": "2026-12-22",
       "url": "https://ainowinstitute.org/news/press/us-hospitals-are-pushing-ai-nurses-say-it-makes-everything-worse"
-    },
-    {
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google…",
-      "source": "The Verge AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-22",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
-    },
-    {
-      "title": "\"Há interesse da Mistral\" na Gigafábrica de IA portuguesa",
-      "summary": "Ministro da Reforma do Estado revela que a tecnológica francesa vai \"trabalhar com Portugal em várias dimensões\", e possivelmente participar na Gigafábrica de IA, caso o país vença a candidatura.",
-      "source": "ECO",
-      "tier": "11-imprensa",
-      "date": "2026-12-22",
-      "url": "https://eco.sapo.pt/2026/12/22/ha-interesse-da-mistral-em-participar-no-projeto-portugues-da-gigafabrica-de-ia/"
     },
     {
       "title": "Bringing real-time security oversight to AI agents",
@@ -67,76 +139,20 @@
       "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
     },
     {
-      "title": "AI in science: 5 existential questions, answered",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study…",
-      "source": "MIT Technology Review",
-      "tier": "11-imprensa",
+      "title": "Vice-Presidente da ANACOM reconduzida na Vice-Presidência do GT sobre Governação da Inteligência Artificial da OCDE para 2027",
+      "summary": "Raquel Brízida Castro foi reconduzida na Vice-Presidência do AIGO da OCDE, para um novo mandato de um ano, com início a 01.01.2027.",
+      "source": "ANACOM",
+      "tier": "5-nacional",
       "date": "2026-12-22",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+      "url": "https://www.anacom.pt/render.jsp?contentId=1864788"
     },
     {
-      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-      "summary": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science,…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-22",
-      "url": "https://arxiv.org/abs/2612.31364"
-    },
-    {
-      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-      "summary": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions. We study the downstream workload of…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-22",
-      "url": "https://arxiv.org/abs/2612.31382"
-    },
-    {
-      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-      "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-22",
-      "url": "https://arxiv.org/abs/2612.31455"
-    },
-    {
-      "title": "Empirical Evaluation of the Elephant--Goldfish Interaction Model in Undergraduate Agentic Software Engineering",
-      "summary": "arXiv:2612.31409v1 Announce Type: new Abstract: This report presents an AI-conducted descriptive empirical evaluation of how undergraduate students used and perceived the Elephant--Goldfish agentic AI interaction workflow in a course assignment. We analyze…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-22",
-      "url": "https://arxiv.org/abs/2612.31409"
-    },
-    {
-      "title": "AI For Everyone: Measuring Assumptions and Mapping a Curriculum in Financial Services",
-      "summary": "arXiv:2612.31411v1 Announce Type: new Abstract: The democratized use of Large Language Models (LLMs) and Generative AI (GenAI) is transforming the way people live, work and learn. As a result, corporations are rapidly adopting LLMs to increase efficiency and…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-22",
-      "url": "https://arxiv.org/abs/2612.31411"
-    },
-    {
-      "title": "There are only Three Examples in Machine Ethics",
-      "summary": "arXiv:2612.31435v1 Announce Type: new Abstract: The sub-field of Computer Science commonly referred to as Machine ethics is concerned with the implementation of ethical behaviour in autonomous systems and AI agents. The current state of the art includes…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-22",
-      "url": "https://arxiv.org/abs/2612.31435"
-    },
-    {
-      "title": "Opening an OpenAI Office in Canada",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "source": "OpenAI",
-      "tier": "12-industria",
-      "date": "2026-12-22",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
-    },
-    {
-      "title": "Introducing OpenAI Voyager",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "source": "OpenAI",
-      "tier": "12-industria",
+      "title": "Technologies and digital solutions including artificial intelligence, in long-term care: evidence, implementation and policy considerations for long-term care…",
+      "summary": "—",
+      "source": "EUR-Lex",
+      "tier": "1-lei",
       "date": "2026-12-21",
-      "url": "https://openai.com/index/voyager"
+      "url": "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=cellar:27624af4-ff47-11f1-ac06-01aa75ed71a1"
     },
     {
       "title": "China’s military sought banned Nvidia chips for shadowy air base, records show",
@@ -227,14 +243,6 @@
       "url": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act"
     },
     {
-      "title": "Commission publishes guidelines on trusted flaggers under Digital Services Act",
-      "summary": "European Commission Press release Brussels, 16 Dec 2026 Today, the Commission has adopted guidelines on trusted flaggers under the Digital Services Act (DSA), strengthening the DSA's objective to combat the dissemination of illegal content online, such as…",
-      "source": "Comissão Europeia",
-      "tier": "2-comissao",
-      "date": "2026-12-16",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2849"
-    },
-    {
       "title": "A risky bet on “AI”: Why CADA won’t deliver digital sovereignty, and what will",
       "summary": "In June 2026, the European Commission published its Tech Sovereignty Package, including the Cloud and AI Development Act (CADA). CADA aims to triple the EU’s data centre capacity by 2035, push an “AI first” principle onto public administrations and private…",
       "source": "EDRi",
@@ -257,14 +265,6 @@
       "tier": "10-sociedade",
       "date": "2026-12-10",
       "url": "https://edri.org/our-work/edri-gram-10-december-2026/"
-    },
-    {
-      "title": "Geschlechtsspezifische Verzerrungen und künstliche Intelligenz",
-      "summary": "—",
-      "source": "EUR-Lex",
-      "tier": "1-lei",
-      "date": "2026-12-10",
-      "url": "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=cellar:d07cee95-f5da-11f1-a9c0-01aa75ed71a1"
     },
     {
       "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
