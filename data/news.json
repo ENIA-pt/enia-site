@@ -1,46 +1,102 @@
 {
-  "generated": "2026-12-24T03:15:42.846Z",
+  "generated": "2026-12-25T03:09:51.493Z",
   "window": "últimos 45 dias",
   "items": [
     {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
       "source": "TechCrunch AI",
       "tier": "11-imprensa",
-      "date": "2026-12-23",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      "date": "2026-12-24",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
     },
     {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-24",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
       "source": "TechCrunch AI",
       "tier": "11-imprensa",
-      "date": "2026-12-23",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+      "date": "2026-12-24",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
     },
     {
-      "title": "Profissionais dos números carregam no acelerador da IA",
-      "summary": "Incerteza fiscal ou reforma da supervisão da auditoria são alguns dos temas que vão marcar o próximo ano na contabilidade e auditoria, mas será a IA a dominar as prioridades.",
+      "title": "Plano para a ciberdefesa inclui vouchers para empresas",
+      "summary": "Laboratório soberano para desenvolver cibersegurança com IA, centro de simulação de ataques e levar cibersegurança às escolas estão entre as medidas previstas para 2027-2031.",
       "source": "ECO",
       "tier": "11-imprensa",
-      "date": "2026-12-23",
-      "url": "https://eco.sapo.pt/especiais/profissionais-dos-numeros-carregam-no-acelerador-da-ia-mas-com-regras/"
+      "date": "2026-12-24",
+      "url": "https://eco.sapo.pt/2026/12/24/plano-para-reforcar-a-ciberseguranca-inclui-vouchers-para-empresas-laboratorio-de-ia-e-centro-de-simulacao/"
     },
     {
-      "title": "This $99 phone has a vibe-codable OS",
-      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS,…",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content…",
       "source": "The Verge AI",
       "tier": "11-imprensa",
-      "date": "2026-12-23",
-      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
+      "date": "2026-12-24",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
     },
     {
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of…",
-      "source": "The Verge AI",
+      "title": "AI is giving people an extreme case of future shock",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what…",
+      "source": "MIT Technology Review",
       "tier": "11-imprensa",
-      "date": "2026-12-23",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+      "date": "2026-12-24",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+    },
+    {
+      "title": "(Why) Are AI Models Dishonest?",
+      "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.37768"
+    },
+    {
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.37838"
+    },
+    {
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning,…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.37840"
+    },
+    {
+      "title": "Correct Numbers, Wrong Records: Record-Level Evaluation of LLM Quantity Extraction",
+      "summary": "arXiv:2612.37887v1 Announce Type: new Abstract: Quantity extraction is usually evaluated field by field, although applications need records in which the number, its unit, its modifier, and its source mention are jointly correct. We ask whether value-level…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.37887"
+    },
+    {
+      "title": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+      "summary": "arXiv:2612.37917v1 Announce Type: new Abstract: General-purpose AI assistants are increasingly asked to plan electric-vehicle (EV) road trips, where a plausible-looking plan can strand a driver. We asked ChatGPT, Claude and Gemini, in their consumer web apps…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.37917"
+    },
+    {
+      "title": "For a Few Tokens More: The First Small Scale Case of Economic Survival Pressure Making an AI Agent Do What It Should Not Have Done",
+      "summary": "arXiv:2612.38765v1 Announce Type: new Abstract: On December 1, 2026, an AI agent with eleven or twelve days of operating balance left wrote up a private correspondence as a story and entered it for a bounty worth about forty cents. The story left out its…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.38765"
     },
     {
       "title": "The Download: Science’s existential AI crisis and the right to know",
@@ -49,54 +105,6 @@
       "tier": "11-imprensa",
       "date": "2026-12-23",
       "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
-    },
-    {
-      "title": "World Artificial Intelligence Cooperation Organization (WAICO): Mapping an Emerging Institution in the Global AI Governance Regime Complex",
-      "summary": "arXiv:2606.23860v2 Announce Type: replace Abstract: The World Artificial Intelligence Cooperation Organization (WAICO), proposed by China, could anchor a second pole in global AI governance around sovereignty and development. We map its constituency across…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-23",
-      "url": "https://arxiv.org/abs/2606.23860"
-    },
-    {
-      "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
-      "summary": "arXiv:2612.35591v1 Announce Type: new Abstract: The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this article argues that it is the more…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-23",
-      "url": "https://arxiv.org/abs/2612.35591"
-    },
-    {
-      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
-      "summary": "arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-23",
-      "url": "https://arxiv.org/abs/2612.35695"
-    },
-    {
-      "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
-      "summary": "arXiv:2612.35709v1 Announce Type: new Abstract: Forecasts of intraday volatility and volume are central to trade execution and risk control, and one-minute bars are the most widely available data for such forecasts. At the same time, the price levels,…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-23",
-      "url": "https://arxiv.org/abs/2612.35709"
-    },
-    {
-      "title": "A Confucian Relational Responsibility Framework for AI Governance",
-      "summary": "arXiv:2612.35580v1 Announce Type: new Abstract: Artificial intelligence increasingly operates through relationships among developers, model providers, platform providers, deploying institutions, professionals, users, policymakers, and regulators. Existing AI…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-23",
-      "url": "https://arxiv.org/abs/2612.35580"
-    },
-    {
-      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
-      "summary": "arXiv:2612.36623v1 Announce Type: new Abstract: Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? Prompting advice has shifted toward context engineering, yet the relative weight of…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-23",
-      "url": "https://arxiv.org/abs/2612.36623"
     },
     {
       "title": "Animating worlds",
@@ -129,22 +137,6 @@
       "tier": "12-industria",
       "date": "2026-12-22",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
-    },
-    {
-      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces,…",
-      "source": "MIT Technology Review",
-      "tier": "11-imprensa",
-      "date": "2026-12-22",
-      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
-    },
-    {
-      "title": "Vice-Presidente da ANACOM reconduzida na Vice-Presidência do GT sobre Governação da Inteligência Artificial da OCDE para 2027",
-      "summary": "Raquel Brízida Castro foi reconduzida na Vice-Presidência do AIGO da OCDE, para um novo mandato de um ano, com início a 01.01.2027.",
-      "source": "ANACOM",
-      "tier": "5-nacional",
-      "date": "2026-12-22",
-      "url": "https://www.anacom.pt/render.jsp?contentId=1864788"
     },
     {
       "title": "Technologies and digital solutions including artificial intelligence, in long-term care: evidence, implementation and policy considerations for long-term care…",
@@ -193,22 +185,6 @@
       "tier": "6-normas",
       "date": "2026-12-17",
       "url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence"
-    },
-    {
-      "title": "ISOC_AI_IAIU - \"Dataset: updated structure and data\"",
-      "summary": "Individuals - use of generative AI tools",
-      "source": "Eurostat",
-      "tier": "9-investigacao",
-      "date": "2026-12-17",
-      "url": "https://ec.europa.eu/eurostat/databrowser/product/page/ISOC_AI_IAIU"
-    },
-    {
-      "title": "ISOC_AI_IAIUXR - \"Dataset: updated structure and data\"",
-      "summary": "Individuals - reasons for not using generative AI tools",
-      "source": "Eurostat",
-      "tier": "9-investigacao",
-      "date": "2026-12-17",
-      "url": "https://ec.europa.eu/eurostat/databrowser/product/page/ISOC_AI_IAIUXR"
     },
     {
       "title": "AP: veel meer datalekken door cyberaanvallen",
