@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-25T03:07:19.896Z",
+  "startedAt": "2026-12-26T03:00:12.732Z",
   "sources": [
     {
       "id": "eurlex-sparql-pt",
@@ -375,18 +375,18 @@
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 453,
+      "items": 401,
       "kept": 3,
-      "maisRecente": "2026-12-24"
+      "maisRecente": "2026-12-25"
     },
     {
       "id": "arxiv-cs-cy",
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 29,
+      "items": 25,
       "kept": 3,
-      "maisRecente": "2026-12-24"
+      "maisRecente": "2026-12-25"
     },
     {
       "id": "stanford-hai",
@@ -539,7 +539,7 @@
       "ok": true,
       "items": 20,
       "kept": 2,
-      "maisRecente": "2026-12-24"
+      "maisRecente": "2026-12-25"
     },
     {
       "id": "theverge-ai",
@@ -556,8 +556,8 @@
       "kind": "rss",
       "ok": true,
       "items": 22,
-      "kept": 1,
-      "maisRecente": "2026-12-24"
+      "kept": 2,
+      "maisRecente": "2026-12-25"
     },
     {
       "id": "publico-tec",
@@ -629,16 +629,16 @@
       "ok": false,
       "items": 0,
       "kept": 0,
-      "error": "fetch failed"
+      "error": "HTTP 404"
     },
     {
       "id": "senado-br-ia",
       "tier": "13-lusofonia",
       "kind": "rss",
-      "ok": false,
+      "ok": true,
       "items": 0,
       "kept": 0,
-      "error": "fetch failed"
+      "maisRecente": null
     },
     {
       "id": "inacom-ao",
@@ -663,7 +663,7 @@
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 810,
+      "items": 520,
       "kept": 0,
       "maisRecente": null
     },
@@ -701,8 +701,7 @@
     "[publico-tec] HTTP 404",
     "[anthropic-news] HTTP 404",
     "[mistral] HTTP 404",
-    "[anpd-br] fetch failed",
-    "[senado-br-ia] fetch failed",
+    "[anpd-br] HTTP 404",
     "ANTHROPIC_API_KEY ausente: os itens ficam no texto e na língua originais. Adicionar o segredo no repositório para obter títulos e resumos em pt-PT."
   ],
   "desligadas": [
@@ -715,14 +714,14 @@
     "inacom-ao",
     "cplp"
   ],
-  "finishedAt": "2026-12-25T03:09:51.494Z",
-  "recolhidos": 43,
-  "written": 43,
-  "maisRecente": "2026-12-24",
+  "finishedAt": "2026-12-26T03:02:15.835Z",
+  "recolhidos": 44,
+  "written": 44,
+  "maisRecente": "2026-12-25",
   "traducao": "DESLIGADA (sem ANTHROPIC_API_KEY)",
   "archive": {
-    "added": 12,
+    "added": 9,
     "curados": 0,
-    "total": 1611
+    "total": 1620
   }
 }

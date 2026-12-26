@@ -1,8 +1,80 @@
 {
-  "generated": "2026-12-25T03:09:51.493Z",
+  "generated": "2026-12-26T03:02:15.834Z",
   "nota": "Arquivo integral. O sync diário acrescenta itens novos e nunca remove os antigos. A deduplicação é feita por URL, com o título como recurso.",
-  "count": 1611,
+  "count": 1620,
   "items": [
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-25",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    },
+    {
+      "title": "Comunicação entre a pressão do valor e a oportunidade da IA",
+      "summary": "Vai ser um ano marcado pela IA, exigência de resultados e revisão das regras do mercado. O crescimento é esperado, mas rentabilidade das agências e sustentabilidade dos media continua sob pressão.",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-25",
+      "url": "https://eco.sapo.pt/especiais/__trashed-9/"
+    },
+    {
+      "title": "Rei Carlos III pede que não se deixe a IA ofuscar humanidade",
+      "summary": "O rei de Inglaterra apelou a que não se deixe que os avanços tecnológicos \"ofusquem\" a humanidade, numa mensagem de Natal em que abordou as mudanças provocadas pela IA e as preocupações que suscitam.",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-25",
+      "url": "https://eco.sapo.pt/2026/12/25/rei-carlos-iii-pede-que-nao-se-deixe-a-ia-ofuscar-humanidade/"
+    },
+    {
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-25",
+      "url": "https://arxiv.org/abs/2612.39780"
+    },
+    {
+      "title": "Safe Automated Research",
+      "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-25",
+      "url": "https://arxiv.org/abs/2612.39815"
+    },
+    {
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-25",
+      "url": "https://arxiv.org/abs/2612.39824"
+    },
+    {
+      "title": "HikmaTech: AI-Driven University of the Future Model for Autonomous Knowledge Institutions",
+      "summary": "arXiv:2612.39777v1 Announce Type: new Abstract: The prevailing university model, built on centralized administrative authority, multi-step publication cycles, and degree-based credentialing, was designed for conditions in which information was scarce and…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-25",
+      "url": "https://arxiv.org/abs/2612.39777"
+    },
+    {
+      "title": "AI Alignment and Governance as Normative Institutional Design",
+      "summary": "arXiv:2612.39861v1 Announce Type: new Abstract: Technical approaches to AI alignment and governance have increasingly drawn on traditions developed for problems in moral philosophy, political theory, and legal systems---from constitutionalism and social…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-25",
+      "url": "https://arxiv.org/abs/2612.39861"
+    },
+    {
+      "title": "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI",
+      "summary": "arXiv:2612.40457v1 Announce Type: new Abstract: Large language models (LLMs) represent an unprecedented extension of our social worlds, participating in domains of relationship and influence previously reserved for humans. Unlike earlier technologies, which…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-25",
+      "url": "https://arxiv.org/abs/2612.40457"
+    },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
