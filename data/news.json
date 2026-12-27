@@ -1,86 +1,38 @@
 {
-  "generated": "2026-12-26T03:02:15.834Z",
+  "generated": "2026-12-27T02:36:23.519Z",
   "window": "últimos 45 dias",
   "items": [
     {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "source": "TechCrunch AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-25",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
-    },
-    {
-      "title": "Comunicação entre a pressão do valor e a oportunidade da IA",
-      "summary": "Vai ser um ano marcado pela IA, exigência de resultados e revisão das regras do mercado. O crescimento é esperado, mas rentabilidade das agências e sustentabilidade dos media continua sob pressão.",
+      "title": "O preço da abundância",
+      "summary": "A inteligência artificial poderá obrigar-nos a responder a uma questão que poucos economistas tiveram o privilégio de colocar.",
       "source": "ECO",
       "tier": "11-imprensa",
-      "date": "2026-12-25",
-      "url": "https://eco.sapo.pt/especiais/__trashed-9/"
+      "date": "2026-12-27",
+      "url": "https://eco.sapo.pt/opiniao/o-preco-da-abundancia/"
     },
     {
-      "title": "Rei Carlos III pede que não se deixe a IA ofuscar humanidade",
-      "summary": "O rei de Inglaterra apelou a que não se deixe que os avanços tecnológicos \"ofusquem\" a humanidade, numa mensagem de Natal em que abordou as mudanças provocadas pela IA e as preocupações que suscitam.",
-      "source": "ECO",
-      "tier": "11-imprensa",
-      "date": "2026-12-25",
-      "url": "https://eco.sapo.pt/2026/12/25/rei-carlos-iii-pede-que-nao-se-deixe-a-ia-ofuscar-humanidade/"
-    },
-    {
-      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-25",
-      "url": "https://arxiv.org/abs/2612.39780"
-    },
-    {
-      "title": "Safe Automated Research",
-      "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-25",
-      "url": "https://arxiv.org/abs/2612.39815"
-    },
-    {
-      "title": "Design and Analysis of Nano Medical Foundation Models",
-      "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-25",
-      "url": "https://arxiv.org/abs/2612.39824"
-    },
-    {
-      "title": "HikmaTech: AI-Driven University of the Future Model for Autonomous Knowledge Institutions",
-      "summary": "arXiv:2612.39777v1 Announce Type: new Abstract: The prevailing university model, built on centralized administrative authority, multi-step publication cycles, and degree-based credentialing, was designed for conditions in which information was scarce and…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-25",
-      "url": "https://arxiv.org/abs/2612.39777"
-    },
-    {
-      "title": "AI Alignment and Governance as Normative Institutional Design",
-      "summary": "arXiv:2612.39861v1 Announce Type: new Abstract: Technical approaches to AI alignment and governance have increasingly drawn on traditions developed for problems in moral philosophy, political theory, and legal systems---from constitutionalism and social…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-25",
-      "url": "https://arxiv.org/abs/2612.39861"
-    },
-    {
-      "title": "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI",
-      "summary": "arXiv:2612.40457v1 Announce Type: new Abstract: Large language models (LLMs) represent an unprecedented extension of our social worlds, participating in domains of relationship and influence previously reserved for humans. Unlike earlier technologies, which…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-25",
-      "url": "https://arxiv.org/abs/2612.40457"
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "source": "TechCrunch AI",
       "tier": "11-imprensa",
-      "date": "2026-12-24",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+      "date": "2026-12-26",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-26",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    },
+    {
+      "title": "Da Justiça à advocacia: os desafios para 2027",
+      "summary": "A morosidade da Justiça, a IA e a captação de talento estão entre os principais desafios que vão marcar o setor judicial e a advocacia em 2027, exigindo novas reformas e adaptação.",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-26",
+      "url": "https://eco.sapo.pt/especiais/justica-mais-celere-e-advocacia-em-transformacao-os-desafios-que-marcam-2027/"
     },
     {
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
