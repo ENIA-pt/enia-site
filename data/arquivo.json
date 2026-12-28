@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-27T02:36:23.519Z",
+  "generated": "2026-12-28T02:52:34.945Z",
   "nota": "Arquivo integral. O sync diário acrescenta itens novos e nunca remove os antigos. A deduplicação é feita por URL, com o título como recurso.",
-  "count": 1624,
+  "count": 1626,
   "items": [
     {
       "title": "O preço da abundância",
@@ -10,6 +10,22 @@
       "tier": "11-imprensa",
       "date": "2026-12-27",
       "url": "https://eco.sapo.pt/opiniao/o-preco-da-abundancia/"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-27",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-27",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
     },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",

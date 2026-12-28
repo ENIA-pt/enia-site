@@ -1,7 +1,23 @@
 {
-  "generated": "2026-12-27T02:36:23.519Z",
+  "generated": "2026-12-28T02:52:34.945Z",
   "window": "últimos 45 dias",
   "items": [
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-27",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-27",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
     {
       "title": "O preço da abundância",
       "summary": "A inteligência artificial poderá obrigar-nos a responder a uma questão que poucos economistas tiveram o privilégio de colocar.",
@@ -9,22 +25,6 @@
       "tier": "11-imprensa",
       "date": "2026-12-27",
       "url": "https://eco.sapo.pt/opiniao/o-preco-da-abundancia/"
-    },
-    {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "source": "TechCrunch AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-26",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
-    },
-    {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "source": "TechCrunch AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-26",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
     },
     {
       "title": "Da Justiça à advocacia: os desafios para 2027",
@@ -97,6 +97,14 @@
       "tier": "12-industria",
       "date": "2026-12-22",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "title": "Vice-Presidente da ANACOM reconduzida na Vice-Presidência do GT sobre Governação da Inteligência Artificial da OCDE para 2027",
+      "summary": "Raquel Brízida Castro foi reconduzida na Vice-Presidência do AIGO da OCDE, para um novo mandato de um ano, com início a 01.01.2027.",
+      "source": "ANACOM",
+      "tier": "5-nacional",
+      "date": "2026-12-22",
+      "url": "https://www.anacom.pt/render.jsp?contentId=1864788"
     },
     {
       "title": "Technologies and digital solutions including artificial intelligence, in long-term care: evidence, implementation and policy considerations for long-term care…",
