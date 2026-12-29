@@ -1,54 +1,46 @@
 {
-  "generated": "2026-12-28T02:52:34.945Z",
+  "generated": "2026-12-29T04:41:18.323Z",
   "window": "últimos 45 dias",
   "items": [
     {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
       "source": "TechCrunch AI",
       "tier": "11-imprensa",
-      "date": "2026-12-27",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      "date": "2026-12-28",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
     },
     {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
       "source": "TechCrunch AI",
       "tier": "11-imprensa",
-      "date": "2026-12-27",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+      "date": "2026-12-28",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
     },
     {
-      "title": "O preço da abundância",
-      "summary": "A inteligência artificial poderá obrigar-nos a responder a uma questão que poucos economistas tiveram o privilégio de colocar.",
+      "title": "Prazo para candidatura a gigafábrica de IA é quarta-feira",
+      "summary": "O consórcio ibérico para acolher uma das futuras gigafábricas europeias de inteligência artificial tem até 30 de dezembro de 2026 para apresentar a proposta formal.",
       "source": "ECO",
       "tier": "11-imprensa",
-      "date": "2026-12-27",
-      "url": "https://eco.sapo.pt/opiniao/o-preco-da-abundancia/"
+      "date": "2026-12-28",
+      "url": "https://eco.sapo.pt/2026/12/28/prazo-para-candidatura-a-gigafabrica-de-ia-e-quarta-feira-propostas-serao-abertas-dia-7/"
     },
     {
-      "title": "Da Justiça à advocacia: os desafios para 2027",
-      "summary": "A morosidade da Justiça, a IA e a captação de talento estão entre os principais desafios que vão marcar o setor judicial e a advocacia em 2027, exigindo novas reformas e adaptação.",
-      "source": "ECO",
-      "tier": "11-imprensa",
-      "date": "2026-12-26",
-      "url": "https://eco.sapo.pt/especiais/justica-mais-celere-e-advocacia-em-transformacao-os-desafios-que-marcam-2027/"
-    },
-    {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched…",
+      "title": "I’m ready to hand my inbox over to AI",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I…",
       "source": "The Verge AI",
       "tier": "11-imprensa",
-      "date": "2026-12-24",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+      "date": "2026-12-28",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
     },
     {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content…",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\"…",
       "source": "The Verge AI",
       "tier": "11-imprensa",
-      "date": "2026-12-24",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+      "date": "2026-12-28",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
     },
     {
       "title": "AI is giving people an extreme case of future shock",
@@ -97,14 +89,6 @@
       "tier": "12-industria",
       "date": "2026-12-22",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
-    },
-    {
-      "title": "Vice-Presidente da ANACOM reconduzida na Vice-Presidência do GT sobre Governação da Inteligência Artificial da OCDE para 2027",
-      "summary": "Raquel Brízida Castro foi reconduzida na Vice-Presidência do AIGO da OCDE, para um novo mandato de um ano, com início a 01.01.2027.",
-      "source": "ANACOM",
-      "tier": "5-nacional",
-      "date": "2026-12-22",
-      "url": "https://www.anacom.pt/render.jsp?contentId=1864788"
     },
     {
       "title": "Technologies and digital solutions including artificial intelligence, in long-term care: evidence, implementation and policy considerations for long-term care…",
@@ -299,12 +283,12 @@
       "url": "https://algorithmwatch.org/en/ai-and-elections/"
     },
     {
-      "title": "Prohibited AI Practices under the AI Act",
-      "summary": "Since 2 February 2025, eight categories of AI practices have been banned in the EU because they pose unacceptable risks to fundamental rights and Union values. These ‘prohibited practices’ are set out in Article 5 of the AI Act. In 2026, the Digital Omnibus…",
-      "source": "AI Act Explorer",
-      "tier": "11-imprensa",
-      "date": "2026-11-13",
-      "url": "https://artificialintelligenceact.eu/prohibited-ai-practices-under-the-ai-act/?utm_source=rss&utm_medium=rss&utm_campaign=prohibited-ai-practices-under-the-ai-act"
+      "title": "Developing Political Views with AI: What Election-Related Information Do Google’s AI Overviews Provide?",
+      "summary": "In July 2026, AlgorithmWatch investigated how Google's AI Overviews handle questions about election-related content. The result: It's unclear when AI Overviews are displayed, the diversity of sources used is limited, and the Overviews are not phrased…",
+      "source": "AlgorithmWatch",
+      "tier": "10-sociedade",
+      "date": "2026-11-17",
+      "url": "https://algorithmwatch.org/en/google-ai-overviews-state-elections/"
     },
     {
       "title": "Finlândia ativa enforcement",
