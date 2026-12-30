@@ -1,46 +1,110 @@
 {
-  "generated": "2026-12-29T04:41:18.323Z",
+  "generated": "2026-12-30T03:32:44.382Z",
   "window": "últimos 45 dias",
   "items": [
     {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
       "source": "TechCrunch AI",
       "tier": "11-imprensa",
-      "date": "2026-12-28",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+      "date": "2026-12-30",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
     },
     {
-      "title": "Can a word-guessing game keep AI under control?",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
       "source": "TechCrunch AI",
       "tier": "11-imprensa",
-      "date": "2026-12-28",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+      "date": "2026-12-29",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
     },
     {
-      "title": "Prazo para candidatura a gigafábrica de IA é quarta-feira",
-      "summary": "O consórcio ibérico para acolher uma das futuras gigafábricas europeias de inteligência artificial tem até 30 de dezembro de 2026 para apresentar a proposta formal.",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-29",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+    },
+    {
+      "title": "Google sofreu ciberataque entre 24 e 25 de dezembro",
+      "summary": "O ciberataque ocorreu num ambiente que aloja modelos de Inteligência Artificial (IA). A Google garante que os dados dos clientes não foram comprometidos.",
       "source": "ECO",
       "tier": "11-imprensa",
-      "date": "2026-12-28",
-      "url": "https://eco.sapo.pt/2026/12/28/prazo-para-candidatura-a-gigafabrica-de-ia-e-quarta-feira-propostas-serao-abertas-dia-7/"
+      "date": "2026-12-29",
+      "url": "https://eco.sapo.pt/2026/12/29/google-sofreu-ciberataque-entre-24-e-25-de-dezembro/"
     },
     {
-      "title": "I’m ready to hand my inbox over to AI",
-      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I…",
-      "source": "The Verge AI",
+      "title": "O rei do digital já ia nu",
+      "summary": "Durante décadas, a economia digital cresceu num equilíbrio imperfeito entre benefício da inovação e custo da insegurança. A IA alterou isso e 2027 poderá ser quando começaremos a pagar a diferença.",
+      "source": "ECO",
       "tier": "11-imprensa",
-      "date": "2026-12-28",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+      "date": "2026-12-29",
+      "url": "https://eco.sapo.pt/opiniao/o-rei-do-digital-ja-ia-nu/"
     },
     {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\"…",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which…",
       "source": "The Verge AI",
       "tier": "11-imprensa",
-      "date": "2026-12-28",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+      "date": "2026-12-29",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+    },
+    {
+      "title": "Four predictions for cybersecurity in 2027",
+      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to…",
+      "source": "MIT Technology Review",
+      "tier": "11-imprensa",
+      "date": "2026-12-29",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+    },
+    {
+      "title": "Unconditionally Secure Authentication for AI Emergency Shutdown Commands",
+      "summary": "arXiv:2612.41458v1 Announce Type: cross Abstract: Legislative initiatives have proposed explicit shutdown capabilities for frontier AI models, while the EU AI Act already provides for human interruption of high-risk AI systems through a stop button or similar…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.41458"
+    },
+    {
+      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+      "summary": "arXiv:2612.41541v1 Announce Type: new Abstract: In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally recognized practice that combines postures, breathing, and…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.41541"
+    },
+    {
+      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning…",
+      "summary": "arXiv:2612.41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.41563"
+    },
+    {
+      "title": "Student Performance Improvement in the Single-Variable Calculus Track with Course-Bound AI Agents: An Analysis of the First Pilot of AID-CIF",
+      "summary": "arXiv:2612.41723v1 Announce Type: new Abstract: Students who used course-bound AI agents for homework in gateway mathematics scored 8.6 points higher at the end of the term than comparison students of the same instructors with the same first-exam score. They…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.41723"
+    },
+    {
+      "title": "Automating AI Incident Management: The ASPIRE Framework for Standardized Response in Critical Infrastructure",
+      "summary": "arXiv:2612.41834v1 Announce Type: new Abstract: Artificial Intelligence (AI) is increasingly embedded in critical infrastructure and core organizational processes. However, most incident response mechanisms remain reactive, manual, and poorly suited to…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.41834"
+    },
+    {
+      "title": "Attributing Coordination in LLM Social Simulations: A Game with Exact equilibrium",
+      "summary": "arXiv:2612.42537v1 Announce Type: new Abstract: Social simulations are routinely used to investigate the behaviour of many interacting agents in a game-theoretic environment, where their behaviour is influenced by incentives in the game, their understanding…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.42537"
     },
     {
       "title": "AI is giving people an extreme case of future shock",
@@ -49,14 +113,6 @@
       "tier": "11-imprensa",
       "date": "2026-12-24",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
-    },
-    {
-      "title": "The Download: Science’s existential AI crisis and the right to know",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry…",
-      "source": "MIT Technology Review",
-      "tier": "11-imprensa",
-      "date": "2026-12-23",
-      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
     },
     {
       "title": "Animating worlds",
@@ -89,6 +145,14 @@
       "tier": "12-industria",
       "date": "2026-12-22",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "title": "Vice-Presidente da ANACOM reconduzida na Vice-Presidência do GT sobre Governação da Inteligência Artificial da OCDE para 2027",
+      "summary": "Raquel Brízida Castro foi reconduzida na Vice-Presidência do AIGO da OCDE, para um novo mandato de um ano, com início a 01.01.2027.",
+      "source": "ANACOM",
+      "tier": "5-nacional",
+      "date": "2026-12-22",
+      "url": "https://www.anacom.pt/render.jsp?contentId=1864788"
     },
     {
       "title": "Technologies and digital solutions including artificial intelligence, in long-term care: evidence, implementation and policy considerations for long-term care…",
