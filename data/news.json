@@ -1,7 +1,87 @@
 {
-  "generated": "2026-12-30T03:32:44.382Z",
+  "generated": "2026-12-31T03:43:19.857Z",
   "window": "últimos 45 dias",
   "items": [
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "source": "TechCrunch AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-30",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+    },
+    {
+      "title": "Portugal entrega candidatura para gigafábrica de IA",
+      "summary": "Recentemente, Gonçalo Matias mostrou-se confiante de que seria possível haver fumo branco entre Lisboa e Madrid até este dia 30 de dezembro de 2026. Espanha entregou candidatura algumas horas antes.",
+      "source": "ECO",
+      "tier": "11-imprensa",
+      "date": "2026-12-30",
+      "url": "https://eco.sapo.pt/2026/12/30/portugal-entrega-candidatura-a-bruxelas-para-gigafabrica-de-ia/"
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-30",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
+    {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2026-12-30",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+    },
+    {
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "summary": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.45484"
+    },
+    {
+      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "summary": "arXiv:2612.45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish successful outcomes from compliance with…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.45506"
+    },
+    {
+      "title": "An AI-Augmented Holistic Approach to Building Maintenance",
+      "summary": "arXiv:2612.45553v1 Announce Type: new Abstract: In commercial buildings, the preventive maintenance plan is the artefact that turns knowledge of the technical asset base into scheduled interventions. Its quality depends on links that are rarely checked…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.45553"
+    },
+    {
+      "title": "Pathways to Harm from AI in Satellite Systems: An Interdisciplinary Analysis for AI Safety and Space Governance",
+      "summary": "arXiv:2612.45622v1 Announce Type: new Abstract: Artificial intelligence is entering satellite systems, from ground operations to on-board processing and orbital data centres, yet AI safety research and space governance have developed largely apart. We present…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.45622"
+    },
+    {
+      "title": "For Whom the Skill Tolls: Disability and the Unaided Baseline in Artificial Intelligence Deskilling Research",
+      "summary": "arXiv:2612.45664v1 Announce Type: new Abstract: Experiments on artificial intelligence (AI) and skill loss often give people an AI system, take it away, and test what they can do alone. This paper asks for whom that unaided baseline does not ring true. An…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.45664"
+    },
+    {
+      "title": "Evaluating Over-Cautiousness in LLM Health Responses for Users with OCD and Health Anxiety",
+      "summary": "arXiv:2612.45700v1 Announce Type: new Abstract: Large Language Models (LLMs) are widely used for everyday health questions, yet overly cautious responses can worsen distress for users with obsessive-compulsive disorder (OCD) and health anxiety. We evaluate…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.45700"
+    },
     {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
@@ -11,100 +91,12 @@
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
     },
     {
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "source": "TechCrunch AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-29",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
-    },
-    {
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording…",
-      "source": "The Verge AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-29",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
-    },
-    {
-      "title": "Google sofreu ciberataque entre 24 e 25 de dezembro",
-      "summary": "O ciberataque ocorreu num ambiente que aloja modelos de Inteligência Artificial (IA). A Google garante que os dados dos clientes não foram comprometidos.",
-      "source": "ECO",
-      "tier": "11-imprensa",
-      "date": "2026-12-29",
-      "url": "https://eco.sapo.pt/2026/12/29/google-sofreu-ciberataque-entre-24-e-25-de-dezembro/"
-    },
-    {
-      "title": "O rei do digital já ia nu",
-      "summary": "Durante décadas, a economia digital cresceu num equilíbrio imperfeito entre benefício da inovação e custo da insegurança. A IA alterou isso e 2027 poderá ser quando começaremos a pagar a diferença.",
-      "source": "ECO",
-      "tier": "11-imprensa",
-      "date": "2026-12-29",
-      "url": "https://eco.sapo.pt/opiniao/o-rei-do-digital-ja-ia-nu/"
-    },
-    {
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which…",
-      "source": "The Verge AI",
-      "tier": "11-imprensa",
-      "date": "2026-12-29",
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
-    },
-    {
       "title": "Four predictions for cybersecurity in 2027",
       "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to…",
       "source": "MIT Technology Review",
       "tier": "11-imprensa",
       "date": "2026-12-29",
       "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
-    },
-    {
-      "title": "Unconditionally Secure Authentication for AI Emergency Shutdown Commands",
-      "summary": "arXiv:2612.41458v1 Announce Type: cross Abstract: Legislative initiatives have proposed explicit shutdown capabilities for frontier AI models, while the EU AI Act already provides for human interruption of high-risk AI systems through a stop button or similar…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-29",
-      "url": "https://arxiv.org/abs/2612.41458"
-    },
-    {
-      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
-      "summary": "arXiv:2612.41541v1 Announce Type: new Abstract: In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally recognized practice that combines postures, breathing, and…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-29",
-      "url": "https://arxiv.org/abs/2612.41541"
-    },
-    {
-      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning…",
-      "summary": "arXiv:2612.41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain…",
-      "source": "arXiv cs.AI",
-      "tier": "9-investigacao",
-      "date": "2026-12-29",
-      "url": "https://arxiv.org/abs/2612.41563"
-    },
-    {
-      "title": "Student Performance Improvement in the Single-Variable Calculus Track with Course-Bound AI Agents: An Analysis of the First Pilot of AID-CIF",
-      "summary": "arXiv:2612.41723v1 Announce Type: new Abstract: Students who used course-bound AI agents for homework in gateway mathematics scored 8.6 points higher at the end of the term than comparison students of the same instructors with the same first-exam score. They…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-29",
-      "url": "https://arxiv.org/abs/2612.41723"
-    },
-    {
-      "title": "Automating AI Incident Management: The ASPIRE Framework for Standardized Response in Critical Infrastructure",
-      "summary": "arXiv:2612.41834v1 Announce Type: new Abstract: Artificial Intelligence (AI) is increasingly embedded in critical infrastructure and core organizational processes. However, most incident response mechanisms remain reactive, manual, and poorly suited to…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-29",
-      "url": "https://arxiv.org/abs/2612.41834"
-    },
-    {
-      "title": "Attributing Coordination in LLM Social Simulations: A Game with Exact equilibrium",
-      "summary": "arXiv:2612.42537v1 Announce Type: new Abstract: Social simulations are routinely used to investigate the behaviour of many interacting agents in a game-theoretic environment, where their behaviour is influenced by incentives in the game, their understanding…",
-      "source": "arXiv cs.CY",
-      "tier": "9-investigacao",
-      "date": "2026-12-29",
-      "url": "https://arxiv.org/abs/2612.42537"
     },
     {
       "title": "AI is giving people an extreme case of future shock",
@@ -145,14 +137,6 @@
       "tier": "12-industria",
       "date": "2026-12-22",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
-    },
-    {
-      "title": "Vice-Presidente da ANACOM reconduzida na Vice-Presidência do GT sobre Governação da Inteligência Artificial da OCDE para 2027",
-      "summary": "Raquel Brízida Castro foi reconduzida na Vice-Presidência do AIGO da OCDE, para um novo mandato de um ano, com início a 01.01.2027.",
-      "source": "ANACOM",
-      "tier": "5-nacional",
-      "date": "2026-12-22",
-      "url": "https://www.anacom.pt/render.jsp?contentId=1864788"
     },
     {
       "title": "Technologies and digital solutions including artificial intelligence, in long-term care: evidence, implementation and policy considerations for long-term care…",
