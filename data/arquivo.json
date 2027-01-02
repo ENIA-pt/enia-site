@@ -1,8 +1,64 @@
 {
-  "generated": "2027-01-01T03:51:16.988Z",
+  "generated": "2027-01-02T03:31:11.768Z",
   "nota": "Arquivo integral. O sync diário acrescenta itens novos e nunca remove os antigos. A deduplicação é feita por URL, com o título como recurso.",
-  "count": 1665,
+  "count": 1672,
   "items": [
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data.…",
+      "source": "The Verge AI",
+      "tier": "11-imprensa",
+      "date": "2027-01-01",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    },
+    {
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2027-01-01",
+      "url": "https://arxiv.org/abs/2612.49247"
+    },
+    {
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "summary": "arXiv:2612.49312v1 Announce Type: new Abstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2027-01-01",
+      "url": "https://arxiv.org/abs/2612.49312"
+    },
+    {
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and…",
+      "source": "arXiv cs.AI",
+      "tier": "9-investigacao",
+      "date": "2027-01-01",
+      "url": "https://arxiv.org/abs/2612.49216"
+    },
+    {
+      "title": "Where Exactly Is the AI Text? A Fine-Grained Look at AI-Generated Text on the Web",
+      "summary": "arXiv:2612.49420v1 Announce Type: new Abstract: Recent work has estimated that over a third of newly published pages on the open web contain AI-generated or AI-assisted text. These estimates, however, largely treat the web as a single population and lack the…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2027-01-01",
+      "url": "https://arxiv.org/abs/2612.49420"
+    },
+    {
+      "title": "Which Aspects of Public Responses to Generative AI Are Associated with National Cultural Dimensions? A 39-Country Comparison of YouTube Comments",
+      "summary": "arXiv:2612.49711v1 Announce Type: new Abstract: How the public responds to generative AI (GAI) may shape its adoption and governance. Previous cross-national studies have linked attitudes and perceptions of AI to national cultural dimensions, but it remains…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2027-01-01",
+      "url": "https://arxiv.org/abs/2612.49711"
+    },
+    {
+      "title": "The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education",
+      "summary": "arXiv:2612.50306v1 Announce Type: new Abstract: A machine learning notebook can run without error even when data leakage invalidates its performance estimate on new data. As generative artificial intelligence (AI) makes notebooks easier to produce,…",
+      "source": "arXiv cs.CY",
+      "tier": "9-investigacao",
+      "date": "2027-01-01",
+      "url": "https://arxiv.org/abs/2612.50306"
+    },
     {
       "title": "2026’s biggest power play",
       "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands…",

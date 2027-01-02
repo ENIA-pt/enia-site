@@ -1,14 +1,14 @@
 {
-  "startedAt": "2027-01-01T03:48:34.339Z",
+  "startedAt": "2027-01-02T03:30:03.437Z",
   "sources": [
     {
       "id": "eurlex-sparql-pt",
       "tier": "1-lei",
       "kind": "sparql",
-      "ok": true,
-      "items": 60,
-      "kept": 4,
-      "maisRecente": "2026-12-21"
+      "ok": false,
+      "items": 0,
+      "kept": 0,
+      "error": "HTTP 504"
     },
     {
       "id": "eurlex-oj-l",
@@ -179,7 +179,7 @@
       "ok": false,
       "items": 0,
       "kept": 0,
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "id": "anacom-legislacao",
@@ -188,7 +188,7 @@
       "ok": false,
       "items": 0,
       "kept": 0,
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "id": "anacom-imprensa",
@@ -197,7 +197,7 @@
       "ok": false,
       "items": 0,
       "kept": 0,
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "id": "anacom-consultas",
@@ -206,7 +206,7 @@
       "ok": false,
       "items": 0,
       "kept": 0,
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "id": "dre-pt",
@@ -348,7 +348,7 @@
       "tier": "8-jurisdicoes",
       "kind": "rss",
       "ok": true,
-      "items": 18,
+      "items": 17,
       "kept": 1,
       "maisRecente": "2026-12-17"
     },
@@ -375,18 +375,18 @@
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 333,
+      "items": 334,
       "kept": 3,
-      "maisRecente": "2026-12-31"
+      "maisRecente": "2027-01-01"
     },
     {
       "id": "arxiv-cs-cy",
       "tier": "9-investigacao",
       "kind": "rss",
       "ok": true,
-      "items": 31,
+      "items": 23,
       "kept": 3,
-      "maisRecente": "2026-12-31"
+      "maisRecente": "2027-01-01"
     },
     {
       "id": "stanford-hai",
@@ -466,8 +466,8 @@
       "kind": "rss",
       "ok": true,
       "items": 10,
-      "kept": 2,
-      "maisRecente": "2026-11-17"
+      "kept": 0,
+      "maisRecente": null
     },
     {
       "id": "edri",
@@ -529,7 +529,7 @@
       "kind": "rss",
       "ok": true,
       "items": 10,
-      "kept": 2,
+      "kept": 1,
       "maisRecente": "2026-12-29"
     },
     {
@@ -548,7 +548,7 @@
       "ok": true,
       "items": 10,
       "kept": 2,
-      "maisRecente": "2026-12-31"
+      "maisRecente": "2027-01-01"
     },
     {
       "id": "eco-pt",
@@ -556,17 +556,17 @@
       "kind": "rss",
       "ok": true,
       "items": 22,
-      "kept": 2,
-      "maisRecente": "2026-12-31"
+      "kept": 0,
+      "maisRecente": null
     },
     {
       "id": "publico-tec",
       "tier": "11-imprensa",
       "kind": "rss",
-      "ok": true,
+      "ok": false,
       "items": 0,
       "kept": 0,
-      "maisRecente": null
+      "error": "HTTP 404"
     },
     {
       "id": "mlex",
@@ -635,10 +635,10 @@
       "id": "senado-br-ia",
       "tier": "13-lusofonia",
       "kind": "rss",
-      "ok": false,
+      "ok": true,
       "items": 0,
       "kept": 0,
-      "error": "fetch failed"
+      "maisRecente": null
     },
     {
       "id": "inacom-ao",
@@ -678,6 +678,7 @@
     }
   ],
   "warnings": [
+    "[eurlex-sparql-pt] HTTP 504",
     "[consilium-press] HTTP 403",
     "[edpb] HTTP 404",
     "[edps] HTTP 404",
@@ -685,10 +686,10 @@
     "[aepd] HTTP 500",
     "[garante] HTTP 403",
     "[ico-uk] HTTP 403",
-    "[anacom-noticias] fetch failed",
-    "[anacom-legislacao] fetch failed",
-    "[anacom-imprensa] fetch failed",
-    "[anacom-consultas] fetch failed",
+    "[anacom-noticias] HTTP 403",
+    "[anacom-legislacao] HTTP 403",
+    "[anacom-imprensa] HTTP 403",
+    "[anacom-consultas] HTTP 403",
     "[traficom-fi] HTTP 404",
     "[bundesnetzagentur-de] HTTP 404",
     "[agid-it] HTTP 404",
@@ -698,10 +699,10 @@
     "[alan-turing] HTTP 403",
     "[euractiv-tech] HTTP 403",
     "[euronews-next] HTTP 404",
+    "[publico-tec] HTTP 404",
     "[anthropic-news] HTTP 404",
     "[mistral] HTTP 404",
     "[anpd-br] HTTP 404",
-    "[senado-br-ia] fetch failed",
     "ANTHROPIC_API_KEY ausente: os itens ficam no texto e na língua originais. Adicionar o segredo no repositório para obter títulos e resumos em pt-PT."
   ],
   "desligadas": [
@@ -714,14 +715,14 @@
     "inacom-ao",
     "cplp"
   ],
-  "finishedAt": "2027-01-01T03:51:16.988Z",
-  "recolhidos": 44,
-  "written": 44,
-  "maisRecente": "2026-12-31",
+  "finishedAt": "2027-01-02T03:31:11.768Z",
+  "recolhidos": 38,
+  "written": 38,
+  "maisRecente": "2027-01-01",
   "traducao": "DESLIGADA (sem ANTHROPIC_API_KEY)",
   "archive": {
-    "added": 11,
+    "added": 7,
     "curados": 0,
-    "total": 1665
+    "total": 1672
   }
 }
